@@ -32,3 +32,39 @@
 .option.correct .letter{background:#168653!important;color:white!important}
 .option.wrong{border-color:#c53d4c!important;background:#fff3f3!important}
 @media(max-width:650px){#catalog{grid-template-columns:1fr}.reading-view{padding:17px}.view-top{align-items:flex-start;flex-direction:column}.quiz-actions{flex-wrap:wrap}.quiz-actions .validate-button{width:100%;margin-right:0}.quiz-actions .primary{width:100%}.breadcrumb{align-items:flex-start}}
+
+
+/* Botões de validação e navegação das questões */
+
+.primary:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.quiz-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.quiz-actions .validate-button,
+.quiz-actions .primary {
+    flex: 1;
+    min-height: 48px;
+}
+
+@media (max-width: 650px) {
+    .quiz-actions {
+        flex-direction: column;
+    }
+
+    .quiz-actions .validate-button,
+    .quiz-actions .primary {
+        width: 100%;
+    }
+}
+
+
