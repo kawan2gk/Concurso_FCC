@@ -1,6 +1,5 @@
 
 const $ = s => document.querySelector(s);
-
 const letters = ['A', 'B', 'C', 'D', 'E'];
 const loadedFiles = new Set();
 
@@ -18,16 +17,13 @@ function loadScript(file, label) {
 
         const script = document.createElement('script');
         script.src = file;
-
         script.onload = () => {
             loadedFiles.add(file);
             resolve();
         };
-
         script.onerror = () => {
             reject(new Error('Não foi possível carregar ' + label + ': ' + file));
         };
-
         document.body.append(script);
     });
 }
@@ -137,7 +133,6 @@ function card(title, description, meta, action, kind = '') {
     `;
 
     b.onclick = action;
-
     return b;
 }
 
@@ -200,7 +195,6 @@ function renderTopics(id) {
                 () => {}
             )
         );
-
         return;
     }
 
@@ -296,12 +290,10 @@ function renderBlocks(topic) {
     `);
 
     $('#toDisciplines').onclick = renderDisciplines;
-
     $('#toTopics').onclick = () =>
         renderTopics(state.discipline.id);
 
     $('#catalog').innerHTML = '';
-
     showOnly('homeSection');
 
     if (topic.readingFile) {
@@ -370,7 +362,6 @@ function renderBlocks(topic) {
     }
 
     $('#catalog').append(grid);
-
     renderProgress();
 }
 
@@ -419,7 +410,6 @@ async function startBlock(n) {
     $('#quizTitle').textContent = state.topic.name;
 
     showOnly('quizSection');
-
     renderQuestion();
 
     window.scrollTo({
@@ -504,27 +494,28 @@ function renderQuestion() {
             });
         });
 
-    // Botão Validar Resposta
-    $('#validateAnswer').classList.toggle(
-        'hidden',
-        state.validated
-    );
+    /*
+     * OS DOIS BOTÕES PERMANECEM VISÍVEIS.
+     * Validar fica ativo quando uma alternativa é escolhida.
+     * Próxima questão fica ativa depois da validação.
+     */
 
-    $('#validateAnswer').disabled = !state.selected;
+    $('#validateAnswer').classList.remove('hidden');
+    $('#validateAnswer').disabled =
+        !state.selected || state.validated;
 
-    // Próxima questão aparece depois da validação.
-    $('#nextQuestion').classList.toggle(
-        'hidden',
-        !state.validated || state.index === qs.length - 1
-    );
+    $('#nextQuestion').classList.remove('hidden');
+    $('#nextQuestion').disabled = !state.validated;
 
-    // Na última questão aparece o botão de conclusão.
-    $('#finishArea').classList.toggle(
-        'hidden',
-        state.index !== qs.length - 1 || !state.validated
-    );
+    $('#nextQuestion').textContent =
+        state.index === qs.length - 1
+            ? 'Concluir bloco e ver resultado'
+            : 'Próxima questão →';
 
-    // Feedback da resposta.
+    // Não usamos mais um botão separado para concluir.
+    $('#finishArea').classList.add('hidden');
+
+    // Feedback da resposta
     $('#validationFeedback').classList.toggle(
         'hidden',
         !state.validated
@@ -558,12 +549,6 @@ function renderQuestion() {
     } else {
         $('#validationFeedback').innerHTML = '';
     }
-
-    $('#nextQuestion').textContent =
-        'Próxima questão →';
-
-    $('#finishBlock').textContent =
-        'Concluir bloco e ver resultado';
 }
 
 function validateAnswer() {
@@ -710,6 +695,7 @@ $('#retryBlock').onclick = () =>
 
 $('#validateAnswer').onclick = validateAnswer;
 $('#nextQuestion').onclick = advanceQuestion;
+
 $('#finishBlock').onclick = advanceQuestion;
 
 $('#resetProgress').onclick = () => {
