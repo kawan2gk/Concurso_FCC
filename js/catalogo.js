@@ -38,7 +38,7 @@ window.STUDY_CATALOG = [
      },
      {
        id:'questoes-diversas-informatica',
-       name:'Questões diversas em Noções de Informática',
+       name:'Questões diversas - NI',
        description:'50 questões de conhecimentos gerais em informática, organizadas em cinco blocos.',
        file:'questoes/nocoes-informatica/questoes-diversas/blocos.js',
        questionSet:'questoes-diversas-informatica',
