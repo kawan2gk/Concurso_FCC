@@ -144,12 +144,25 @@ function renderReadingContent(reading){
                 ${section.example?`<div class="reading-example"><b>Exemplo</b><p>${section.example}</p></div>`:''}
             </section>
         `).join('')}
+       
         <div class="reading-summary">
             <h3>Resumo para revisão</h3>
             <ul>${(reading.summary||[]).map(item=>`<li>${item}</li>`).join('')}</ul>
         </div>
+
+        <div class="reading-footer">
+            <button type="button" class="return-button" id="returnToTopicsFromReading">
+                ← Retornar aos temas
+            </button>
+        </div>
     `;
+    
+    $('#returnToTopicsFromReading').onclick=()=>{
+        renderTopics(state.discipline.id);
+        window.scrollTo({top:0,behavior:'smooth'});
+    };
 }
+
 
 async function openReading(){
     try{
@@ -447,7 +460,10 @@ function backToBlocks(){
 }
 
 $('#backHome').onclick=backToBlocks;
-$('#backFromReading').onclick=backToBlocks;
+$('#backFromReading').onclick=()=>{
+    renderTopics(state.discipline.id);
+    window.scrollTo({top:0,behavior:'smooth'});};
+
 $('#backBlocks').onclick=backToBlocks;
 $('#retryBlock').onclick=()=>startBlock(state.block);
 $('#validateAnswer').onclick=validateAnswer;
