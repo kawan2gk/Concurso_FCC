@@ -29,6 +29,8 @@ window.STUDY_CATALOG = [
         id: 'hardware-software',
         name: '01. Conceitos de hardware e software',
         description: 'Conceitos fundamentais, componentes do computador e programas.',
+        readingFile: 'leituras/nocoes-informatica/hardware-software.js',
+        readingSet: 'hardware-software',
         file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
         questionSet: 'hardware-software',
         blocks: 5,
@@ -158,9 +160,6 @@ window.STUDY_CATALOG = [
         blocks: 5,
         questionsPerBlock: 10
       }
-
-       readingFile: 'leituras/nocoes-informatica/hardware-software.js',
-       readingSet: 'hardware-software',
 
     ]
   }
