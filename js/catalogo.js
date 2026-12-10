@@ -147,6 +147,16 @@ window.STUDY_CATALOG = [
         id: 'transformacao-digital-administracao-publica',
         name: '19. Transformação digital na Administração Pública',
         description: 'Governo digital, serviços públicos digitais, inovação e tecnologia na Administração Pública.'
+      },
+
+      {
+        id: 'questoes-diversas-informatica',
+        name: '20. Questões diversas em Noções de Informática',
+        description: 'Simulado geral com questões variadas de informática, abrangendo os principais conteúdos estudados.',
+        file: 'questoes/nocoes-informatica/questoes-diversas/blocos.js',
+        questionSet: 'questoes-diversas-informatica',
+        blocks: 5,
+        questionsPerBlock: 10
       }
 
     ]
