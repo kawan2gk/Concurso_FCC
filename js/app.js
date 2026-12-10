@@ -101,12 +101,12 @@ function renderProgress() {
         (n, t) => n + (t.blocks || 0) * (t.questionsPerBlock || 0),
         0
     );
+    
+$('#overallPercent').textContent =
+    (total ? Math.round(correct / total * 100) : 0) + '%';
 
-    $('#overallPercent').textContent =
-        (done ? Math.round(correct / done * 100) : 0) + '%';
-
-    $('#overallBar').style.width =
-        (total ? Math.min(100, done / total * 100) : 0) + '%';
+$('#overallBar').style.width =
+    (total ? Math.min(100, correct / total * 100) : 0) + '%';
 
     $('#answeredCount').textContent =
         done + ' questões respondidas';
