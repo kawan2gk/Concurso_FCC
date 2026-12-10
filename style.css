@@ -67,4 +67,45 @@
     }
 }
 
+.progress-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.refresh-button {
+    border: none;
+    border-radius: 8px;
+    padding: 9px 15px;
+    background: #173b78;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.refresh-button:hover {
+    background: #2456a0;
+}
+
+.refresh-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+@media (max-width: 600px) {
+    .progress-meta {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .progress-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
 
