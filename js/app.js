@@ -636,11 +636,6 @@ function advanceQuestion() {
 
         renderQuestion();
 
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
-
     } else {
         showResult();
     }
