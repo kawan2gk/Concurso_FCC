@@ -101,18 +101,30 @@ function renderProgress() {
         (n, t) => n + (t.blocks || 0) * (t.questionsPerBlock || 0),
         0
     );
-    
-$('#overallPercent').textContent =
-    (total ? Math.round(correct / total * 100) : 0) + '%';
 
-$('#overallBar').style.width =
-    (total ? Math.min(100, correct / total * 100) : 0) + '%';
+    $('#overallPercent').textContent =
+        (total ? Math.round(correct / total * 100) : 0) + '%';
 
-    $('#answeredCount').textContent =
-        done + ' questões respondidas';
+    $('#overallBar').style.width =
+        (total ? Math.min(100, correct / total * 100) : 0) + '%';
 
-    $('#correctCount').textContent =
-        correct + ' acertos';
+    const answeredCount = $('#answeredCount');
+    const correctCount = $('#correctCount');
+
+    correctCount.textContent = correct + ' acertos';
+    answeredCount.textContent = done + ' questões respondidas';
+
+    // Exibe primeiro os acertos e depois as questões respondidas.
+    if (correctCount.parentElement === answeredCount.parentElement) {
+        correctCount.parentElement.insertBefore(
+            correctCount,
+            answeredCount
+        );
+    }
+
+    // Aumenta a fonte dos dois indicadores em 2px.
+    correctCount.style.fontSize = '16px';
+    answeredCount.style.fontSize = '16px';
 
     $('#totalAnswered').textContent = done;
     $('#topicCount').textContent = allTopics().length;
@@ -288,7 +300,6 @@ async function openReading() {
 
         state.view = 'reading';
 
-
     } catch (err) {
         alert(err.message);
     }
@@ -300,26 +311,25 @@ function renderBlocks(topic) {
 
     $('#homeTitle').textContent = topic.name;
 
-   
-setBreadcrumb(`
-    <button class="return-button compact" id="toTopics">
-        ← Retornar aos temas
-    </button>
+    setBreadcrumb(`
+        <button class="return-button compact" id="toTopics">
+            ← Retornar aos temas
+        </button>
 
-    <span>/</span>
+        <span>/</span>
 
-    <button class="return-button compact" id="toDisciplines">
-        ← Retornar às disciplinas
-    </button>
+        <button class="return-button compact" id="toDisciplines">
+            ← Retornar às disciplinas
+        </button>
 
-    <span>/ ${topic.name}</span>
+        <span>/ ${topic.name}</span>
     `);
 
-$('#toTopics').onclick = () => {
-    renderTopics(state.discipline.id);
-};
+    $('#toTopics').onclick = () => {
+        renderTopics(state.discipline.id);
+    };
 
-$('#toDisciplines').onclick = renderDisciplines;
+    $('#toDisciplines').onclick = renderDisciplines;
 
     $('#catalog').innerHTML = '';
 
@@ -446,7 +456,6 @@ async function startBlock(n) {
     showOnly('quizSection');
 
     renderQuestion();
-
 }
 
 function renderQuestion() {
@@ -653,19 +662,18 @@ function showResult() {
     const score =
         state.results.filter(r => r.correct).length;
 
-    
-const previousResult = state.completed[key()];
+    // Mantém sempre o maior resultado já obtido neste bloco.
+    const previousResult = state.completed[key()];
 
-const bestScore = Math.max(
-    previousResult?.score || 0,
-    score
-);
+    const bestScore = Math.max(
+        previousResult?.score || 0,
+        score
+    );
 
-state.completed[key()] = {
-    score: bestScore,
-    total: state.questions.length
-};
-
+    state.completed[key()] = {
+        score: bestScore,
+        total: state.questions.length
+    };
 
     save();
     renderProgress();
@@ -706,7 +714,6 @@ state.completed[key()] = {
         }).join('');
 
     showOnly('resultSection');
-
 }
 
 // RETORNA À TELA DOS BLOCOS DO TEMA ATUAL.
@@ -717,7 +724,6 @@ function backToBlocks() {
     }
 
     renderBlocks(state.topic);
-
 }
 
 // Botões de navegação.
@@ -773,3 +779,4 @@ if (refreshButton) {
 
 // INICIALIZAÇÃO DA PÁGINA.
 renderDisciplines();
+
