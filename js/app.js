@@ -113,6 +113,43 @@ function renderProgress() {
 
     $('#correctCount').textContent =
         correct + ' acertos';
+    
+    // Cria o botão Atualizar Material apenas uma vez.
+if (!document.getElementById('refreshMaterial')) {
+    const button = document.createElement('button');
+
+    button.id = 'refreshMaterial';
+    button.type = 'button';
+    button.textContent = '↻ Atualizar Material';
+
+    button.style.cssText = `
+        display: block;
+        margin-top: 12px;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 8px;
+        background: #173b78;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+    `;
+
+    button.addEventListener('click', () => {
+        button.textContent = 'Atualizando...';
+        button.disabled = true;
+
+        const novaVersao = Date.now();
+
+        window.location.replace(
+            window.location.pathname +
+            '?atualizar=' + novaVersao +
+            window.location.hash
+        );
+    });
+
+    $('#correctCount').insertAdjacentElement('afterend', button);
+}
 
     $('#totalAnswered').textContent = done;
     $('#topicCount').textContent = allTopics().length;
