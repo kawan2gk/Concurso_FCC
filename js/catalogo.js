@@ -49,14 +49,16 @@ window.STUDY_CATALOG = [
         questionsPerBlock: 10
       },
 
-      {
-        id: 'dispositivos-entrada-saida-armazenamento',
-        name: '03. Dispositivos de entrada, saída e armazenamento',
-        description: 'Periféricos, dispositivos de entrada e saída e unidades de armazenamento.'
-        readingFile: 'leituras/nocoes-informatica/dispositivos-entrada-saida-armazenamento.js',
-        readingSet: 'dispositivos-entrada-saida-armazenamento',
 
-      },
+{
+    id: 'dispositivos-entrada-saida-armazenamento',
+    name: '03. Dispositivos de entrada, saída e armazenamento',
+    description: 'Periféricos, dispositivos de entrada e saída e unidades de armazenamento.',
+
+    readingFile: 'leituras/nocoes-informatica/dispositivos-entrada-saida-armazenamento.js',
+    readingSet: 'dispositivos-entrada-saida-armazenamento'
+},
+
 
       {
         id: 'gerenciamento-arquivos-pastas',
