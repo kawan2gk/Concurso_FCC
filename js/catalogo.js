@@ -91,6 +91,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/gerenciamento-arquivos-pastas.js',
                 readingSet: 'gerenciamento-arquivos-pastas',
 
+                file: 'questoes/nocoes-informatica/gerenciamento-arquivos-pastas/blocos.js',
+                questionSet: 'gerenciamento-arquivos-pastas',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -103,6 +106,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/softwares-utilitarios.js',
                 readingSet: 'softwares-utilitarios',
+
+                file: 'questoes/nocoes-informatica/softwares-utilitarios/blocos.js',
+                questionSet: 'softwares-utilitarios',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -117,6 +123,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/editores-texto.js',
                 readingSet: 'editores-texto',
 
+                file: 'questoes/nocoes-informatica/editores-texto/blocos.js',
+                questionSet: 'editores-texto',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -129,6 +138,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/planilhas-eletronicas.js',
                 readingSet: 'planilhas-eletronicas',
+
+                file: 'questoes/nocoes-informatica/planilhas-eletronicas/blocos.js',
+                questionSet: 'planilhas-eletronicas',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -143,6 +155,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/apresentacoes.js',
                 readingSet: 'apresentacoes',
 
+                file: 'questoes/nocoes-informatica/apresentacoes/blocos.js',
+                questionSet: 'apresentacoes',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -155,6 +170,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/correio-eletronico.js',
                 readingSet: 'correio-eletronico',
+
+                file: 'questoes/nocoes-informatica/correio-eletronico/blocos.js',
+                questionSet: 'correio-eletronico',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -169,6 +187,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/reunioes-virtuais.js',
                 readingSet: 'reunioes-virtuais',
 
+                file: 'questoes/nocoes-informatica/reunioes-virtuais/blocos.js',
+                questionSet: 'reunioes-virtuais',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -181,6 +202,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/redes-computadores.js',
                 readingSet: 'redes-computadores',
+
+                file: 'questoes/nocoes-informatica/redes-computadores/blocos.js',
+                questionSet: 'redes-computadores',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -195,6 +219,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/navegadores-internet.js',
                 readingSet: 'navegadores-internet',
 
+                file: 'questoes/nocoes-informatica/navegadores-internet/blocos.js',
+                questionSet: 'navegadores-internet',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -207,6 +234,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/pesquisa-busca-avancada.js',
                 readingSet: 'pesquisa-busca-avancada',
+
+                file: 'questoes/nocoes-informatica/pesquisa-busca-avancada/blocos.js',
+                questionSet: 'pesquisa-busca-avancada',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -221,6 +251,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/armazenamento-nuvem.js',
                 readingSet: 'armazenamento-nuvem',
 
+                file: 'questoes/nocoes-informatica/armazenamento-nuvem/blocos.js',
+                questionSet: 'armazenamento-nuvem',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -233,6 +266,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/seguranca-informacao.js',
                 readingSet: 'seguranca-informacao',
+
+                file: 'questoes/nocoes-informatica/seguranca-informacao/blocos.js',
+                questionSet: 'seguranca-informacao',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -247,6 +283,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/ia-generativa.js',
                 readingSet: 'ia-generativa',
 
+                file: 'questoes/nocoes-informatica/ia-generativa/blocos.js',
+                questionSet: 'ia-generativa',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -259,6 +298,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/uso-responsavel-ia.js',
                 readingSet: 'uso-responsavel-ia',
+
+                file: 'questoes/nocoes-informatica/uso-responsavel-ia/blocos.js',
+                questionSet: 'uso-responsavel-ia',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -273,6 +315,9 @@ window.STUDY_CATALOG = [
                 readingFile: 'leituras/nocoes-informatica/lgpd.js',
                 readingSet: 'lgpd',
 
+                file: 'questoes/nocoes-informatica/lgpd/blocos.js',
+                questionSet: 'lgpd',
+
                 blocks: 5,
                 questionsPerBlock: 10
             },
@@ -285,6 +330,9 @@ window.STUDY_CATALOG = [
 
                 readingFile: 'leituras/nocoes-informatica/transformacao-digital-administracao-publica.js',
                 readingSet: 'transformacao-digital-administracao-publica',
+
+                file: 'questoes/nocoes-informatica/transformacao-digital-administracao-publica/blocos.js',
+                questionSet: 'transformacao-digital-administracao-publica',
 
                 blocks: 5,
                 questionsPerBlock: 10
@@ -310,3 +358,4 @@ window.STUDY_CATALOG = [
     }
 
 ];
+
