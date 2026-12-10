@@ -1,172 +1,321 @@
 
-/* Catálogo de disciplinas e temas.
-   Cada tema poderá ter um arquivo de leitura e um arquivo de questões.
-*/
-
 window.STUDY_CATALOG = [
 
-  {
-    id: 'geografia-historia-maranhao',
-    name: 'Geografia e História do Maranhão',
-    description: 'Estude os aspectos geográficos, históricos, sociais e culturais do Maranhão.',
-    topics: []
-  },
+    // ==========================================
+    // DISCIPLINA 1 — GEOGRAFIA E HISTÓRIA DO MARANHÃO
+    // ==========================================
 
-  {
-    id: 'lingua-portuguesa',
-    name: 'Língua Portuguesa',
-    description: 'Organize os estudos de gramática, interpretação e compreensão textual.',
-    topics: []
-  },
+    {
+        id: 'geografia-historia-maranhao',
+        name: 'Geografia e História do Maranhão',
+        description: 'Conhecimentos sobre a formação histórica, geografia, economia, cultura e organização do Estado do Maranhão.',
+        topics: []
+    },
 
-  {
-    id: 'nocoes-informatica',
-    name: 'Noções de Informática',
-    description: 'Estude os principais conteúdos de informática cobrados em concursos públicos.',
-    topics: [
+    // ==========================================
+    // DISCIPLINA 2 — LÍNGUA PORTUGUESA
+    // ==========================================
 
-      {
-        id: 'hardware-software',
-        name: '01. Hardware e Software',
-        description: 'Estudo dos componentes físicos e lógicos do computador.',
-        readingFile: 'leituras/nocoes-informatica/hardware-software.js',
-        readingSet: 'hardware-software',
-        file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
-        questionSet: 'hardware-software',
-        blocks: 5,
-        questionsPerBlock: 10
-      },
+    {
+        id: 'lingua-portuguesa',
+        name: 'Língua Portuguesa',
+        description: 'Estudo da interpretação de textos, gramática, ortografia, sintaxe e demais conteúdos da Língua Portuguesa.',
+        topics: []
+    },
 
-      {
-        id: 'sistemas-operacionais-windows',
-        name: '02. Sistemas operacionais – Windows',
-        description: 'Funcionamento do Windows, recursos, configurações e ferramentas.',
-        readingFile: 'leituras/nocoes-informatica/sistemas-operacionais-windows.js',
-        readingSet: 'sistemas-operacionais-windows',
-        file: 'questoes/nocoes-informatica/sistemas-operacionais-windows/blocos.js',
-        questionSet: 'sistemas-operacionais-windows',
-        blocks: 5,
-        questionsPerBlock: 10
-      },
+    // ==========================================
+    // DISCIPLINA 3 — NOÇÕES DE INFORMÁTICA
+    // ==========================================
 
+    {
+        id: 'nocoes-informatica',
+        name: 'Noções de Informática',
+        description: 'Estudo dos principais conteúdos de informática, tecnologia, sistemas operacionais, aplicativos, redes e segurança da informação.',
 
-{
-    id: 'dispositivos-entrada-saida-armazenamento',
-    name: '03. Dispositivos de entrada, saída e armazenamento',
-    description: 'Periféricos, dispositivos de entrada e saída e unidades de armazenamento.',
+        topics: [
 
-    readingFile: 'leituras/nocoes-informatica/dispositivos-entrada-saida-armazenamento.js',
-    readingSet: 'dispositivos-entrada-saida-armazenamento'
-},
+            // --------------------------------------
+            // TEMA 01
+            // --------------------------------------
 
+            {
+                id: 'hardware-software',
+                name: '01. Hardware e Software',
+                description: 'Componentes físicos e lógicos do computador, processador, memórias, dispositivos e programas.',
 
-      {
-        id: 'gerenciamento-arquivos-pastas',
-        name: '04. Gerenciamento de arquivos e pastas',
-        description: 'Organização, criação, cópia, movimentação, exclusão e localização de arquivos.'
-      },
+                readingFile: 'leituras/nocoes-informatica/hardware-software.js',
+                readingSet: 'hardware-software',
 
-      {
-        id: 'softwares-utilitarios',
-        name: '05. Softwares utilitários',
-        description: 'Compactadores, antivírus, ferramentas de manutenção e programas auxiliares.'
-      },
+                file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
+                questionSet: 'hardware-software',
 
-      {
-        id: 'editores-texto',
-        name: '06. Editores de texto – Word e Google Docs',
-        description: 'Edição, formatação, revisão, tabelas, imagens e recursos de documentos.'
-      },
+                blocks: 5,
+                questionsPerBlock: 10
+            },
 
-      {
-        id: 'planilhas-eletronicas',
-        name: '07. Planilhas – Excel e Google Sheets',
-        description: 'Células, fórmulas, funções, referências, gráficos e organização de dados.'
-      },
+            // --------------------------------------
+            // TEMA 02
+            // --------------------------------------
 
-      {
-        id: 'apresentacoes',
-        name: '08. Apresentações – PowerPoint e Google Slides',
-        description: 'Criação e edição de apresentações, slides, animações e transições.'
-      },
+            {
+                id: 'sistemas-operacionais-windows',
+                name: '02. Sistemas Operacionais – Windows',
+                description: 'Conceitos de sistemas operacionais, recursos do Windows, arquivos, pastas, ferramentas e segurança.',
 
-      {
-        id: 'correio-eletronico',
-        name: '09. Correio eletrônico – Gmail e Outlook',
-        description: 'Envio e recebimento de mensagens, anexos, destinatários e organização de e-mails.'
-      },
+                readingFile: 'leituras/nocoes-informatica/sistemas-operacionais-windows.js',
+                readingSet: 'sistemas-operacionais-windows',
 
-      {
-        id: 'reunioes-virtuais',
-        name: '10. Reuniões virtuais – Teams, Zoom e Meet',
-        description: 'Videoconferências, compartilhamento de tela, reuniões e ferramentas colaborativas.'
-      },
+                file: 'questoes/nocoes-informatica/sistemas-operacionais-windows/blocos.js',
+                questionSet: 'sistemas-operacionais-windows',
 
-      {
-        id: 'redes-computadores',
-        name: '11. Redes de computadores – Internet e Intranet',
-        description: 'Conceitos de redes, tipos de conexão, Internet, Intranet e protocolos.'
-      },
+                blocks: 5,
+                questionsPerBlock: 10
+            },
 
-      {
-        id: 'navegadores-internet',
-        name: '12. Navegadores de internet',
-        description: 'Chrome, Edge, Firefox, guias, histórico, favoritos, cookies e configurações.'
-      },
+            // --------------------------------------
+            // TEMA 03
+            // --------------------------------------
 
-      {
-        id: 'pesquisa-busca-avancada',
-        name: '13. Pesquisa e busca avançada na internet',
-        description: 'Mecanismos de busca, operadores, filtros e técnicas de pesquisa.'
-      },
+            {
+                id: 'dispositivos-entrada-saida-armazenamento',
+                name: '03. Dispositivos de entrada, saída e armazenamento',
+                description: 'Periféricos, dispositivos de entrada e saída, memórias, mídias e tecnologias de armazenamento.',
 
-      {
-        id: 'armazenamento-nuvem',
-        name: '14. Armazenamento e compartilhamento na nuvem',
-        description: 'Google Drive, OneDrive, sincronização, compartilhamento e permissões.'
-      },
+                readingFile: 'leituras/nocoes-informatica/dispositivos-entrada-saida-armazenamento.js',
+                readingSet: 'dispositivos-entrada-saida-armazenamento',
 
-      {
-        id: 'seguranca-informacao',
-        name: '15. Segurança da informação',
-        description: 'Ameaças digitais, malware, antivírus, firewall, senhas, backup e proteção de dados.'
-      },
+                file: 'questoes/nocoes-informatica/dispositivos-entrada-saida-armazenamento/blocos.js',
+                questionSet: 'dispositivos-entrada-saida-armazenamento',
 
-      {
-        id: 'ia-generativa',
-        name: '16. Inteligência artificial generativa – Copilot e Gemini',
-        description: 'Conceitos, funcionamento e aplicações de ferramentas de inteligência artificial generativa.'
-      },
+                blocks: 5,
+                questionsPerBlock: 10
+            },
 
-      {
-        id: 'uso-responsavel-ia',
-        name: '17. Uso responsável da IA e proteção de informações',
-        description: 'Ética, privacidade, verificação de informações e cuidados no uso da inteligência artificial.'
-      },
+            // --------------------------------------
+            // TEMA 04
+            // --------------------------------------
 
-      {
-        id: 'lgpd',
-        name: '18. Lei Geral de Proteção de Dados – LGPD',
-        description: 'Princípios, conceitos, direitos dos titulares e tratamento de dados pessoais.'
-      },
+            {
+                id: 'gerenciamento-arquivos-pastas',
+                name: '04. Gerenciamento de arquivos e pastas',
+                description: 'Organização de arquivos, diretórios, extensões, caminhos, cópia, movimentação, exclusão e recuperação de arquivos.',
 
-      {
-        id: 'transformacao-digital-administracao-publica',
-        name: '19. Transformação digital na Administração Pública',
-        description: 'Governo digital, serviços públicos digitais, inovação e tecnologia na Administração Pública.'
-      },
+                blocks: 5,
+                questionsPerBlock: 10
+            },
 
-      {
-        id: 'questoes-diversas-informatica',
-        name: '20. Questões diversas em Noções de Informática',
-        description: 'Simulado geral com questões variadas de informática, abrangendo os principais conteúdos estudados.',
-        file: 'questoes/nocoes-informatica/questoes-diversas/blocos.js',
-        questionSet: 'questoes-diversas-informatica',
-        blocks: 5,
-        questionsPerBlock: 10
-      }
+            // --------------------------------------
+            // TEMA 05
+            // --------------------------------------
 
-    ]
-  }
+            {
+                id: 'softwares-utilitarios',
+                name: '05. Softwares utilitários',
+                description: 'Compactadores, descompactadores, antivírus, ferramentas de manutenção e programas auxiliares.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 06
+            // --------------------------------------
+
+            {
+                id: 'editores-texto',
+                name: '06. Editores de texto',
+                description: 'Microsoft Word, formatação, edição, parágrafos, tabelas, impressão e ferramentas de texto.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 07
+            // --------------------------------------
+
+            {
+                id: 'planilhas-eletronicas',
+                name: '07. Planilhas eletrônicas',
+                description: 'Microsoft Excel, células, referências, fórmulas, funções, gráficos e organização de dados.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 08
+            // --------------------------------------
+
+            {
+                id: 'apresentacoes',
+                name: '08. Apresentações',
+                description: 'Microsoft PowerPoint, slides, layouts, temas, animações, transições e apresentação de conteúdo.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 09
+            // --------------------------------------
+
+            {
+                id: 'correio-eletronico',
+                name: '09. Correio eletrônico',
+                description: 'E-mail, envio e recebimento de mensagens, anexos, destinatários, cópia e cópia oculta.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 10
+            // --------------------------------------
+
+            {
+                id: 'reunioes-virtuais',
+                name: '10. Reuniões virtuais',
+                description: 'Ferramentas de videoconferência, reuniões on-line, compartilhamento de tela, áudio, vídeo e colaboração.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 11
+            // --------------------------------------
+
+            {
+                id: 'redes-computadores',
+                name: '11. Redes de computadores',
+                description: 'Conceitos de redes, classificação, equipamentos, topologias, protocolos e comunicação de dados.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 12
+            // --------------------------------------
+
+            {
+                id: 'navegadores-internet',
+                name: '12. Navegadores de internet',
+                description: 'Navegação, endereços eletrônicos, abas, favoritos, histórico, downloads, cookies e configurações.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 13
+            // --------------------------------------
+
+            {
+                id: 'pesquisa-busca-avancada',
+                name: '13. Pesquisa e busca avançada',
+                description: 'Mecanismos de busca, operadores de pesquisa, filtros e estratégias para localizar informações na internet.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 14
+            // --------------------------------------
+
+            {
+                id: 'armazenamento-nuvem',
+                name: '14. Armazenamento em nuvem',
+                description: 'Computação em nuvem, armazenamento, sincronização, compartilhamento e serviços digitais.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 15
+            // --------------------------------------
+
+            {
+                id: 'seguranca-informacao',
+                name: '15. Segurança da informação',
+                description: 'Princípios de segurança, ameaças, malware, phishing, antivírus, firewall, senhas e autenticação.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 16
+            // --------------------------------------
+
+            {
+                id: 'ia-generativa',
+                name: '16. Inteligência Artificial generativa',
+                description: 'Conceitos de IA generativa, modelos de linguagem, geração de conteúdo, aplicações e limitações.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 17
+            // --------------------------------------
+
+            {
+                id: 'uso-responsavel-ia',
+                name: '17. Uso responsável da Inteligência Artificial',
+                description: 'Ética, transparência, vieses, confiabilidade, privacidade e responsabilidade no uso de ferramentas de IA.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 18
+            // --------------------------------------
+
+            {
+                id: 'lgpd',
+                name: '18. Lei Geral de Proteção de Dados – LGPD',
+                description: 'Lei nº 13.709/2018, dados pessoais, dados sensíveis, princípios, direitos dos titulares e agentes de tratamento.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 19
+            // --------------------------------------
+
+            {
+                id: 'transformacao-digital-administracao-publica',
+                name: '19. Transformação digital na Administração Pública',
+                description: 'Serviços públicos digitais, governo eletrônico, inovação, acessibilidade e modernização administrativa.',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            },
+
+            // --------------------------------------
+            // TEMA 20
+            // --------------------------------------
+
+            {
+                id: 'questoes-diversas-informatica',
+                name: '20. Questões diversas de Informática',
+                description: 'Revisão geral dos conteúdos de informática, integração de conhecimentos e questões no estilo FCC.',
+
+                file: 'questoes/nocoes-informatica/questoes-diversas/blocos.js',
+                questionSet: 'questoes-diversas-informatica',
+
+                blocks: 5,
+                questionsPerBlock: 10
+            }
+
+        ]
+    }
 
 ];
