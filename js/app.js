@@ -300,25 +300,26 @@ function renderBlocks(topic) {
 
     $('#homeTitle').textContent = topic.name;
 
-    setBreadcrumb(`
-        <button class="return-button compact" id="toDisciplines">
-            ← Retornar às disciplinas
-        </button>
+   
+setBreadcrumb(`
+    <button class="return-button compact" id="toTopics">
+        ← Retornar aos temas
+    </button>
 
-        <span>/</span>
+    <span>/</span>
 
-        <button class="return-button compact" id="toTopics">
-            ← Retornar aos temas
-        </button>
+    <button class="return-button compact" id="toDisciplines">
+        ← Retornar às disciplinas
+    </button>
 
-        <span>/ ${topic.name}</span>
+    <span>/ ${topic.name}</span>
     `);
 
-    $('#toDisciplines').onclick = renderDisciplines;
+$('#toTopics').onclick = () => {
+    renderTopics(state.discipline.id);
+};
 
-    $('#toTopics').onclick = () => {
-        renderTopics(state.discipline.id);
-    };
+$('#toDisciplines').onclick = renderDisciplines;
 
     $('#catalog').innerHTML = '';
 
@@ -652,10 +653,19 @@ function showResult() {
     const score =
         state.results.filter(r => r.correct).length;
 
-    state.completed[key()] = {
-        score,
-        total: state.questions.length
-    };
+    
+const previousResult = state.completed[key()];
+
+const bestScore = Math.max(
+    previousResult?.score || 0,
+    score
+);
+
+state.completed[key()] = {
+    score: bestScore,
+    total: state.questions.length
+};
+
 
     save();
     renderProgress();
