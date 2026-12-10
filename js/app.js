@@ -179,6 +179,34 @@ function setBreadcrumb(html) {
     $('#breadcrumb').innerHTML = html;
 }
 
+
+document.getElementById('refreshMaterial').addEventListener('click', async function () {
+    const button = this;
+
+    button.disabled = true;
+    button.textContent = 'Atualizando...';
+
+    try {
+        // Verifica se o site publicado está acessível.
+        const response = await fetch(
+            window.location.pathname + '?verificar=' + Date.now(),
+            { cache: 'no-store' }
+        );
+
+        if (!response.ok) {
+            throw new Error('Não foi possível verificar a versão publicada.');
+        }
+
+        // Recarrega a página sem utilizar a versão armazenada em cache.
+        window.location.reload();
+    } catch (error) {
+        alert('Não foi possível atualizar agora. Verifique sua conexão e tente novamente.');
+        button.disabled = false;
+        button.textContent = '↻ Atualizar Material';
+    }
+});
+
+
 function renderDisciplines() {
     state.view = 'disciplines';
     state.discipline = null;
