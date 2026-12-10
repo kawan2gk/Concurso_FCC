@@ -113,43 +113,6 @@ function renderProgress() {
 
     $('#correctCount').textContent =
         correct + ' acertos';
-    
-    // Cria o botão Atualizar Material apenas uma vez.
-if (!document.getElementById('refreshMaterial')) {
-    const button = document.createElement('button');
-
-    button.id = 'refreshMaterial';
-    button.type = 'button';
-    button.textContent = '↻ Atualizar Material';
-
-    button.style.cssText = `
-        display: block;
-        margin-top: 12px;
-        padding: 10px 18px;
-        border: none;
-        border-radius: 8px;
-        background: #173b78;
-        color: white;
-        font-size: 14px;
-        font-weight: 600;
-        cursor: pointer;
-    `;
-
-    button.addEventListener('click', () => {
-        button.textContent = 'Atualizando...';
-        button.disabled = true;
-
-        const novaVersao = Date.now();
-
-        window.location.replace(
-            window.location.pathname +
-            '?atualizar=' + novaVersao +
-            window.location.hash
-        );
-    });
-
-    $('#correctCount').insertAdjacentElement('afterend', button);
-}
 
     $('#totalAnswered').textContent = done;
     $('#topicCount').textContent = allTopics().length;
@@ -178,34 +141,6 @@ function setBreadcrumb(html) {
     $('#breadcrumb').classList.remove('hidden');
     $('#breadcrumb').innerHTML = html;
 }
-
-
-document.getElementById('refreshMaterial').addEventListener('click', async function () {
-    const button = this;
-
-    button.disabled = true;
-    button.textContent = 'Atualizando...';
-
-    try {
-        // Verifica se o site publicado está acessível.
-        const response = await fetch(
-            window.location.pathname + '?verificar=' + Date.now(),
-            { cache: 'no-store' }
-        );
-
-        if (!response.ok) {
-            throw new Error('Não foi possível verificar a versão publicada.');
-        }
-
-        // Recarrega a página sem utilizar a versão armazenada em cache.
-        window.location.reload();
-    } catch (error) {
-        alert('Não foi possível atualizar agora. Verifique sua conexão e tente novamente.');
-        button.disabled = false;
-        button.textContent = '↻ Atualizar Material';
-    }
-});
-
 
 function renderDisciplines() {
     state.view = 'disciplines';
@@ -827,5 +762,20 @@ $('#resetProgress').onclick = () => {
     }
 };
 
-// Inicialização.
+// BOTÃO ATUALIZAR MATERIAL.
+const refreshButton = $('#refreshMaterial');
+
+if (refreshButton) {
+    refreshButton.addEventListener('click', function () {
+        this.disabled = true;
+        this.textContent = 'Atualizando...';
+
+        const url = new URL(window.location.href);
+        url.searchParams.set('atualizar', Date.now().toString());
+
+        window.location.replace(url.toString());
+    });
+}
+
+// INICIALIZAÇÃO DA PÁGINA.
 renderDisciplines();
