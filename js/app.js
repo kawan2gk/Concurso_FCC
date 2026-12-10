@@ -288,10 +288,6 @@ async function openReading() {
 
         state.view = 'reading';
 
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
 
     } catch (err) {
         alert(err.message);
@@ -450,10 +446,6 @@ async function startBlock(n) {
 
     renderQuestion();
 
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
 }
 
 function renderQuestion() {
@@ -705,10 +697,6 @@ function showResult() {
 
     showOnly('resultSection');
 
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
 }
 
 // RETORNA À TELA DOS BLOCOS DO TEMA ATUAL.
@@ -720,10 +708,6 @@ function backToBlocks() {
 
     renderBlocks(state.topic);
 
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
 }
 
 // Botões de navegação.
