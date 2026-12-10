@@ -159,6 +159,9 @@ window.STUDY_CATALOG = [
         questionsPerBlock: 10
       }
 
+       readingFile: 'leituras/nocoes-informatica/hardware-software.js',
+       readingSet: 'hardware-software',
+
     ]
   }
 
