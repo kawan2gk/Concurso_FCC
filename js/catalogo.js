@@ -26,16 +26,16 @@ window.STUDY_CATALOG = [
     topics: [
 
       {
-        id: 'hardware-software',
-        name: '01. Conceitos de hardware e software',
-        description: 'Conceitos fundamentais, componentes do computador e programas.',
-        readingFile: 'leituras/nocoes-informatica/hardware-software.js',
-        readingSet: 'hardware-software',
-        file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
-        questionSet: 'hardware-software',
-        blocks: 5,
-        questionsPerBlock: 10
-      },
+        {
+    id: 'hardware-software',
+    name: '1. Hardware e Software',
+    description: 'Estudo dos componentes físicos e lógicos do computador.',
+    readingFile: 'leituras/nocoes-informatica/hardware-software.js',
+    readingSet: 'hardware-software',
+    file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
+    questionSet: 'hardware-software',
+    blocks: 5,
+    questionsPerBlock: 10 },
 
       {
         id: 'sistemas-operacionais-windows',
