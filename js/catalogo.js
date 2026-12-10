@@ -27,7 +27,7 @@ window.STUDY_CATALOG = [
 
       {
         id: 'hardware-software',
-        name: '01. Conceitos básicos de hardware e software',
+        name: '01. Conceitos de hardware e software',
         description: 'Conceitos fundamentais, componentes do computador e programas.',
         file: 'questoes/nocoes-informatica/hardware-software/blocos.js',
         questionSet: 'hardware-software',
