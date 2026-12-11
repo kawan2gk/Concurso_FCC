@@ -20,7 +20,278 @@ window.STUDY_CATALOG = [
         id: 'lingua-portuguesa',
         name: 'Língua Portuguesa',
         description: 'Estudo da interpretação de textos, gramática, ortografia, sintaxe e demais conteúdos da Língua Portuguesa.',
-        topics: []
+        topics: 
+{
+    id: 'lingua-portuguesa',
+    name: 'Língua Portuguesa',
+    description: 'Estudo dos conteúdos previstos no programa de Língua Portuguesa do concurso.',
+
+    topics: [
+
+        // MÓDULO 1 — TEXTO E INTERPRETAÇÃO
+
+        {
+            id: 'compreensao-interpretacao-textos',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '01. Compreensão e interpretação de textos',
+            description: 'Identificação de informações explícitas e implícitas, tema, tese, finalidade, inferências e leitura de gêneros variados.',
+            readingFile: 'leituras/portugues/compreensao-interpretacao-textos.js',
+            readingSet: 'compreensao-interpretacao-textos',
+            file: 'questoes/portugues/compreensao-interpretacao-textos/blocos.js',
+            questionSet: 'compreensao-interpretacao-textos',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'contexto-historico-texto',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '02. Relação do texto com seu contexto histórico',
+            description: 'Relações entre produção textual, época, condições sociais, culturais e históricas.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'denotacao-conotacao',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '03. Denotação e conotação',
+            description: 'Sentidos literal e figurado das palavras conforme o contexto.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'tipos-discurso',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '04. Discurso direto, indireto e indireto livre',
+            description: 'Marcas linguísticas e efeitos de sentido dos diferentes modos de representar a fala e o pensamento.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'intertextualidade',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '05. Intertextualidade',
+            description: 'Diálogo entre textos: citação, alusão, paráfrase, paródia e outras relações.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'figuras-linguagem',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '06. Figuras de linguagem',
+            description: 'Recursos expressivos e efeitos de sentido produzidos pela linguagem figurada.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'sinonimia-antonimia',
+            module: 1,
+            moduleTitle: 'Texto e interpretação',
+            name: '07. Sinonímia e antonímia',
+            description: 'Relações de sentido entre palavras e expressões em diferentes contextos.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+
+        // MÓDULO 2 — ORTOGRAFIA E CONVENÇÕES
+
+        {
+            id: 'ortografia-acentuacao',
+            module: 2,
+            moduleTitle: 'Ortografia e convenções',
+            name: '08. Ortografia e acentuação',
+            description: 'Emprego da grafia oficial, regras de acentuação e casos relevantes.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'crase',
+            module: 2,
+            moduleTitle: 'Ortografia e convenções',
+            name: '09. Emprego do sinal indicativo de crase',
+            description: 'Condições de ocorrência, casos obrigatórios, proibidos e facultativos.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'pontuacao',
+            module: 2,
+            moduleTitle: 'Ortografia e convenções',
+            name: '10. Pontuação',
+            description: 'Emprego dos sinais de pontuação e efeitos de sentido.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+
+        // MÓDULO 3 — MORFOLOGIA
+
+        {
+            id: 'formacao-palavras',
+            module: 3,
+            moduleTitle: 'Morfologia',
+            name: '11. Elementos estruturais e processos de formação de palavras',
+            description: 'Radicais, afixos, composição, derivação e demais processos.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'pronomes',
+            module: 3,
+            moduleTitle: 'Morfologia',
+            name: '12. Pronomes',
+            description: 'Classificação, emprego, referenciação e colocação pronominal.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'flexao-nominal-verbal',
+            module: 3,
+            moduleTitle: 'Morfologia',
+            name: '13. Flexão nominal e flexão verbal',
+            description: 'Flexões de gênero, número, pessoa, tempo, modo e voz.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+
+        // MÓDULO 4 — SINTAXE
+
+        {
+            id: 'morfossintaxe',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '14. Morfossintaxe',
+            description: 'Relações entre classes de palavras e funções sintáticas.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'concordancia',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '15. Concordância nominal e verbal',
+            description: 'Regras gerais e casos especiais de concordância.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'vozes-verbais',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '16. Vozes do verbo',
+            description: 'Voz ativa, passiva e reflexiva; transformação e efeitos de sentido.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'correlacao-tempos-modos',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '17. Correlação de tempos e modos verbais',
+            description: 'Articulação temporal e modal entre orações.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'regencia',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '18. Regência nominal e verbal',
+            description: 'Relações de dependência e emprego de preposições.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'coordenacao-subordinacao',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '19. Coordenação e subordinação',
+            description: 'Orações coordenadas e subordinadas e seus valores.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'conectivos',
+            module: 4,
+            moduleTitle: 'Sintaxe',
+            name: '20. Conectivos',
+            description: 'Conjunções, advérbios e expressões que estabelecem relações lógico-semânticas.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+
+        // MÓDULO 5 — REDAÇÃO OFICIAL
+
+        {
+            id: 'redacao-oficial',
+            module: 5,
+            moduleTitle: 'Redação Oficial',
+            name: '21. Redação Oficial',
+            description: 'Princípios, características, padrão formal e comunicações oficiais.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+
+        // MÓDULO 6 — REDAÇÃO E REESTRUTURAÇÃO
+
+        {
+            id: 'frases-corretas-incorretas',
+            module: 6,
+            moduleTitle: 'Redação e reestruturação',
+            name: '22. Reconhecimento de frases corretas e incorretas',
+            description: 'Análise de adequação gramatical, clareza e correção.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'organizacao-oracoes-periodos',
+            module: 6,
+            moduleTitle: 'Redação e reestruturação',
+            name: '23. Organização e reorganização de orações e períodos',
+            description: 'Ordenação, articulação e reestruturação sintática.',
+            blocks: 5,
+            questionsPerBlock: 10
+        },
+
+        {
+            id: 'equivalencia-transformacao-estruturas',
+            module: 6,
+            moduleTitle: 'Redação e reestruturação',
+            name: '24. Equivalência e transformação de estruturas',
+            description: 'Reescrita com preservação de sentido, correção e relações sintáticas.',
+            blocks: 5,
+            questionsPerBlock: 10
+        }
+
+    ]
+}
+
     },
 
     // ==========================================
