@@ -55,7 +55,7 @@
 
             <div>
                 <b id="topicCount">1</b>
-                <span>tema disponível</span>
+                <span>temas disponíveis</span>
             </div>
 
             <div>
@@ -79,23 +79,25 @@
             <div id="overallBar"></div>
         </div>
 
+        <div class="progress-meta">
+            <span id="answeredCount">0 questões respondidas</span>
 
-<div class="progress-meta">
-    <span id="answeredCount">0 questões respondidas</span>
+            <div class="progress-actions">
+                <span id="correctCount">0 acertos</span>
 
-    <div class="progress-actions">
-        <span id="correctCount">0 acertos</span>
-
-        <button id="refreshMaterial" class="refresh-button" type="button">
-            ↻ Atualizar Material
-        </button>
-    </div>
-</div>
-
-        
+                <button
+                    id="refreshMaterial"
+                    class="refresh-button"
+                    type="button"
+                >
+                    ↻ Atualizar Material
+                </button>
+            </div>
+        </div>
     </section>
 
     <section id="homeSection">
+
         <div class="section-head">
             <div>
                 <span class="eyebrow">TRILHA DE APRENDIZAGEM</span>
@@ -106,9 +108,11 @@
         <div id="breadcrumb" class="breadcrumb hidden"></div>
 
         <div id="catalog" class="block-grid"></div>
+
     </section>
 
     <section id="readingSection" class="reading-view hidden">
+
         <div class="view-top">
             <button id="backFromReading" class="return-button">
                 ← Retornar aos temas
@@ -118,6 +122,7 @@
         </div>
 
         <div id="readingContent"></div>
+
     </section>
 
     <section id="quizSection" class="quiz-panel hidden">
@@ -133,6 +138,7 @@
         </div>
 
         <div class="section-head quiz-heading">
+
             <div>
                 <span class="eyebrow" id="questionCounter">
                     QUESTÃO 1 DE 10
@@ -144,6 +150,7 @@
             <span id="blockScore" class="score-chip">
                 0/10
             </span>
+
         </div>
 
         <div class="progress-track">
@@ -158,7 +165,6 @@
             aria-live="polite"
         ></div>
 
-        <!-- Os dois botões permanecem sempre visíveis. -->
         <div class="quiz-actions">
 
             <button
@@ -179,11 +185,12 @@
 
         </div>
 
-        <!-- Mantido para compatibilidade com o JavaScript anterior. -->
         <div id="finishArea" class="finish-area hidden">
+
             <button id="finishBlock" class="primary wide">
                 Concluir bloco e ver resultado
             </button>
+
         </div>
 
     </section>
@@ -205,6 +212,7 @@
         <div id="answerReview"></div>
 
         <div class="result-actions">
+
             <button id="backBlocks" class="return-button">
                 ← Retornar aos temas
             </button>
@@ -212,11 +220,13 @@
             <button id="retryBlock" class="primary">
                 Refazer bloco
             </button>
+
         </div>
 
     </section>
 
     <footer>
+
         <span>
             Material de treinamento — questões inéditas em estilo FCC,
             salvo indicação em contrário.
@@ -225,6 +235,7 @@
         <span>
             Seu progresso fica salvo neste navegador.
         </span>
+
     </footer>
 
 </main>
