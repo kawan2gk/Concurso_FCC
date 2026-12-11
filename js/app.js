@@ -114,7 +114,6 @@ function renderProgress() {
     correctCount.textContent = correct + ' acertos';
     answeredCount.textContent = done + ' questões respondidas';
 
-    // Exibe primeiro os acertos e depois as questões respondidas.
     if (correctCount.parentElement === answeredCount.parentElement) {
         correctCount.parentElement.insertBefore(
             correctCount,
@@ -122,7 +121,6 @@ function renderProgress() {
         );
     }
 
-    // Aumenta a fonte dos dois indicadores em 2px.
     correctCount.style.fontSize = '16px';
     answeredCount.style.fontSize = '16px';
 
@@ -219,16 +217,37 @@ function renderTopics(id) {
         return;
     }
 
-    d.topics.forEach(t =>
+    // AGRUPAMENTO DOS TÓPICOS POR MÓDULO.
+
+    let currentModule = null;
+
+    d.topics.forEach(t => {
+
+        if (t.module && t.module !== currentModule) {
+            currentModule = t.module;
+
+            const moduleHeading = document.createElement('div');
+
+            moduleHeading.className = 'module-heading full-row';
+
+            moduleHeading.innerHTML = `
+                <span class="eyebrow">MÓDULO ${t.module}</span>
+                <h3>${t.moduleTitle || 'Conteúdo programático'}</h3>
+            `;
+
+            $('#catalog').append(moduleHeading);
+        }
+
         $('#catalog').append(
             card(
                 t.name,
                 t.description,
-                `${t.blocks} blocos`,
+                t.blocks ? `${t.blocks} blocos` : 'Conteúdo em preparação',
                 () => renderBlocks(t)
             )
-        )
-    );
+        );
+
+    });
 }
 
 function renderReadingContent(reading) {
@@ -369,6 +388,7 @@ function renderBlocks(topic) {
     grid.className = 'block-grid full-row';
 
     for (let n = 1; n <= topic.blocks; n++) {
+
         const r = state.completed[
             `${topic.id}-bloco-${n}`
         ];
@@ -534,13 +554,11 @@ function renderQuestion() {
             });
         });
 
-    // Botão de validação: opcional.
     $('#validateAnswer').classList.remove('hidden');
 
     $('#validateAnswer').disabled =
         !state.selected || state.validated;
 
-    // Botão de próxima questão: sempre disponível.
     $('#nextQuestion').classList.remove('hidden');
 
     $('#nextQuestion').disabled = false;
@@ -625,7 +643,6 @@ function recordCurrent() {
 }
 
 function advanceQuestion() {
-    // Não exige validação para avançar.
     recordCurrent();
 
     if (state.index < state.questions.length - 1) {
@@ -662,7 +679,6 @@ function showResult() {
     const score =
         state.results.filter(r => r.correct).length;
 
-    // Mantém sempre o maior resultado já obtido neste bloco.
     const previousResult = state.completed[key()];
 
     const bestScore = Math.max(
@@ -716,7 +732,6 @@ function showResult() {
     showOnly('resultSection');
 }
 
-// RETORNA À TELA DOS BLOCOS DO TEMA ATUAL.
 function backToBlocks() {
     if (!state.topic) {
         renderDisciplines();
@@ -726,13 +741,12 @@ function backToBlocks() {
     renderBlocks(state.topic);
 }
 
-// Botões de navegação.
+// NAVEGAÇÃO
+
 $('#backHome').onclick = backToBlocks;
 
-// Botão de retorno da leitura: volta aos blocos do tema.
 $('#backFromReading').onclick = backToBlocks;
 
-// Botão de retorno dos resultados: volta aos blocos do tema.
 $('#backBlocks').onclick = backToBlocks;
 
 $('#retryBlock').onclick = () =>
@@ -744,7 +758,8 @@ $('#nextQuestion').onclick = advanceQuestion;
 
 $('#finishBlock').onclick = advanceQuestion;
 
-// Apagar progresso.
+// APAGAR PROGRESSO
+
 $('#resetProgress').onclick = () => {
     if (
         confirm(
@@ -762,7 +777,8 @@ $('#resetProgress').onclick = () => {
     }
 };
 
-// BOTÃO ATUALIZAR MATERIAL.
+// ATUALIZAR MATERIAL
+
 const refreshButton = $('#refreshMaterial');
 
 if (refreshButton) {
@@ -771,12 +787,16 @@ if (refreshButton) {
         this.textContent = 'Atualizando...';
 
         const url = new URL(window.location.href);
-        url.searchParams.set('atualizar', Date.now().toString());
+
+        url.searchParams.set(
+            'atualizar',
+            Date.now().toString()
+        );
 
         window.location.replace(url.toString());
     });
 }
 
-// INICIALIZAÇÃO DA PÁGINA.
-renderDisciplines();
+// INICIALIZAÇÃO
 
+renderDisciplines();
