@@ -498,13 +498,13 @@ window.STUDY_CATALOG = [
             },
 
             {
-                id: 'armazenamento-nuvem',
+                id: 'armazenamento-compartilhamento-nuvem',
                 name: '14. Armazenamento em nuvem',
                 description: 'Computação em nuvem, armazenamento, sincronização, compartilhamento e serviços digitais.',
-                readingFile: 'leituras/nocoes-informatica/armazenamento-nuvem.js',
-                readingSet: 'armazenamento-nuvem',
-                file: 'questoes/nocoes-informatica/armazenamento-nuvem/blocos.js',
-                questionSet: 'armazenamento-nuvem',
+                readingFile: 'leituras/nocoes-informatica/armazenamento-compartilhamento-nuvem.js',
+                readingSet: 'armazenamento-compartilhamento-nuvem',
+                file: 'questoes/nocoes-informatica/armazenamento-compartilhamento-nuvem/blocos.js',
+                questionSet: 'armazenamento-compartilhamento-nuvem',
                 blocks: 5,
                 questionsPerBlock: 10
             },
