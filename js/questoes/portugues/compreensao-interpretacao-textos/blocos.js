@@ -204,3 +204,207 @@ window.QUESTION_SETS['compreensao-interpretacao-textos'] = [
 }
 
 ];
+
+window.QUESTION_SETS['compreensao-interpretacao-textos'].push(
+
+{
+"id":"pt01-q26","block":3,
+"question":"Leia: “A pesquisa ouviu 800 pessoas de diferentes faixas etárias.” Qual informação NÃO está autorizada pelo trecho?",
+"options":["A pesquisa envolveu pessoas.","Foram ouvidas 800 pessoas.","Havia diversidade de faixas etárias.","Todas as pessoas entrevistadas tinham a mesma idade.","O dado refere-se ao número de participantes ouvidos."],
+"answer":"D",
+"explanation":"O trecho afirma justamente que havia diferentes faixas etárias."
+},
+
+{
+"id":"pt01-q27","block":3,
+"question":"Leia: “A leitura frequente amplia o repertório linguístico. Além disso, favorece o contato com diferentes pontos de vista.” A expressão “Além disso” introduz",
+"options":["uma adição.","uma oposição.","uma condição.","uma conclusão contrária.","uma explicação causal."],
+"answer":"A",
+"explanation":"O conectivo acrescenta outro benefício à leitura."
+},
+
+{
+"id":"pt01-q28","block":3,
+"question":"Leia: “O texto foi publicado em um boletim destinado aos servidores municipais e apresenta mudanças nos procedimentos internos.” O público-alvo mais provável é",
+"options":["turistas estrangeiros.","servidores municipais.","crianças em idade pré-escolar.","consumidores de produtos agrícolas.","leitores de literatura fantástica."],
+"answer":"B",
+"explanation":"O suporte e o assunto indicam como destinatários os servidores municipais."
+},
+
+{
+"id":"pt01-q29","block":3,
+"question":"Leia: “Sem planejamento, a expansão do serviço pode gerar custos que não estavam previstos.” O enunciado expressa",
+"options":["uma certeza de que os custos já ocorreram.","uma possibilidade condicionada à falta de planejamento.","uma ordem para interromper o serviço.","uma descrição de custos já pagos.","uma conclusão de que planejar é inútil."],
+"answer":"B",
+"explanation":"“Pode gerar” apresenta possibilidade, e “sem planejamento” delimita a condição."
+},
+
+{
+"id":"pt01-q30","block":3,
+"question":"Leia: “O autor reconhece os benefícios da tecnologia, mas alerta para o uso sem critérios.” A posição do autor é",
+"options":["inteiramente contrária à tecnologia.","favorável a qualquer uso tecnológico.","equilibrada: reconhece benefícios e aponta riscos do uso indiscriminado.","indiferente aos efeitos da tecnologia.","defensora da proibição de toda tecnologia."],
+"answer":"C",
+"explanation":"O trecho combina reconhecimento de benefícios com alerta crítico."
+},
+
+{
+"id":"pt01-q31","block":4,
+"question":"Leia: “A chuva diminuiu no fim da tarde. Mesmo assim, o jogo foi transferido para o dia seguinte.” O trecho informa que",
+"options":["a diminuição da chuva impediu a transferência.","o jogo ocorreu normalmente naquela tarde.","a transferência foi mantida apesar da diminuição da chuva.","o jogo foi cancelado definitivamente.","a chuva começou depois do jogo."],
+"answer":"C",
+"explanation":"“Mesmo assim” indica que a transferência ocorreu apesar da mudança no clima."
+},
+
+{
+"id":"pt01-q32","block":4,
+"question":"Leia: “A campanha não pretende punir os usuários, e sim conscientizá-los.” A expressão “e sim” introduz",
+"options":["uma correção que esclarece o objetivo da campanha.","uma consequência da punição.","uma condição para o uso.","uma comparação entre campanhas.","uma dúvida do autor."],
+"answer":"A",
+"explanation":"A construção corrige uma possível interpretação e explicita a finalidade de conscientizar."
+},
+
+{
+"id":"pt01-q33","block":4,
+"question":"Leia: “O documento deverá ser enviado até terça-feira, preferencialmente em formato PDF.” De acordo com o texto, o formato PDF é",
+"options":["obrigatório em qualquer circunstância.","proibido.","preferencial, mas não apresentado como exigência absoluta.","o único formato tecnicamente possível.","irrelevante para o envio."],
+"answer":"C",
+"explanation":"O advérbio “preferencialmente” indica preferência, não obrigação absoluta."
+},
+
+{
+"id":"pt01-q34","block":4,
+"question":"Leia: “A autora retoma uma expressão conhecida do público e a modifica para criticar o consumismo.” Esse procedimento sugere",
+"options":["ausência de diálogo com outros textos.","uso de referência reconhecível para produzir novo sentido crítico.","reprodução literal sem intenção expressiva.","emprego exclusivo de linguagem técnica.","impossibilidade de interpretação."],
+"answer":"B",
+"explanation":"A retomada modificada de uma expressão conhecida é uma forma de diálogo intertextual."
+},
+
+{
+"id":"pt01-q35","block":4,
+"question":"Leia: “O parque, que estava fechado havia meses, voltou a receber visitantes.” A oração entre vírgulas",
+"options":["restringe o sentido de parque, identificando apenas um entre vários.","acrescenta uma informação explicativa sobre o parque.","indica a causa do fechamento.","apresenta a fala de um visitante.","contradiz a informação principal."],
+"answer":"B",
+"explanation":"A oração adjetiva explicativa, isolada por vírgulas, acrescenta informação sobre o parque."
+},
+
+{
+"id":"pt01-q36","block":4,
+"question":"Leia: “O estudo aponta uma associação entre sono adequado e melhor desempenho, mas não afirma que um fator seja a única causa do outro.” O texto adverte contra",
+"options":["a leitura cuidadosa dos dados.","a transformação de associação em causalidade exclusiva.","a divulgação de resultados científicos.","o estudo do sono.","a comparação de desempenhos."],
+"answer":"B",
+"explanation":"O trecho distingue associação de causalidade única e exclusiva."
+},
+
+{
+"id":"pt01-q37","block":4,
+"question":"Leia: “A iniciativa começou em duas escolas e poderá ser ampliada caso os resultados sejam positivos.” É correto afirmar que",
+"options":["a ampliação já ocorreu em todas as escolas.","a expansão depende de uma condição.","os resultados foram necessariamente negativos.","a iniciativa terminou.","a iniciativa começou em todas as escolas."],
+"answer":"B",
+"explanation":"A expressão “caso” introduz a condição para a possível ampliação."
+},
+
+{
+"id":"pt01-q38","block":4,
+"question":"Leia: “O artigo apresenta dados, compara experiências e, ao final, defende a adoção de medidas preventivas.” O texto é predominantemente",
+"options":["instrucional, pois ensina uma receita.","argumentativo, pois sustenta uma posição.","narrativo, pois relata uma aventura.","poético, pois organiza versos.","descritivo, pois lista características físicas."],
+"answer":"B",
+"explanation":"A defesa de medidas com apoio em dados e comparações caracteriza argumentação."
+},
+
+{
+"id":"pt01-q39","block":4,
+"question":"Leia: “A palavra ‘rede’, no texto, designa o conjunto de unidades de atendimento, e não um objeto feito de fios.” Para determinar esse sentido, o leitor deve considerar",
+"options":["apenas a primeira acepção encontrada no dicionário.","o contexto em que a palavra foi empregada.","a quantidade de letras da palavra.","a ordem alfabética.","somente a pronúncia."],
+"answer":"B",
+"explanation":"O contexto seleciona o sentido adequado de uma palavra polissêmica."
+},
+
+{
+"id":"pt01-q40","block":4,
+"question":"Leia: “O texto informa que as inscrições terminam no dia 20. Não informa, porém, que haverá prorrogação.” A conclusão mais adequada é",
+"options":["as inscrições certamente serão prorrogadas.","a prorrogação está confirmada.","não há base textual para afirmar que haverá prorrogação.","o prazo termina depois do dia 20.","as inscrições foram canceladas."],
+"answer":"C",
+"explanation":"A ausência de informação não autoriza afirmar a ocorrência de prorrogação."
+},
+
+{
+"id":"pt01-q41","block":5,
+"question":"Leia: “A escola implantou hortas pedagógicas. Nas atividades, os estudantes acompanham o crescimento das plantas e discutem alimentação e meio ambiente.” A finalidade principal do projeto é",
+"options":["substituir todas as aulas por atividades agrícolas.","articular aprendizagem prática a temas ambientais e alimentares.","produzir alimentos exclusivamente para venda.","impedir o estudo de conteúdos científicos.","reduzir o contato dos estudantes com a natureza."],
+"answer":"B",
+"explanation":"As atividades relacionam observação prática e discussão de temas educacionais."
+},
+
+{
+"id":"pt01-q42","block":5,
+"question":"Leia: “O texto é dirigido aos moradores do condomínio e solicita que evitem deixar objetos nos corredores.” O gênero/finalidade mais provável é",
+"options":["comunicado de orientação aos moradores.","poema épico.","notícia internacional.","verbete enciclopédico.","conto de mistério."],
+"answer":"A",
+"explanation":"O destinatário específico e a solicitação prática são próprios de um comunicado."
+},
+
+{
+"id":"pt01-q43","block":5,
+"question":"Leia: “A proposta parece simples; sua execução, contudo, exige coordenação entre diferentes setores.” O conectivo “contudo” poderia ser substituído, sem alteração essencial, por",
+"options":["portanto.","porque.","entretanto.","assim.","logo."],
+"answer":"C",
+"explanation":"“Contudo” e “entretanto” exprimem oposição."
+},
+
+{
+"id":"pt01-q44","block":5,
+"question":"Leia: “O pesquisador afirma que os resultados são preliminares e que novas etapas serão necessárias.” A afirmação indica",
+"options":["certeza de que não haverá novas pesquisas.","caráter provisório dos resultados.","conclusão definitiva do estudo.","inexistência de resultados.","recusa em divulgar dados."],
+"answer":"B",
+"explanation":"“Preliminares” e a necessidade de novas etapas mostram que as conclusões ainda são provisórias."
+},
+
+{
+"id":"pt01-q45","block":5,
+"question":"Leia: “A notícia apresenta o anúncio da obra, o prazo previsto e a declaração do órgão responsável.” A organização do texto busca principalmente",
+"options":["informar sobre uma ação e seus dados principais.","ensinar o leitor a construir uma obra.","defender uma opinião pessoal sem fatos.","contar uma história fictícia.","convencer o leitor a comprar um produto."],
+"answer":"A",
+"explanation":"Os elementos listados são informações típicas de uma notícia ou informe."
+},
+
+{
+"id":"pt01-q46","block":5,
+"question":"Leia: “O autor cita a opinião contrária antes de apresentar sua resposta.” Esse recurso argumentativo permite",
+"options":["ignorar posições divergentes.","dialogar com uma objeção e procurar refutá-la ou respondê-la.","eliminar a necessidade de argumentos.","transformar o texto em instrução.","provar que toda opinião contrária é falsa."],
+"answer":"B",
+"explanation":"A apresentação de uma objeção seguida de resposta é estratégia de argumentação."
+},
+
+{
+"id":"pt01-q47","block":5,
+"question":"Leia: “Apenas os candidatos com inscrição confirmada poderão acessar a sala virtual.” A condição de acesso é",
+"options":["ter iniciado o preenchimento do formulário.","ter inscrição confirmada.","conhecer o fiscal da prova.","ter acessado a sala em outro dia.","possuir qualquer cadastro na plataforma."],
+"answer":"B",
+"explanation":"A expressão “com inscrição confirmada” delimita explicitamente quem poderá acessar."
+},
+
+{
+"id":"pt01-q48","block":5,
+"question":"Leia: “O texto começa relatando um problema cotidiano e termina sugerindo uma mudança de hábito.” A progressão textual conduz o leitor",
+"options":["de uma situação-problema a uma proposta de ação.","de uma solução para um problema inexistente.","de uma descrição para uma lista sem relação.","de uma tese para sua negação obrigatória.","de uma instrução para uma narrativa fantástica."],
+"answer":"A",
+"explanation":"O texto apresenta primeiro o problema e depois propõe uma mudança."
+},
+
+{
+"id":"pt01-q49","block":5,
+"question":"Leia: “O levantamento abrangeu escolas urbanas e rurais, mas não incluiu instituições privadas.” É correto concluir que",
+"options":["todas as escolas do país foram incluídas.","o levantamento contemplou escolas urbanas e rurais, com exclusão das privadas.","somente escolas privadas participaram.","não houve escolas rurais na pesquisa.","o levantamento não delimitou seu universo."],
+"answer":"B",
+"explanation":"A frase delimita a abrangência e explicita a exclusão das instituições privadas."
+},
+
+{
+"id":"pt01-q50","block":5,
+"question":"Leia: “A leitura atenta permite reconhecer não apenas o que o texto afirma, mas também os limites do que se pode concluir.” A ideia sintetiza a orientação de que",
+"options":["toda interpretação pessoal é válida.","o leitor deve inferir sem considerar as palavras utilizadas.","a interpretação precisa apoiar-se nas pistas e respeitar os limites textuais.","o contexto deve ser ignorado.","somente informações implícitas importam."],
+"answer":"C",
+"explanation":"A interpretação válida combina pistas do texto e controle contra extrapolações."
+}
+
+);
