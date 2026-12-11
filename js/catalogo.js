@@ -522,13 +522,13 @@ window.STUDY_CATALOG = [
             },
 
             {
-                id: 'ia-generativa',
+                id: 'ia-generativa-copilot-gemini',
                 name: '16. Inteligência Artificial generativa',
                 description: 'Conceitos de IA generativa, modelos de linguagem, geração de conteúdo, aplicações e limitações.',
-                readingFile: 'leituras/nocoes-informatica/ia-generativa.js',
-                readingSet: 'ia-generativa',
-                file: 'questoes/nocoes-informatica/ia-generativa/blocos.js',
-                questionSet: 'ia-generativa',
+                readingFile: 'leituras/nocoes-informatica/ia-generativa-copilot-gemini.js',
+                readingSet: 'ia-generativa-copilot-gemini',
+                file: 'questoes/nocoes-informatica/ia-generativa-copilot-gemini/blocos.js',
+                questionSet: 'ia-generativa-copilot-gemini',
                 blocks: 5,
                 questionsPerBlock: 10
             },
