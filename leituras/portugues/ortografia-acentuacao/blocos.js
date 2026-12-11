@@ -93,16 +93,16 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
     {
         id: 'pt08-b1-q7',
         block: 1,
-        question: `A alternativa que apresenta a palavra corretamente grafada é:`,
+        question: `Assinale a alternativa em que a palavra está grafada corretamente.`,
         options: [
             'Excessão.',
-            'Excessivo.',
-            'Excecionalidade.',
             'Exceção.',
-            'Excessão e excessivo.'
+            'Esceção.',
+            'Excesssão.',
+            'Eceção.'
         ],
-        answer: 'D',
-        explanation: 'Exceção é a grafia correta. Excessivo também está correto, mas a alternativa D é a única que apresenta a forma solicitada sem erro. A alternativa B também contém uma palavra correta; por isso, esta questão deve ser interpretada como identificação da grafia correta entre as formas apresentadas, e a alternativa D é a resposta pretendida.'
+        answer: 'B',
+        explanation: 'A grafia oficial é exceção, com XC e Ç. As demais formas estão incorretas.'
     },
     {
         id: 'pt08-b1-q8',
@@ -145,7 +145,6 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
         ],
         answer: 'C',
         explanation: 'Nascer, crescer e exceção são as grafias corretas. Observe o emprego de SC em nascer e crescer e de XC em exceção.'
-
     },
 
     // =====================================================
@@ -291,7 +290,6 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
         ],
         answer: 'A',
         explanation: 'Emprega-se hífen quando o prefixo termina em vogal e o segundo elemento começa com a mesma vogal. Assim, a grafia correta é anti-inflamatório.'
-
     },
 
     // =====================================================
@@ -427,7 +425,7 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
     {
         id: 'pt08-b3-q10',
         block: 3,
-        question: `Assinale a alternativa em que todas as palavras estão corretamente grafadas quanto à acentuação.`,
+        question: `Assinale a alternativa em que todas as palavras estão corretamente acentuadas.`,
         options: [
             'Jovem, nuvens, parede.',
             'Jovém, núvens, parede.',
@@ -437,7 +435,6 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
         ],
         answer: 'A',
         explanation: 'Jovem, nuvens e parede são paroxítonas terminadas em EM, ENS e E, respectivamente. Essas terminações não exigem acento gráfico.'
-
     },
 
     // =====================================================
@@ -583,7 +580,6 @@ window.QUESTION_SETS['ortografia-acentuacao'] = [
         ],
         answer: 'B',
         explanation: 'Os acentos diferenciais de para e pelo foram eliminados. Pôde continua acentuado para distinguir o passado pode do presente.'
-
     },
 
     // =====================================================
