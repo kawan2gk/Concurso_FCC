@@ -663,5 +663,3 @@ window.QUESTION_SETS['transformacao-digital-administracao-publica'] = [
     explanation: "A transformação digital efetiva alinha tecnologia à finalidade pública, à legislação, às pessoas, aos processos e à avaliação de resultados."
   }
 ];
-
-];
