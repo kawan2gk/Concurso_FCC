@@ -36,6 +36,9 @@ const loadTopicFile = topic =>
 const loadReading = topic =>
     loadScript(topic.readingFile, 'o arquivo de leitura');
 
+const loadPractice = topic =>
+    loadScript(topic.practiceFile, 'o arquivo de propostas de redação');
+
 const state = {
     discipline: null,
     topic: null,
