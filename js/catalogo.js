@@ -313,19 +313,23 @@ window.STUDY_CATALOG = [
 
             // MÓDULO 5 — REDAÇÃO OFICIAL
 
-            {
-                id: 'redacao-oficial',
-                module: 5,
-                moduleTitle: 'Redação Oficial',
-                name: '21. Redação Oficial',
-                description: 'Princípios, características, padrão formal e comunicações oficiais.',
-                readingFile: 'leituras/portugues/redacao-oficial.js',
-                readingSet: 'redacao-oficial',
-                file: 'questoes/portugues/redacao-oficial/blocos.js',
-                questionSet: 'redacao-oficial',
-                blocks: 5,
-                questionsPerBlock: 10
-            }
+
+{
+    id: 'pratica-redacao',
+    module: 5,
+    moduleTitle: 'Prática de Redação',
+    name: '21. Prática de Redação',
+    description: 'Leitura de textos motivadores e propostas de redação para treinamento no estilo FCC.',
+
+    readingFile: 'leituras/portugues/pratica-redacao.js',
+    readingSet: 'pratica-redacao',
+
+    practiceFile: 'praticas/portugues/pratica-redacao/temas.js',
+    practiceSet: 'pratica-redacao',
+
+    practiceCount: 10
+},
+
 
         ]
     },
