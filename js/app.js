@@ -549,11 +549,6 @@ function openPracticeTopic(theme) {
     $('#returnToPracticeThemes').onclick = () => {
         renderBlocks(state.topic);
     };
-
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
 }
 
 
