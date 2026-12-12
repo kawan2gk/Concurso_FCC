@@ -327,6 +327,7 @@ async function openReading() {
     }
 }
 
+
 function renderBlocks(topic) {
     state.view = 'blocks';
     state.topic = topic;
@@ -357,10 +358,11 @@ function renderBlocks(topic) {
 
     showOnly('homeSection');
 
+    // CARTÃO DE LEITURA
     if (topic.readingFile) {
         const readingCard = card(
             'Leitura do tema',
-            'Acesse o material teórico, exemplos e resumo para revisão.',
+            'Acesse o material teórico e as orientações de estudo.',
             '',
             openReading,
             'reading-card'
@@ -372,6 +374,33 @@ function renderBlocks(topic) {
         $('#catalog').append(readingCard);
     }
 
+    // TRATAMENTO ESPECIAL PARA PRÁTICA DE REDAÇÃO
+    if (topic.practiceFile) {
+        const heading = document.createElement('div');
+
+        heading.className =
+            'section-head block-list-heading full-row';
+
+        heading.innerHTML = `
+            <div>
+                <span class="eyebrow">TREINAMENTO</span>
+                <h2>Propostas de redação</h2>
+                <p>Escolha um tema para ler o texto motivador e conhecer a proposta.</p>
+            </div>
+        `;
+
+        $('#catalog').append(heading);
+
+        const grid = document.createElement('div');
+
+        grid.className = 'block-grid full-row';
+
+        openPracticeMenu(grid);
+
+        return;
+    }
+
+    // FUNCIONAMENTO NORMAL DOS BLOCOS DE QUESTÕES
     const heading = document.createElement('div');
 
     heading.className =
@@ -391,7 +420,6 @@ function renderBlocks(topic) {
     grid.className = 'block-grid full-row';
 
     for (let n = 1; n <= topic.blocks; n++) {
-
         const r = state.completed[
             `${topic.id}-bloco-${n}`
         ];
@@ -430,6 +458,104 @@ function renderBlocks(topic) {
 
     renderProgress();
 }
+
+
+async function openPracticeMenu(container) {
+    try {
+        await loadPractice(state.topic);
+
+        const topics =
+            window.PRACTICE_SETS?.[state.topic.practiceSet];
+
+        if (!topics || !topics.length) {
+            throw new Error(
+                'As propostas de redação não foram encontradas.'
+            );
+        }
+
+        topics.forEach((theme, index) => {
+            const item = card(
+                theme.title,
+                'Texto motivador e proposta de redação.',
+                '',
+                () => openPracticeTopic(theme),
+                'practice-card'
+            );
+
+            item.querySelector('.block-number').textContent =
+                String(index + 1).padStart(2, '0');
+
+            item.querySelector('.status').textContent =
+                'Ler proposta';
+
+            container.append(item);
+        });
+
+        $('#catalog').append(container);
+
+    } catch (err) {
+        alert(err.message);
+    }
+}
+
+
+function openPracticeTopic(theme) {
+    state.view = 'practice-topic';
+
+    $('#readingContent').innerHTML = `
+        <div class="reading-heading">
+            <span class="eyebrow">PRÁTICA DE REDAÇÃO</span>
+
+            <h2>${theme.title}</h2>
+
+            <p>
+                Leia atentamente o texto motivador e, em seguida,
+                observe a proposta de redação.
+            </p>
+        </div>
+
+        <section class="reading-section">
+            <h3>Texto motivador</h3>
+
+            <div class="motivating-text">
+                ${theme.motivatingText}
+            </div>
+        </section>
+
+        <section class="reading-section proposal-section">
+            <h3>Proposta de redação</h3>
+
+            <div class="proposal-content">
+                <p>${theme.proposal}</p>
+            </div>
+        </section>
+
+        <div class="reading-footer">
+            <button
+                type="button"
+                class="return-button"
+                id="returnToPracticeThemes"
+            >
+                ← Voltar aos temas
+            </button>
+        </div>
+    `;
+
+    showOnly('readingSection');
+
+    $('#backFromReading').textContent =
+        '← Voltar aos temas';
+
+    $('#returnToPracticeThemes').onclick = () => {
+        renderBlocks(state.topic);
+    };
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
 
 async function startBlock(n) {
     try {
