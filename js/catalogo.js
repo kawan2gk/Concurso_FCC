@@ -434,7 +434,7 @@ window.STUDY_CATALOG = [
         "file": "questoes/geografia-historia-maranhao/oligarquias-politica-maranhao/blocos.js",
         "questionSet": "oligarquias-politica-maranhao"
       }
-  }
+  }]
 
   {
     "id":"lingua-portuguesa",
