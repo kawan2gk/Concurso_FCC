@@ -1,7 +1,7 @@
 
 window.STUDY_READINGS = window.STUDY_READINGS || {};
 
-window.STUDY_READINGS['economia-agroexportadora-periodo-colonial'] = {
+window.STUDY_READINGS['economia-agroexportadora-colonial'] = {
   title: "Economia Agroexportadora no Período Colonial",
 
   intro: `
