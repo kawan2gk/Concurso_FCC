@@ -1,7 +1,7 @@
 
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
-window.QUESTION_SETS['escravidao-africana-sociedade-maranhense'] = [
+window.QUESTION_SETS['escravidao-africana-maranhao'] = [
 
   // =====================================================
   // BLOCO 1 — PRESENÇA AFRICANA E TRÁFICO TRANSATLÂNTICO
