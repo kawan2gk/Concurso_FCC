@@ -11,15 +11,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A cultura popular maranhense foi construída ao longo de um processo histórico marcado pelo encontro de diferentes povos e tradições. As contribuições indígenas, africanas e europeias participaram da formação de costumes, celebrações, expressões religiosas, manifestações musicais e práticas comunitárias que permanecem presentes na sociedade.
 
-        Considerando esse processo de formação cultural, é correto afirmar que:
-
-        A) a cultura maranhense resultou exclusivamente da influência portuguesa, sendo as demais contribuições pouco relevantes para sua formação.
-
-        B) as manifestações populares maranhenses representam tradições isoladas, sem relação com os processos históricos de formação da sociedade.
-
-        C) a diversidade cultural maranhense resulta de diferentes influências históricas, que foram incorporadas, transformadas e ressignificadas pelas comunidades.
-
-        D) as tradições indígenas e africanas desapareceram completamente após a formação das instituições coloniais.
+        Considerando esse processo de formação cultural, é correto afirmar que:,
 
         E) a cultura popular maranhense é constituída apenas por manifestações religiosas, não abrangendo música, dança, artesanato e outras expressões.`,
         options: {
@@ -37,17 +29,8 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Entre as manifestações culturais do Maranhão, o Bumba meu boi ocupa posição de destaque. Sua realização envolve música, dança, personagens, indumentárias, instrumentos e participação coletiva. Além do aspecto artístico, a manifestação está relacionada à memória, à religiosidade e ao sentimento de pertencimento das comunidades.
 
-        Nesse contexto, o Bumba meu boi deve ser compreendido como:
+        Nesse contexto, o Bumba meu boi deve ser compreendido como:,
 
-        A) uma manifestação cultural que reúne diferentes linguagens artísticas e expressa elementos da identidade maranhense.
-
-        B) uma apresentação exclusivamente teatral, sem participação de elementos musicais ou religiosos.
-
-        C) uma competição esportiva realizada durante o período junino.
-
-        D) uma tradição restrita aos espaços turísticos, sem participação das comunidades locais.
-
-        E) uma manifestação de origem exclusivamente europeia, sem influências de outras matrizes culturais.`,
         options: {
             A: 'Uma manifestação que reúne diferentes linguagens artísticas e expressa a identidade maranhense.',
             B: 'Uma apresentação exclusivamente teatral.',
@@ -63,17 +46,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A organização do Bumba meu boi envolve um ciclo festivo que não se limita às apresentações públicas. Os grupos passam por momentos de preparação, celebração religiosa, brincadas e encerramento. Essas etapas demonstram que a manifestação exige organização coletiva e continuidade dos conhecimentos tradicionais.
 
-        As quatro etapas tradicionalmente identificadas nesse ciclo são:
-
-        A) preparação, carnaval, apresentação e premiação.
-
-        B) ensaio, procissão, competição e encerramento.
-
-        C) batismo, desfile, julgamento e consagração.
-
-        D) ensaios, batismo, apresentações ou brincadas e morte do boi.
-
-        E) reunião, eleição, apresentação e registro cultural.`,
+        As quatro etapas tradicionalmente identificadas como:,
         options: {
             A: 'Preparação, carnaval, apresentação e premiação.',
             B: 'Ensaio, procissão, competição e encerramento.',
@@ -89,17 +62,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Durante os festejos juninos maranhenses, o Bumba meu boi participa de apresentações em arraiais, praças e comunidades. Entretanto, a preparação dos grupos ocorre durante todo o ano, envolvendo ensaios, confecção de indumentárias, organização de instrumentos e transmissão de conhecimentos entre os participantes.
 
-        A partir dessas características, pode-se concluir que:
-
-        A) o Bumba meu boi existe apenas durante o mês de junho, sem atividades preparatórias.
-
-        B) a continuidade da manifestação depende da participação comunitária e da transmissão de conhecimentos entre gerações.
-
-        C) a preparação dos grupos é realizada exclusivamente por instituições governamentais.
-
-        D) as apresentações públicas substituem completamente as tradições religiosas da manifestação.
-
-        E) a confecção de indumentárias e instrumentos não possui relação com a preservação cultural.`,
+        A partir dessas características, pode-se concluir que:,
         options: {
             A: 'A manifestação existe apenas durante o mês de junho.',
             B: 'A continuidade depende da participação comunitária e da transmissão de conhecimentos.',
@@ -115,17 +78,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `O reconhecimento de manifestações culturais por instituições nacionais e internacionais representa uma forma de valorização do patrimônio. No caso do Bumba meu boi, sua importância ultrapassou o reconhecimento regional, alcançando também o âmbito internacional.
 
-        Sobre esse reconhecimento, assinale a alternativa correta.
-
-        A) O Bumba meu boi foi reconhecido pela UNESCO em 2007 e pelo IPHAN em 2019.
-
-        B) O Bumba meu boi recebeu reconhecimento exclusivamente municipal, sem registro nacional.
-
-        C) O Bumba meu boi foi reconhecido pelo IPHAN em 2019 e pela UNESCO em 2021.
-
-        D) O reconhecimento internacional ocorreu antes de qualquer registro realizado no Brasil.
-
-        E) O Bumba meu boi foi registrado pelo IPHAN em 2011 e reconhecido pela UNESCO em 2019.`,
+        Sobre esse reconhecimento, assinale a alternativa correta.,
         options: {
             A: 'Reconhecimento pela UNESCO em 2007 e pelo IPHAN em 2019.',
             B: 'Reconhecimento exclusivamente municipal.',
@@ -141,17 +94,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A presença de diferentes personagens e participantes é uma das características do Bumba meu boi. Conforme o grupo e a tradição, podem aparecer figuras como o amo do boi, vaqueiros, índias, cazumbás e cantadores. Essa diversidade contribui para a construção da narrativa e para a identidade de cada grupo.
 
-        Considerando essa organização, é correto afirmar que:
-
-        A) todos os grupos devem utilizar exatamente os mesmos personagens e figurinos.
-
-        B) os personagens possuem exclusivamente funções administrativas, sem participação na apresentação.
-
-        C) a presença de personagens pode variar conforme a tradição e as características de cada grupo.
-
-        D) os cazumbás são obrigatórios em todas as apresentações de Bumba meu boi.
-
-        E) os cantadores não participam da construção musical da manifestação.`,
+        Considerando essa organização, é correto afirmar que:,
         options: {
             A: 'Todos os grupos utilizam obrigatoriamente os mesmos personagens.',
             B: 'Os personagens possuem apenas funções administrativas.',
@@ -167,17 +110,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `As festas juninas representam um dos períodos de maior visibilidade das manifestações culturais maranhenses. Nesse calendário, o Bumba meu boi aparece associado a celebrações religiosas e populares, com destaque para os festejos dedicados a santos católicos.
 
-        Entre as referências religiosas tradicionalmente associadas ao calendário junino estão:
-
-        A) Santo Antônio, São João, São Pedro e São Marçal.
-
-        B) São Francisco, Santa Luzia, São José e Nossa Senhora Aparecida.
-
-        C) São Sebastião, Santo Expedito, São Roque e São Bento.
-
-        D) São Judas Tadeu, Santa Rita, São Lucas e São Paulo.
-
-        E) São Miguel, São Gabriel, São Rafael e São João Batista.`,
+        Entre as referências religiosas tradicionalmente associadas ao calendário junino estão:,
         options: {
             A: 'Santo Antônio, São João, São Pedro e São Marçal.',
             B: 'São Francisco, Santa Luzia, São José e Nossa Senhora Aparecida.',
