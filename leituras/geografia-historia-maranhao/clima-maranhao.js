@@ -220,7 +220,7 @@ window.STUDY_READINGS['clima-maranhao'] = {
                 <p><strong>Atenção:</strong></p>
                 <p>Uma mesma região pode receber classificações diferentes conforme o método, a escala geográfica e os dados meteorológicos empregados.</p>
             `,
-            example: 'A classificação de Köppen utiliza códigos como Aw, Aw' e Am para identificar tipos climáticos encontrados em estudos sobre o Maranhão. A FCC pode cobrar a diferença entre os métodos de Köppen e Thornthwaite, pois eles utilizam critérios distintos.'
+            example: "A classificação de Köppen utiliza códigos como Aw, Aw' e Am para identificar tipos climáticos encontrados em estudos sobre o Maranhão. A FCC pode cobrar a diferença entre os métodos de Köppen e Thornthwaite, pois eles utilizam critérios distintos."
         },
 
         {
@@ -281,7 +281,7 @@ window.STUDY_READINGS['clima-maranhao'] = {
                     <li>Não confundir os sistemas atmosféricos com os fatores climáticos.</li>
                 </ul>
             `,
-            example: 'Atenção a três associações importantes: Norte e litoral — influência da ZCIT e chuvas concentradas principalmente no primeiro semestre; Sul — chuvas concentradas aproximadamente entre outubro e março; classificação de Köppen — tipos Aw, Aw' e Am. Essas relações ajudam a evitar erros em questões que misturam regiões, períodos chuvosos e sistemas atmosféricos.'
+            example: "Atenção a três associações importantes: Norte e litoral — influência da ZCIT e chuvas concentradas principalmente no primeiro semestre; Sul — chuvas concentradas aproximadamente entre outubro e março; classificação de Köppen — tipos Aw, Aw' e Am. Essas relações ajudam a evitar erros em questões que misturam regiões, períodos chuvosos e sistemas atmosféricos."
         }
 
     ],
