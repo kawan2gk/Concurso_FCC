@@ -391,15 +391,15 @@ window.STUDY_CATALOG = [
         "questionSet": "maranhao-segundo-reinado"
       },
       {
-        "id": "algodao-economia-maranhense",
+        "id": "algodao-transformacoes-economicas",
         "module": 2,
         "moduleTitle": "História do Maranhão",
         "name": "36. Algodão e transformações econômicas do Maranhão",
         "description": "Produção algodoeira, comércio, mudanças econômicas e relações sociais.",
-        "readingFile": "leituras/geografia-historia-maranhao/algodao-economia-maranhense.js",
-        "readingSet": "algodao-economia-maranhense",
-        "file": "questoes/geografia-historia-maranhao/algodao-economia-maranhense/blocos.js",
-        "questionSet": "algodao-economia-maranhense"
+        "readingFile": "leituras/geografia-historia-maranhao/algodao-transformacoes-economicas.js",
+        "readingSet": "algodao-transformacoes-economicas",
+        "file": "questoes/geografia-historia-maranhao/algodao-transformacoes-economicas/blocos.js",
+        "questionSet": "algodao-transformacoes-economicas"
       },
       {
         "id": "abolicionismo-abolicao-maranhao",
