@@ -105,7 +105,7 @@ function renderProgress() {
     );
 
     const total = allTopics().reduce(
-        (n, t) => n + (t.blocks || 0) * (t.questionsPerBlock || 0),
+        (n, t) => n + (t.blocks || 5) * (t.questionsPerBlock || 10),
         0
     );
 
