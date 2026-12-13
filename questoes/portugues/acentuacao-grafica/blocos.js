@@ -638,20 +638,22 @@ window.QUESTION_SETS['acentuacao-grafica'] = [
         explanation: 'Café e também são oxítonas acentuadas por terminarem em E e EM, respectivamente.'
     },
 
-    {
-        id: 'pt11-b5-q2',
-        block: 5,
-        question: `A frase em que todas as palavras estão corretamente acentuadas é:`,
-        options: [
-            'O público assistiu à apresentação do técnico.',
-            'O publico assistiu à apresentação do tecnico.',
-            'O público assistiu a apresentação do técnico.',
-            'O público assistiu à apresentação do técnico e do medico.',
-            'O público assistiu à apresentaçao do técnico.'
-        ],
-        answer: 'A',
-        explanation: 'Público é proparoxítona e técnico também é proparoxítona. Ambas recebem acento. A alternativa A apresenta as duas formas corretamente acentuadas.'
-    },
+
+{
+    id: 'pt11-b5-q2',
+    block: 5,
+    question: `A frase em que todas as palavras estão corretamente acentuadas é:`,
+    options: [
+        'O público assistiu à apresentação do técnico.',
+        'O publico assistiu à apresentação do técnico.',
+        'O publico assistiu a apresentação do técnico.',
+        'O público assistiu à apresentação do medico.',
+        'O público assistiu à apresentaçao do técnico.'
+    ],
+    answer: 'A',
+    explanation: 'Público é proparoxítona e técnico também é proparoxítona. Ambas recebem acento gráfico. As demais alternativas apresentam palavras com erros de acentuação.'
+},
+
 
     {
         id: 'pt11-b5-q3',
