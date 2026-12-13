@@ -1,7 +1,7 @@
 
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
-window.QUESTION_SETS['economia-agroexportadora-periodo-colonial'] = [
+window.QUESTION_SETS['economia-agroexportadora-colonial'] = [
 
   // =====================================================
   // BLOCO 1 — ECONOMIA MARANHENSE E PRIMEIRAS ATIVIDADES
