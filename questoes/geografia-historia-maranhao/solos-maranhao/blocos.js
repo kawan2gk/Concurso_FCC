@@ -3,16 +3,10 @@ window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 window.QUESTION_SETS['solos-maranhao'] = [
 
-  // =====================================================
-  // BLOCO 1 — FORMAÇÃO E CARACTERÍSTICAS DOS SOLOS
-  // =====================================================
+    // BLOCO 1 — FORMAÇÃO E CARACTERÍSTICAS DOS SOLOS
 
-  {
-    title: 'Bloco 1 — Formação e características dos solos',
-
-    questions: [
-
-      {
+    {
+        block: 1,
         question: 'A formação dos solos, processo denominado pedogênese, ocorre principalmente pela:',
         options: {
           A: 'Transformação dos materiais minerais e orgânicos pela ação de fatores ambientais ao longo do tempo.',
@@ -23,9 +17,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A pedogênese corresponde ao processo de formação dos solos, resultante da atuação conjunta de fatores como clima, organismos, relevo, material de origem e tempo.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'São considerados fatores clássicos de formação dos solos:',
         options: {
           A: 'Vegetação, urbanização, industrialização, relevo e altitude.',
@@ -36,9 +31,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'Os cinco fatores clássicos de formação dos solos são clima, organismos, relevo, material de origem e tempo.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'O intemperismo é um processo importante para a formação dos solos porque corresponde:',
         options: {
           A: 'À retirada de toda a água existente no perfil do solo.',
@@ -49,9 +45,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'O intemperismo promove a desagregação física e a decomposição química das rochas, contribuindo para a formação do material que dará origem ao solo.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'Em relação à influência do clima na formação dos solos, é correto afirmar que:',
         options: {
           A: 'A precipitação não interfere na transformação dos minerais.',
@@ -62,9 +59,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'Temperatura e precipitação influenciam a intensidade do intemperismo, a decomposição da matéria orgânica e a circulação da água no solo.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'A respeito da influência do relevo na formação dos solos, assinale a alternativa correta.',
         options: {
           A: 'O relevo não interfere na circulação da água.',
@@ -75,9 +73,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'O relevo interfere na circulação da água, na remoção de partículas e no acúmulo de materiais, influenciando as características dos solos.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'O processo de lixiviação corresponde:',
         options: {
           A: 'À remoção de substâncias solúveis pela água que atravessa o solo.',
@@ -88,9 +87,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A lixiviação é a remoção de substâncias solúveis pela água que percola o solo, podendo contribuir para a perda de determinados nutrientes.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'A matéria orgânica presente no solo é importante porque:',
         options: {
           A: 'Impede completamente a circulação de água.',
@@ -101,9 +101,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'A matéria orgânica contribui para a melhoria da estrutura, da retenção de água, da atividade biológica e da ciclagem de nutrientes.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'O perfil do solo corresponde:',
         options: {
           A: 'À representação horizontal dos limites de um município.',
@@ -114,9 +115,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'O perfil do solo é uma seção vertical na qual podem ser observados os horizontes e suas diferentes características.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'O horizonte A caracteriza-se, geralmente, por:',
         options: {
           A: 'Ser constituído exclusivamente por rocha não alterada.',
@@ -127,9 +129,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'O horizonte A é uma camada mineral superficial que frequentemente apresenta incorporação de matéria orgânica e intensa atividade biológica.'
-      },
+    },
 
-      {
+    {
+        block: 1,
         question: 'Sobre os horizontes do solo, assinale a alternativa correta.',
         options: {
           A: 'Todos os solos apresentam obrigatoriamente os horizontes O, A, E, B, C e R.',
@@ -140,21 +143,12 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'Nem todos os solos apresentam todos os horizontes. A sequência depende dos processos pedogenéticos e das condições ambientais.'
-      }
+    },
 
-    ]
-  },
+    // BLOCO 2 — PROPRIEDADES E CARACTERÍSTICAS DOS SOLOS
 
-  // =====================================================
-  // BLOCO 2 — PROPRIEDADES E CARACTERÍSTICAS DOS SOLOS
-  // =====================================================
-
-  {
-    title: 'Bloco 2 — Propriedades e características dos solos',
-
-    questions: [
-
-      {
+    {
+        block: 2,
         question: 'A textura do solo está relacionada principalmente:',
         options: {
           A: 'À quantidade de água existente nos rios próximos.',
@@ -165,9 +159,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'A textura corresponde à proporção relativa das partículas minerais de areia, silte e argila.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'Em comparação com os solos argilosos, os solos predominantemente arenosos tendem a apresentar:',
         options: {
           A: 'Maior retenção de água em qualquer condição.',
@@ -178,9 +173,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'Solos arenosos geralmente apresentam maior infiltração e drenagem, além de menor capacidade de retenção de água e nutrientes, dependendo das demais características.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'A estrutura do solo corresponde:',
         options: {
           A: 'À organização das partículas em agregados.',
@@ -191,9 +187,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A estrutura do solo corresponde à organização das partículas em agregados, influenciando a circulação de água e ar.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'A profundidade efetiva do solo é importante para a agricultura porque:',
         options: {
           A: 'Determina diretamente a quantidade de chuva de uma região.',
@@ -204,9 +201,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A profundidade efetiva está relacionada à espessura do solo que pode ser explorada pelas raízes das plantas.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'A respeito da fertilidade natural dos solos, é correto afirmar que:',
         options: {
           A: 'Todo solo profundo apresenta necessariamente alta fertilidade.',
@@ -217,9 +215,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'A fertilidade depende da disponibilidade de nutrientes, matéria orgânica, acidez e outras propriedades químicas e físicas.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'O pH do solo é utilizado para indicar:',
         options: {
           A: 'A altitude do terreno.',
@@ -230,9 +229,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'O pH expressa o grau de acidez ou alcalinidade de uma solução, sendo um parâmetro importante na avaliação química dos solos.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'Um solo que permanece saturado por água durante períodos prolongados pode apresentar:',
         options: {
           A: 'Aumento obrigatório da quantidade de oxigênio em todo o perfil.',
@@ -243,9 +243,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'A saturação prolongada por água reduz a circulação de oxigênio, favorecendo condições químicas de redução e processos como a gleização.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'A capacidade de retenção de água de um solo está relacionada, entre outros fatores:',
         options: {
           A: 'À textura, à estrutura e à quantidade de matéria orgânica.',
@@ -256,9 +257,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A textura, a estrutura e a matéria orgânica influenciam a retenção e a movimentação da água no solo.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'A compactação do solo pode provocar:',
         options: {
           A: 'Aumento ilimitado da circulação de ar.',
@@ -269,9 +271,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A compactação aumenta o adensamento do solo e reduz os espaços porosos, podendo prejudicar a infiltração e o crescimento das raízes.'
-      },
+    },
 
-      {
+    {
+        block: 2,
         question: 'Um solo pode ser profundo e, ao mesmo tempo, apresentar baixa fertilidade natural. Essa afirmação é:',
         options: {
           A: 'Falsa, pois profundidade e fertilidade representam a mesma propriedade.',
@@ -282,21 +285,12 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'A profundidade indica a espessura explorável pelas raízes, enquanto a fertilidade está relacionada à disponibilidade de nutrientes e outras propriedades.'
-      }
+    },
 
-    ]
-  },
+    // BLOCO 3 — PRINCIPAIS CLASSES DE SOLOS
 
-  // =====================================================
-  // BLOCO 3 — CLASSES DE SOLOS
-  // =====================================================
-
-  {
-    title: 'Bloco 3 — Principais classes de solos',
-
-    questions: [
-
-      {
+    {
+        block: 3,
         question: 'Os Latossolos são geralmente caracterizados por:',
         options: {
           A: 'Serem solos pouco desenvolvidos, sem horizonte B.',
@@ -307,9 +301,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'Os Latossolos são solos bastante desenvolvidos, geralmente profundos e caracterizados pela presença de horizonte B latossólico.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Uma característica diagnóstica importante dos Argissolos é:',
         options: {
           A: 'A presença de horizonte B textural, com aumento de argila em profundidade.',
@@ -320,9 +315,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'Os Argissolos apresentam horizonte B textural, caracterizado pelo aumento significativo do teor de argila em relação aos horizontes superiores.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Os Plintossolos estão associados principalmente:',
         options: {
           A: 'À ausência completa de compostos de ferro.',
@@ -333,9 +329,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'Os Plintossolos apresentam características relacionadas à presença de plintita, material rico em compostos de ferro e associado a condições específicas de drenagem.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Os Neossolos são caracterizados, de maneira geral, por:',
         options: {
           A: 'Serem sempre profundos e muito intemperizados.',
@@ -346,9 +343,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'Os Neossolos são solos pouco desenvolvidos e não apresentam horizonte B diagnóstico.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Os Gleissolos estão relacionados principalmente:',
         options: {
           A: 'A terrenos permanentemente secos e arenosos.',
@@ -359,9 +357,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'Os Gleissolos estão associados a ambientes com saturação por água durante períodos prolongados e apresentam horizonte glei.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Os Planossolos apresentam, entre suas características:',
         options: {
           A: 'Ausência completa de diferenciação entre horizontes.',
@@ -372,9 +371,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'Os Planossolos apresentam diferenciação textural significativa entre horizontes e podem apresentar problemas relacionados à drenagem.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'A presença de horizonte B incipiente é característica importante dos:',
         options: {
           A: 'Cambissolos.',
@@ -385,9 +385,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'Os Cambissolos apresentam horizonte B incipiente, indicando estágio intermediário de desenvolvimento pedogenético.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Assinale a alternativa que relaciona corretamente a classe de solo e sua característica.',
         options: {
           A: 'Gleissolo — horizonte B latossólico.',
@@ -398,9 +399,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'A presença de plintita é uma característica importante dos Plintossolos.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'No Sistema Brasileiro de Classificação de Solos, a classificação considera características morfológicas, físicas e químicas. Entre os níveis categóricos encontram-se:',
         options: {
           A: 'Município, estado, região e país.',
@@ -411,9 +413,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'O SiBCS organiza a classificação em níveis categóricos, incluindo Ordem, Subordem, Grande Grupo e Subgrupo.'
-      },
+    },
 
-      {
+    {
+        block: 3,
         question: 'Um enunciado descreve um solo com aumento significativo de argila em profundidade, caracterizando um horizonte B textural. A classe mais diretamente associada a essa característica é:',
         options: {
           A: 'Gleissolo.',
@@ -424,21 +427,12 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'O horizonte B textural, com aumento significativo de argila em profundidade, é uma característica diagnóstica dos Argissolos.'
-      }
+    },
 
-    ]
-  },
+    // BLOCO 4 — SOLOS DO MARANHÃO E USOS ECONÔMICOS
 
-  // =====================================================
-  // BLOCO 4 — SOLOS DO MARANHÃO E USOS ECONÔMICOS
-  // =====================================================
-
-  {
-    title: 'Bloco 4 — Solos do Maranhão e usos econômicos',
-
-    questions: [
-
-      {
+    {
+        block: 4,
         question: 'A diversidade de solos encontrada no Maranhão está relacionada principalmente:',
         options: {
           A: 'À existência de um único tipo de relevo em todo o estado.',
@@ -449,9 +443,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A diversidade pedológica do Maranhão resulta da interação entre fatores ambientais e processos de formação dos solos.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'Entre as classes de solos identificadas no território maranhense estão:',
         options: {
           A: 'Latossolos, Argissolos, Plintossolos, Neossolos e Gleissolos.',
@@ -462,9 +457,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'O Maranhão apresenta diferentes classes de solos, entre elas Latossolos, Argissolos, Plintossolos, Neossolos e Gleissolos.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'Em relação à distribuição dos solos no Maranhão, é correto afirmar que:',
         options: {
           A: 'Cada município apresenta exclusivamente uma classe de solo.',
@@ -475,9 +471,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'A distribuição dos solos acompanha a diversidade dos ambientes naturais. Diferentes classes podem ocorrer próximas umas das outras.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'Em áreas de planície fluvial, a formação dos solos pode estar relacionada:',
         options: {
           A: 'À ausência de circulação de água.',
@@ -488,9 +485,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'As planícies fluviais podem receber sedimentos transportados pelos rios, influenciando a formação e as características dos solos.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'Em áreas sujeitas ao encharcamento prolongado, é possível encontrar solos associados a condições de hidromorfismo, como:',
         options: {
           A: 'Latossolos exclusivamente.',
@@ -501,9 +499,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'Os Gleissolos estão associados a ambientes com saturação por água e condições de redução química.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'A utilização agrícola de determinado solo deve considerar:',
         options: {
           A: 'Apenas a sua localização geográfica.',
@@ -514,9 +513,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A aptidão agrícola depende de um conjunto de características físicas, químicas, ambientais e das condições de manejo.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'A respeito dos Latossolos e de seu aproveitamento agrícola, assinale a alternativa correta.',
         options: {
           A: 'Podem apresentar boas condições físicas, mas também baixa fertilidade natural e acidez.',
@@ -527,9 +527,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'Latossolos podem apresentar profundidade e boas condições físicas, mas frequentemente exigem correção da acidez e reposição de nutrientes.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'A correção da acidez e a adubação podem ser necessárias em determinados solos agrícolas para:',
         options: {
           A: 'Eliminar completamente os processos naturais de formação do solo.',
@@ -540,9 +541,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'A correção da acidez e a adubação são práticas de manejo que podem melhorar a disponibilidade de nutrientes e as condições químicas do solo.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'A respeito da relação entre solo e pecuária, é correto afirmar que:',
         options: {
           A: 'A formação de pastagens independe das condições do solo.',
@@ -553,9 +555,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'A sustentabilidade da pecuária depende das condições do solo, da disponibilidade de água e do manejo adequado das pastagens.'
-      },
+    },
 
-      {
+    {
+        block: 4,
         question: 'A respeito do planejamento do uso da terra no Maranhão, assinale a alternativa correta.',
         options: {
           A: 'Todas as áreas devem ser utilizadas para agricultura intensiva.',
@@ -566,21 +569,12 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'O conhecimento das características dos solos auxilia no planejamento territorial, na escolha de atividades adequadas e na redução dos impactos ambientais.'
-      }
+    },
 
-    ]
-  },
+    // BLOCO 5 — DEGRADAÇÃO, CONSERVAÇÃO E REVISÃO GERAL
 
-  // =====================================================
-  // BLOCO 5 — DEGRADAÇÃO, CONSERVAÇÃO E REVISÃO
-  // =====================================================
-
-  {
-    title: 'Bloco 5 — Degradação, conservação e revisão geral',
-
-    questions: [
-
-      {
+    {
+        block: 5,
         question: 'A erosão do solo corresponde:',
         options: {
           A: 'Ao aumento natural da quantidade de nutrientes.',
@@ -591,9 +585,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A erosão é o processo de remoção e transporte de partículas do solo, podendo ser provocada pela água ou pelo vento.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A retirada da cobertura vegetal pode aumentar a erosão porque:',
         options: {
           A: 'Deixa a superfície mais exposta ao impacto da chuva e ao escoamento superficial.',
@@ -604,9 +599,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A cobertura vegetal protege a superfície do solo. Sua retirada aumenta a exposição ao impacto das gotas de chuva e ao escoamento superficial.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A compactação dos solos pode ser favorecida:',
         options: {
           A: 'Pela presença de cobertura vegetal diversificada.',
@@ -617,9 +613,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'O tráfego intenso de máquinas e veículos pode provocar compactação, principalmente quando o solo apresenta elevada umidade.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A salinização do solo corresponde:',
         options: {
           A: 'À remoção de partículas pela força dos ventos.',
@@ -630,9 +627,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'A salinização consiste no acúmulo excessivo de sais solúveis, podendo prejudicar o desenvolvimento das plantas.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'O plantio em curvas de nível é uma prática de conservação do solo que busca:',
         options: {
           A: 'Aumentar a velocidade do escoamento superficial.',
@@ -643,9 +641,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'O plantio em curvas de nível acompanha linhas de mesma altitude e pode reduzir a velocidade do escoamento superficial, diminuindo a erosão.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A rotação de culturas contribui para a conservação dos solos porque:',
         options: {
           A: 'Mantém sempre a mesma cultura no terreno.',
@@ -656,9 +655,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'D',
         explanation: 'A rotação de culturas diversifica o sistema produtivo e pode contribuir para a conservação da estrutura, da matéria orgânica e dos nutrientes do solo.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A relação entre solo e vegetação pode ser corretamente descrita da seguinte maneira:',
         options: {
           A: 'A vegetação protege a superfície, contribui para a matéria orgânica e favorece a atividade biológica.',
@@ -669,9 +669,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'A',
         explanation: 'A vegetação protege a superfície, reduz a ação erosiva e contribui para a incorporação de matéria orgânica e a atividade dos organismos.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'A respeito da relação entre solos e recursos hídricos, assinale a alternativa correta.',
         options: {
           A: 'A conservação do solo não interfere na qualidade da água.',
@@ -682,9 +683,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'C',
         explanation: 'A erosão pode transportar sedimentos para os cursos d’água, prejudicando sua qualidade. A conservação do solo também contribui para a proteção dos recursos hídricos.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'Assinale a alternativa que apresenta uma associação correta entre a classe de solo e sua característica.',
         options: {
           A: 'Neossolos — solos necessariamente muito desenvolvidos.',
@@ -695,9 +697,10 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'B',
         explanation: 'Os Latossolos são geralmente profundos, bastante desenvolvidos e apresentam horizonte B latossólico.'
-      },
+    },
 
-      {
+    {
+        block: 5,
         question: 'Considerando a diversidade pedológica do Maranhão, a relação entre os solos e o desenvolvimento sustentável, assinale a alternativa correta.',
         options: {
           A: 'A diversidade de solos impede qualquer planejamento territorial.',
@@ -708,9 +711,7 @@ window.QUESTION_SETS['solos-maranhao'] = [
         },
         answer: 'E',
         explanation: 'Conhecer a diversidade pedológica permite planejar o uso da terra conforme as características de cada ambiente, conciliando atividades econômicas e conservação ambiental.'
-      }
-
-    ]
-  }
+    }
 
 ];
+
