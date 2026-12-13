@@ -1,11 +1,7 @@
-
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
-  {
-    title: "Bloco 1 — Biodiversidade, biomas e questões ambientais",
-    questions: [
-      {
+{
         question: "A biodiversidade pode ser compreendida como a variedade de formas de vida existente no planeta. Ela abrange diferentes níveis de diversidade, entre os quais estão:",
         options: {
           A: "A diversidade climática, exclusivamente.",
@@ -15,9 +11,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A diversidade dos recursos minerais e energéticos."
         },
         answer: "B",
-        explanation: "A biodiversidade compreende a diversidade genética dentro das espécies, a diversidade de espécies e a diversidade de ecossistemas."
-      },
-      {
+        explanation: "A biodiversidade compreende a diversidade genética dentro das espécies, a diversidade de espécies e a diversidade de ecossistemas.",
+        block: 1
+},
+{
         question: "O território maranhense apresenta significativa diversidade ambiental em razão, entre outros fatores, de sua localização e de suas características naturais. Essa diversidade está relacionada:",
         options: {
           A: "À presença exclusiva de ambientes desérticos.",
@@ -27,9 +24,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À ausência de áreas úmidas."
         },
         answer: "C",
-        explanation: "O Maranhão apresenta áreas de transição e influência de diferentes formações, com destaque para Amazônia, Cerrado e ecossistemas costeiros."
-      },
-      {
+        explanation: "O Maranhão apresenta áreas de transição e influência de diferentes formações, com destaque para Amazônia, Cerrado e ecossistemas costeiros.",
+        block: 1
+},
+{
         question: "A respeito do Cerrado no Maranhão, é correto afirmar que:",
         options: {
           A: "É uma formação vegetal inexistente no estado.",
@@ -39,9 +37,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "É caracterizado pela ausência de biodiversidade."
         },
         answer: "C",
-        explanation: "O Cerrado é uma formação vegetal de grande importância no Maranhão, apresentando diversidade de espécies e diferentes fisionomias vegetais."
-      },
-      {
+        explanation: "O Cerrado é uma formação vegetal de grande importância no Maranhão, apresentando diversidade de espécies e diferentes fisionomias vegetais.",
+        block: 1
+},
+{
         question: "Os manguezais são ecossistemas costeiros de grande importância ambiental. Uma de suas características é:",
         options: {
           A: "A ocorrência exclusiva em regiões de clima frio.",
@@ -51,9 +50,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A ocorrência exclusivamente em áreas montanhosas."
         },
         answer: "B",
-        explanation: "Os manguezais desenvolvem-se em áreas costeiras sujeitas às marés, com solos frequentemente encharcados e condições de salinidade variáveis."
-      },
-      {
+        explanation: "Os manguezais desenvolvem-se em áreas costeiras sujeitas às marés, com solos frequentemente encharcados e condições de salinidade variáveis.",
+        block: 1
+},
+{
         question: "A biodiversidade dos ecossistemas maranhenses contribui diretamente para:",
         options: {
           A: "A redução da disponibilidade de recursos naturais.",
@@ -63,9 +63,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A interrupção dos ciclos naturais."
         },
         answer: "C",
-        explanation: "A biodiversidade contribui para processos ecológicos, como polinização, ciclagem de nutrientes, regulação hídrica e manutenção das cadeias alimentares."
-      },
-      {
+        explanation: "A biodiversidade contribui para processos ecológicos, como polinização, ciclagem de nutrientes, regulação hídrica e manutenção das cadeias alimentares.",
+        block: 1
+},
+{
         question: "Entre as atividades humanas que podem provocar a perda de biodiversidade no Maranhão, destaca-se:",
         options: {
           A: "A recuperação de áreas degradadas.",
@@ -75,9 +76,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A implantação de corredores ecológicos."
         },
         answer: "D",
-        explanation: "O desmatamento e a fragmentação dos habitats reduzem áreas disponíveis para as espécies, prejudicando populações e processos ecológicos."
-      },
-      {
+        explanation: "O desmatamento e a fragmentação dos habitats reduzem áreas disponíveis para as espécies, prejudicando populações e processos ecológicos.",
+        block: 1
+},
+{
         question: "A fragmentação de habitats ocorre quando:",
         options: {
           A: "Uma área natural contínua é dividida em fragmentos menores e isolados.",
@@ -87,9 +89,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Uma área degradada passa por recuperação ambiental."
         },
         answer: "A",
-        explanation: "A fragmentação divide ambientes naturais contínuos em porções menores, podendo dificultar o deslocamento e a reprodução das espécies."
-      },
-      {
+        explanation: "A fragmentação divide ambientes naturais contínuos em porções menores, podendo dificultar o deslocamento e a reprodução das espécies.",
+        block: 1
+},
+{
         question: "O babaçu possui importância socioeconômica e ambiental no Maranhão. Seu aproveitamento tradicional está relacionado:",
         options: {
           A: "Exclusivamente à exploração de petróleo.",
@@ -99,9 +102,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À exploração de rochas ornamentais."
         },
         answer: "B",
-        explanation: "O babaçu é utilizado tradicionalmente para a obtenção de óleo, amêndoas, fibras e outros produtos, constituindo importante recurso para comunidades extrativistas."
-      },
-      {
+        explanation: "O babaçu é utilizado tradicionalmente para a obtenção de óleo, amêndoas, fibras e outros produtos, constituindo importante recurso para comunidades extrativistas.",
+        block: 1
+},
+{
         question: "A conservação da biodiversidade exige, entre outras medidas:",
         options: {
           A: "A eliminação de todas as atividades de pesquisa científica.",
@@ -111,9 +115,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A retirada de toda a vegetação nativa."
         },
         answer: "C",
-        explanation: "A proteção dos habitats, a criação de áreas protegidas e o uso sustentável dos recursos são medidas fundamentais para conservar a biodiversidade."
-      },
-      {
+        explanation: "A proteção dos habitats, a criação de áreas protegidas e o uso sustentável dos recursos são medidas fundamentais para conservar a biodiversidade.",
+        block: 1
+},
+{
         question: "A respeito dos ecossistemas costeiros do Maranhão, é correto afirmar que:",
         options: {
           A: "São formados exclusivamente por praias arenosas.",
@@ -123,14 +128,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "São ambientes sem importância econômica e social."
         },
         answer: "C",
-        explanation: "O litoral maranhense apresenta diferentes ecossistemas, como manguezais, restingas, estuários e dunas, importantes para a biodiversidade e para as comunidades locais."
-      }
-    ]
-  },
-  {
-    title: "Bloco 2 — Desmatamento, queimadas, recursos hídricos e ambientes naturais",
-    questions: [
-      {
+        explanation: "O litoral maranhense apresenta diferentes ecossistemas, como manguezais, restingas, estuários e dunas, importantes para a biodiversidade e para as comunidades locais.",
+        block: 1
+},
+{
         question: "O desmatamento corresponde:",
         options: {
           A: "Ao processo natural de formação de rios.",
@@ -140,9 +141,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À formação natural de dunas."
         },
         answer: "B",
-        explanation: "O desmatamento consiste na remoção da vegetação nativa, podendo resultar em perda de habitats, erosão e alterações nos ciclos naturais."
-      },
-      {
+        explanation: "O desmatamento consiste na remoção da vegetação nativa, podendo resultar em perda de habitats, erosão e alterações nos ciclos naturais.",
+        block: 2
+},
+{
         question: "As queimadas e os incêndios florestais podem provocar impactos ambientais como:",
         options: {
           A: "Aumento permanente da biodiversidade.",
@@ -152,9 +154,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Redução obrigatória da temperatura global."
         },
         answer: "C",
-        explanation: "O fogo pode destruir habitats, matar organismos, comprometer a qualidade do solo e liberar gases e partículas na atmosfera."
-      },
-      {
+        explanation: "O fogo pode destruir habitats, matar organismos, comprometer a qualidade do solo e liberar gases e partículas na atmosfera.",
+        block: 2
+},
+{
         question: "A erosão do solo é um processo que pode ser intensificado pelo desmatamento porque:",
         options: {
           A: "A vegetação protege o solo contra o impacto direto da chuva e reduz o escoamento superficial.",
@@ -164,9 +167,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A vegetação não exerce influência sobre a estabilidade do solo."
         },
         answer: "A",
-        explanation: "A cobertura vegetal reduz o impacto das gotas de chuva, favorece a infiltração e ajuda a manter o solo protegido contra processos erosivos."
-      },
-      {
+        explanation: "A cobertura vegetal reduz o impacto das gotas de chuva, favorece a infiltração e ajuda a manter o solo protegido contra processos erosivos.",
+        block: 2
+},
+{
         question: "O assoreamento de rios e lagos ocorre principalmente quando:",
         options: {
           A: "Há aumento da profundidade dos canais.",
@@ -176,9 +180,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Ocorre a diminuição da quantidade de partículas no rio."
         },
         answer: "B",
-        explanation: "O assoreamento é o acúmulo de sedimentos no leito de rios, lagos e outros corpos d'água, podendo reduzir sua profundidade e prejudicar a dinâmica hídrica."
-      },
-      {
+        explanation: "O assoreamento é o acúmulo de sedimentos no leito de rios, lagos e outros corpos d'água, podendo reduzir sua profundidade e prejudicar a dinâmica hídrica.",
+        block: 2
+},
+{
         question: "A mata ciliar desempenha papel importante na conservação dos recursos hídricos porque:",
         options: {
           A: "Impede completamente a ocorrência de enchentes.",
@@ -188,9 +193,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Elimina a necessidade de gestão das bacias hidrográficas."
         },
         answer: "B",
-        explanation: "A vegetação nas margens dos cursos d'água contribui para a estabilidade do solo, a filtragem de sedimentos e a proteção dos ecossistemas aquáticos."
-      },
-      {
+        explanation: "A vegetação nas margens dos cursos d'água contribui para a estabilidade do solo, a filtragem de sedimentos e a proteção dos ecossistemas aquáticos.",
+        block: 2
+},
+{
         question: "A Baixada Maranhense é uma região reconhecida por apresentar:",
         options: {
           A: "Campos inundáveis, lagos e áreas úmidas.",
@@ -200,9 +206,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Clima polar e geleiras permanentes."
         },
         answer: "A",
-        explanation: "A Baixada Maranhense apresenta extensas áreas úmidas, campos inundáveis, lagos e ambientes importantes para a biodiversidade."
-      },
-      {
+        explanation: "A Baixada Maranhense apresenta extensas áreas úmidas, campos inundáveis, lagos e ambientes importantes para a biodiversidade.",
+        block: 2
+},
+{
         question: "A respeito das quebradeiras de coco babaçu, é correto afirmar que:",
         options: {
           A: "Sua atividade está desvinculada da economia extrativista.",
@@ -212,9 +219,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Desenvolvem atividade restrita ao ambiente urbano."
         },
         answer: "B",
-        explanation: "As quebradeiras de coco babaçu desenvolvem atividade tradicional de extrativismo, com importância econômica, cultural e social."
-      },
-      {
+        explanation: "As quebradeiras de coco babaçu desenvolvem atividade tradicional de extrativismo, com importância econômica, cultural e social.",
+        block: 2
+},
+{
         question: "A Lei Estadual nº 4.734/1986, no contexto maranhense, é conhecida por tratar da proteção:",
         options: {
           A: "Dos recursos petrolíferos do litoral.",
@@ -224,9 +232,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Da exploração de carvão mineral."
         },
         answer: "B",
-        explanation: "A legislação estadual é associada à proteção dos babaçuais e à restrição do corte de palmeiras de babaçu."
-      },
-      {
+        explanation: "A legislação estadual é associada à proteção dos babaçuais e à restrição do corte de palmeiras de babaçu.",
+        block: 2
+},
+{
         question: "A poluição dos recursos hídricos pode ocorrer em razão:",
         options: {
           A: "Do lançamento inadequado de esgoto e resíduos nos corpos d'água.",
@@ -236,9 +245,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Da fiscalização ambiental."
         },
         answer: "A",
-        explanation: "O lançamento de esgoto sem tratamento e de resíduos pode comprometer a qualidade da água, os ecossistemas aquáticos e a saúde humana."
-      },
-      {
+        explanation: "O lançamento de esgoto sem tratamento e de resíduos pode comprometer a qualidade da água, os ecossistemas aquáticos e a saúde humana.",
+        block: 2
+},
+{
         question: "A preservação dos manguezais é importante porque esses ambientes:",
         options: {
           A: "São áreas sem relação com a dinâmica costeira.",
@@ -248,14 +258,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "São formados exclusivamente por água doce."
         },
         answer: "B",
-        explanation: "Os manguezais oferecem abrigo e alimento para diversas espécies, contribuem para a dinâmica costeira e sustentam atividades tradicionais, como a pesca."
-      }
-    ]
-  },
+        explanation: "Os manguezais oferecem abrigo e alimento para diversas espécies, contribuem para a dinâmica costeira e sustentam atividades tradicionais, como a pesca.",
+        block: 2
+},
   {
-    title: "Bloco 3 — Unidades de conservação e Sistema Nacional de Unidades de Conservação",
-    questions: [
-      {
         question: "A Lei Federal nº 9.985/2000 instituiu:",
         options: {
           A: "A Política Nacional de Recursos Hídricos.",
@@ -265,9 +271,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A Política Nacional de Mobilidade Urbana."
         },
         answer: "B",
-        explanation: "A Lei nº 9.985/2000 instituiu o SNUC, estabelecendo critérios e normas para a criação, implantação e gestão das unidades de conservação."
-      },
-      {
+        explanation: "A Lei nº 9.985/2000 instituiu o SNUC, estabelecendo critérios e normas para a criação, implantação e gestão das unidades de conservação.",
+        block: 3
+},
+{
         question: "O SNUC organiza as unidades de conservação em dois grandes grupos:",
         options: {
           A: "Federais e municipais.",
@@ -277,9 +284,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Costeiras e continentais."
         },
         answer: "C",
-        explanation: "O SNUC divide as unidades de conservação em dois grupos: Proteção Integral e Uso Sustentável."
-      },
-      {
+        explanation: "O SNUC divide as unidades de conservação em dois grupos: Proteção Integral e Uso Sustentável.",
+        block: 3
+},
+{
         question: "Uma unidade de conservação do grupo de Proteção Integral tem como objetivo básico:",
         options: {
           A: "Permitir a exploração comercial irrestrita dos recursos naturais.",
@@ -289,9 +297,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Eliminar a fiscalização ambiental."
         },
         answer: "B",
-        explanation: "O objetivo básico das unidades de Proteção Integral é preservar a natureza, sendo admitido, como regra, o uso indireto dos recursos naturais."
-      },
-      {
+        explanation: "O objetivo básico das unidades de Proteção Integral é preservar a natureza, sendo admitido, como regra, o uso indireto dos recursos naturais.",
+        block: 3
+},
+{
         question: "Assinale a alternativa que apresenta apenas categorias do grupo de Proteção Integral do SNUC.",
         options: {
           A: "APA, RESEX e RDS.",
@@ -301,9 +310,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "APA, ARIE e Floresta Nacional."
         },
         answer: "C",
-        explanation: "Parque Nacional, Reserva Biológica e Estação Ecológica são categorias de Proteção Integral. As demais alternativas apresentam categorias de Uso Sustentável."
-      },
-      {
+        explanation: "Parque Nacional, Reserva Biológica e Estação Ecológica são categorias de Proteção Integral. As demais alternativas apresentam categorias de Uso Sustentável.",
+        block: 3
+},
+{
         question: "As unidades de conservação de Uso Sustentável têm como objetivo:",
         options: {
           A: "Compatibilizar a conservação da natureza com o uso sustentável de parcela dos recursos naturais.",
@@ -313,9 +323,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Substituir integralmente os ecossistemas naturais por áreas produtivas."
         },
         answer: "A",
-        explanation: "O grupo de Uso Sustentável busca compatibilizar a conservação da natureza com o uso sustentável de parte dos recursos naturais."
-      },
-      {
+        explanation: "O grupo de Uso Sustentável busca compatibilizar a conservação da natureza com o uso sustentável de parte dos recursos naturais.",
+        block: 3
+},
+{
         question: "O Parque Nacional dos Lençóis Maranhenses foi criado em 1981 e se destaca por:",
         options: {
           A: "Apresentar exclusivamente florestas de araucária.",
@@ -325,9 +336,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Não possuir relevância para a conservação ambiental."
         },
         answer: "B",
-        explanation: "O Parque Nacional dos Lençóis Maranhenses, criado em 1981, é conhecido por suas dunas e lagoas interdunares. Foi reconhecido como Patrimônio Natural Mundial pela UNESCO em 2024."
-      },
-      {
+        explanation: "O Parque Nacional dos Lençóis Maranhenses, criado em 1981, é conhecido por suas dunas e lagoas interdunares. Foi reconhecido como Patrimônio Natural Mundial pela UNESCO em 2024.",
+        block: 3
+},
+{
         question: "O Parque Nacional da Chapada das Mesas, criado em 2005, está localizado:",
         options: {
           A: "Na região sul do Maranhão.",
@@ -337,9 +349,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Na região metropolitana de São Luís."
         },
         answer: "A",
-        explanation: "O Parque Nacional da Chapada das Mesas está situado no sul do Maranhão, abrangendo áreas de municípios como Carolina, Riachão e Estreito."
-      },
-      {
+        explanation: "O Parque Nacional da Chapada das Mesas está situado no sul do Maranhão, abrangendo áreas de municípios como Carolina, Riachão e Estreito.",
+        block: 3
+},
+{
         question: "A Reserva Biológica do Gurupi pertence ao grupo de:",
         options: {
           A: "Uso Sustentável.",
@@ -349,9 +362,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Áreas de expansão industrial."
         },
         answer: "B",
-        explanation: "A Reserva Biológica é uma categoria de unidade de conservação de Proteção Integral."
-      },
-      {
+        explanation: "A Reserva Biológica é uma categoria de unidade de conservação de Proteção Integral.",
+        block: 3
+},
+{
         question: "A Área de Proteção Ambiental (APA) é uma categoria de unidade de conservação classificada como:",
         options: {
           A: "Proteção Integral.",
@@ -361,9 +375,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Parque Nacional."
         },
         answer: "B",
-        explanation: "A APA integra o grupo de Uso Sustentável e pode abranger terras públicas e privadas, respeitadas as condições legais."
-      },
-      {
+        explanation: "A APA integra o grupo de Uso Sustentável e pode abranger terras públicas e privadas, respeitadas as condições legais.",
+        block: 3
+},
+{
         question: "A Reserva Extrativista (RESEX) tem como característica:",
         options: {
           A: "Proibir obrigatoriamente todas as atividades extrativistas.",
@@ -373,14 +388,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Ser uma categoria de Proteção Integral."
         },
         answer: "B",
-        explanation: "A RESEX protege os meios de vida e a cultura das populações extrativistas tradicionais, assegurando o uso sustentável dos recursos naturais."
-      }
-    ]
-  },
-  {
-    title: "Bloco 4 — Legislação ambiental brasileira e proteção dos recursos naturais",
-    questions: [
-      {
+        explanation: "A RESEX protege os meios de vida e a cultura das populações extrativistas tradicionais, assegurando o uso sustentável dos recursos naturais.",
+        block: 3
+},
+{
         question: "A Lei nº 6.938/1981 dispõe sobre:",
         options: {
           A: "A Política Nacional do Meio Ambiente.",
@@ -390,9 +401,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A Política Nacional de Educação."
         },
         answer: "A",
-        explanation: "A Lei nº 6.938/1981 instituiu a Política Nacional do Meio Ambiente e estabeleceu instrumentos para a proteção ambiental, além de estruturar o SISNAMA."
-      },
-      {
+        explanation: "A Lei nº 6.938/1981 instituiu a Política Nacional do Meio Ambiente e estabeleceu instrumentos para a proteção ambiental, além de estruturar o SISNAMA.",
+        block: 4
+},
+{
         question: "O Sistema Nacional do Meio Ambiente (SISNAMA) está relacionado à:",
         options: {
           A: "Organização das instituições responsáveis pela proteção e melhoria da qualidade ambiental.",
@@ -402,9 +414,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Fiscalização exclusiva das atividades agrícolas."
         },
         answer: "A",
-        explanation: "O SISNAMA reúne órgãos e entidades da União, dos estados, do Distrito Federal e dos municípios responsáveis pela proteção e melhoria da qualidade ambiental."
-      },
-      {
+        explanation: "O SISNAMA reúne órgãos e entidades da União, dos estados, do Distrito Federal e dos municípios responsáveis pela proteção e melhoria da qualidade ambiental.",
+        block: 4
+},
+{
         question: "A Lei nº 9.605/1998 é conhecida como Lei de Crimes Ambientais e estabelece:",
         options: {
           A: "Regras para o sistema eleitoral.",
@@ -414,9 +427,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A política de comércio exterior."
         },
         answer: "B",
-        explanation: "A Lei nº 9.605/1998 dispõe sobre sanções penais e administrativas aplicáveis a condutas e atividades lesivas ao meio ambiente."
-      },
-      {
+        explanation: "A Lei nº 9.605/1998 dispõe sobre sanções penais e administrativas aplicáveis a condutas e atividades lesivas ao meio ambiente.",
+        block: 4
+},
+{
         question: "A Lei nº 12.651/2012 corresponde:",
         options: {
           A: "À Política Nacional de Recursos Hídricos.",
@@ -426,9 +440,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À Política Nacional de Resíduos Sólidos."
         },
         answer: "C",
-        explanation: "A Lei nº 12.651/2012 estabelece normas gerais sobre a proteção da vegetação nativa, incluindo regras sobre Áreas de Preservação Permanente e Reserva Legal."
-      },
-      {
+        explanation: "A Lei nº 12.651/2012 estabelece normas gerais sobre a proteção da vegetação nativa, incluindo regras sobre Áreas de Preservação Permanente e Reserva Legal.",
+        block: 4
+},
+{
         question: "As Áreas de Preservação Permanente (APPs) possuem como uma de suas funções:",
         options: {
           A: "Proteger recursos hídricos, estabilidade geológica e biodiversidade, entre outras funções ambientais.",
@@ -438,9 +453,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Substituir integralmente as unidades de conservação."
         },
         answer: "A",
-        explanation: "As APPs são áreas protegidas, cobertas ou não por vegetação nativa, que desempenham funções ambientais como proteção dos recursos hídricos, do solo e da biodiversidade."
-      },
-      {
+        explanation: "As APPs são áreas protegidas, cobertas ou não por vegetação nativa, que desempenham funções ambientais como proteção dos recursos hídricos, do solo e da biodiversidade.",
+        block: 4
+},
+{
         question: "A Reserva Legal, conforme o Código Florestal, corresponde:",
         options: {
           A: "A uma área localizada obrigatoriamente apenas nas cidades.",
@@ -450,9 +466,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A uma área sem qualquer relação com a vegetação nativa."
         },
         answer: "B",
-        explanation: "A Reserva Legal é uma área no interior de imóvel rural destinada, entre outras finalidades, à conservação da biodiversidade e ao uso sustentável dos recursos naturais."
-      },
-      {
+        explanation: "A Reserva Legal é uma área no interior de imóvel rural destinada, entre outras finalidades, à conservação da biodiversidade e ao uso sustentável dos recursos naturais.",
+        block: 4
+},
+{
         question: "Em relação aos percentuais gerais de Reserva Legal previstos no Código Florestal, é correto afirmar que:",
         options: {
           A: "O percentual é sempre de 80% em todo o território nacional.",
@@ -462,9 +479,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "O percentual é sempre de 35% em todos os biomas."
         },
         answer: "B",
-        explanation: "O Código Florestal estabelece percentuais diferentes conforme a localização e a formação vegetal: 80% em áreas de floresta da Amazônia Legal, 35% em áreas de Cerrado da Amazônia Legal e 20% em campos gerais da Amazônia Legal e, como regra geral, nas demais regiões. Há hipóteses legais específicas e exceções."
-      },
-      {
+        explanation: "O Código Florestal estabelece percentuais diferentes conforme a localização e a formação vegetal: 80% em áreas de floresta da Amazônia Legal, 35% em áreas de Cerrado da Amazônia Legal e 20% em campos gerais da Amazônia Legal e, como regra geral, nas demais regiões. Há hipóteses legais específicas e exceções.",
+        block: 4
+},
+{
         question: "A Lei nº 9.433/1997 instituiu:",
         options: {
           A: "A Política Nacional de Recursos Hídricos.",
@@ -474,9 +492,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A Lei de Crimes Ambientais."
         },
         answer: "A",
-        explanation: "A Lei nº 9.433/1997 instituiu a Política Nacional de Recursos Hídricos e criou o Sistema Nacional de Gerenciamento de Recursos Hídricos."
-      },
-      {
+        explanation: "A Lei nº 9.433/1997 instituiu a Política Nacional de Recursos Hídricos e criou o Sistema Nacional de Gerenciamento de Recursos Hídricos.",
+        block: 4
+},
+{
         question: "A Política Nacional de Resíduos Sólidos foi instituída pela Lei nº 12.305/2010. Entre seus princípios e instrumentos está:",
         options: {
           A: "O incentivo ao descarte irregular de resíduos.",
@@ -486,9 +505,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A substituição do saneamento básico pela incineração indiscriminada."
         },
         answer: "C",
-        explanation: "A Política Nacional de Resíduos Sólidos estabelece uma ordem de prioridade que inclui não geração, redução, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada dos rejeitos."
-      },
-      {
+        explanation: "A Política Nacional de Resíduos Sólidos estabelece uma ordem de prioridade que inclui não geração, redução, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada dos rejeitos.",
+        block: 4
+},
+{
         question: "A diferença entre APP e Reserva Legal consiste no fato de que:",
         options: {
           A: "As duas possuem exatamente a mesma finalidade e localização obrigatória.",
@@ -498,14 +518,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A Reserva Legal não possui previsão no Código Florestal."
         },
         answer: "B",
-        explanation: "APP e Reserva Legal são institutos distintos do Código Florestal. A APP protege áreas ambientalmente sensíveis, enquanto a Reserva Legal é delimitada no imóvel rural conforme os critérios legais."
-      }
-    ]
-  },
+        explanation: "APP e Reserva Legal são institutos distintos do Código Florestal. A APP protege áreas ambientalmente sensíveis, enquanto a Reserva Legal é delimitada no imóvel rural conforme os critérios legais.",
+        block: 4
+},
   {
-    title: "Bloco 5 — Desenvolvimento sustentável, mudanças climáticas e revisão",
-    questions: [
-      {
         question: "O conceito de desenvolvimento sustentável está relacionado:",
         options: {
           A: "À exploração ilimitada dos recursos naturais.",
@@ -515,9 +531,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À substituição de todos os recursos naturais por recursos artificiais."
         },
         answer: "B",
-        explanation: "O desenvolvimento sustentável busca atender às necessidades atuais sem comprometer as possibilidades das gerações futuras."
-      },
-      {
+        explanation: "O desenvolvimento sustentável busca atender às necessidades atuais sem comprometer as possibilidades das gerações futuras.",
+        block: 5
+},
+{
         question: "A sustentabilidade é frequentemente associada à integração de três dimensões fundamentais:",
         options: {
           A: "Militar, tecnológica e eleitoral.",
@@ -527,9 +544,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Agrícola, mineral e energética."
         },
         answer: "B",
-        explanation: "A sustentabilidade envolve a integração das dimensões econômica, social e ambiental, buscando equilíbrio entre desenvolvimento, justiça social e conservação da natureza."
-      },
-      {
+        explanation: "A sustentabilidade envolve a integração das dimensões econômica, social e ambiental, buscando equilíbrio entre desenvolvimento, justiça social e conservação da natureza.",
+        block: 5
+},
+{
         question: "As mudanças climáticas representam um desafio ambiental global. Entre os fatores que contribuem para o aquecimento global está:",
         options: {
           A: "A redução da concentração de gases de efeito estufa.",
@@ -539,9 +557,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A ampliação da educação ambiental."
         },
         answer: "B",
-        explanation: "A emissão de gases de efeito estufa por atividades humanas, como a queima de combustíveis fósseis e o desmatamento, intensifica o aquecimento global."
-      },
-      {
+        explanation: "A emissão de gases de efeito estufa por atividades humanas, como a queima de combustíveis fósseis e o desmatamento, intensifica o aquecimento global.",
+        block: 5
+},
+{
         question: "A adaptação às mudanças climáticas consiste em:",
         options: {
           A: "Adotar medidas para reduzir a vulnerabilidade e os impactos dos efeitos climáticos.",
@@ -551,9 +570,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Impedir qualquer forma de planejamento territorial."
         },
         answer: "A",
-        explanation: "A adaptação envolve medidas para reduzir vulnerabilidades e preparar comunidades, ecossistemas e estruturas para os impactos das mudanças climáticas."
-      },
-      {
+        explanation: "A adaptação envolve medidas para reduzir vulnerabilidades e preparar comunidades, ecossistemas e estruturas para os impactos das mudanças climáticas.",
+        block: 5
+},
+{
         question: "A mitigação das mudanças climáticas está relacionada:",
         options: {
           A: "À ampliação das emissões de gases de efeito estufa.",
@@ -563,9 +583,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "À suspensão de programas de conservação."
         },
         answer: "B",
-        explanation: "Mitigação envolve ações para reduzir as fontes de gases de efeito estufa ou ampliar sua remoção da atmosfera, contribuindo para limitar o aquecimento global."
-      },
-      {
+        explanation: "Mitigação envolve ações para reduzir as fontes de gases de efeito estufa ou ampliar sua remoção da atmosfera, contribuindo para limitar o aquecimento global.",
+        block: 5
+},
+{
         question: "A educação ambiental é importante para a conservação dos recursos naturais porque:",
         options: {
           A: "Substitui integralmente a legislação ambiental.",
@@ -575,9 +596,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Elimina a necessidade de políticas públicas."
         },
         answer: "B",
-        explanation: "A educação ambiental promove conhecimentos, valores e atitudes que favorecem a participação social e a construção de práticas sustentáveis."
-      },
-      {
+        explanation: "A educação ambiental promove conhecimentos, valores e atitudes que favorecem a participação social e a construção de práticas sustentáveis.",
+        block: 5
+},
+{
         question: "A gestão adequada dos resíduos sólidos deve priorizar:",
         options: {
           A: "A disposição de todo resíduo diretamente em rios.",
@@ -587,9 +609,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "A mistura de resíduos perigosos com resíduos comuns."
         },
         answer: "C",
-        explanation: "A Política Nacional de Resíduos Sólidos estabelece uma ordem de prioridade que privilegia a não geração, a redução, a reutilização e a reciclagem."
-      },
-      {
+        explanation: "A Política Nacional de Resíduos Sólidos estabelece uma ordem de prioridade que privilegia a não geração, a redução, a reutilização e a reciclagem.",
+        block: 5
+},
+{
         question: "No contexto do desenvolvimento sustentável no Maranhão, a valorização das comunidades tradicionais e do extrativismo do babaçu pode contribuir para:",
         options: {
           A: "A eliminação dos conhecimentos tradicionais.",
@@ -599,9 +622,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "O incentivo à exploração predatória."
         },
         answer: "B",
-        explanation: "O extrativismo tradicional pode associar conservação ambiental, geração de renda, manutenção de conhecimentos tradicionais e valorização cultural."
-      },
-      {
+        explanation: "O extrativismo tradicional pode associar conservação ambiental, geração de renda, manutenção de conhecimentos tradicionais e valorização cultural.",
+        block: 5
+},
+{
         question: "A criação e a manutenção de unidades de conservação contribuem para o desenvolvimento sustentável porque:",
         options: {
           A: "Impedem qualquer possibilidade de pesquisa científica.",
@@ -611,9 +635,10 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "Substituem todas as políticas públicas de saneamento."
         },
         answer: "B",
-        explanation: "As unidades de conservação protegem o patrimônio natural. Nas categorias de Uso Sustentável, determinadas atividades podem ocorrer conforme as regras de cada unidade."
-      },
-      {
+        explanation: "As unidades de conservação protegem o patrimônio natural. Nas categorias de Uso Sustentável, determinadas atividades podem ocorrer conforme as regras de cada unidade.",
+        block: 5
+},
+{
         question: "Considere as afirmações a seguir sobre a proteção ambiental no Maranhão:\n\nI. O Parque Nacional dos Lençóis Maranhenses é uma unidade de conservação de Proteção Integral.\nII. A Área de Proteção Ambiental da Baixada Maranhense pertence ao grupo de Uso Sustentável.\nIII. A Reserva Biológica do Gurupi pertence ao grupo de Uso Sustentável.\n\nEstá correto o que se afirma em:",
         options: {
           A: "I, apenas.",
@@ -623,8 +648,7 @@ window.QUESTION_SETS['questoes-ambientais-biodiversidade-sustentabilidade'] = [
           E: "I, II e III."
         },
         answer: "C",
-        explanation: "As afirmações I e II estão corretas. O Parque Nacional integra a Proteção Integral e a APA integra o Uso Sustentável. A Reserva Biológica do Gurupi pertence à Proteção Integral, portanto a afirmação III está incorreta."
-      }
-    ]
-  }
+        explanation: "As afirmações I e II estão corretas. O Parque Nacional integra a Proteção Integral e a APA integra o Uso Sustentável. A Reserva Biológica do Gurupi pertence à Proteção Integral, portanto a afirmação III está incorreta.",
+        block: 5
+}
 ];
