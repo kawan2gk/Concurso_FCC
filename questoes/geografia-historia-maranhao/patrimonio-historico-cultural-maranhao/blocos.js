@@ -1,4 +1,3 @@
-
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
@@ -13,15 +12,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Considerando esse conceito, assinale a alternativa correta.
 
-        A) O patrimônio cultural compreende bens materiais e imateriais que representam referências à identidade, à memória e à história de uma sociedade.
-
-        B) O patrimônio cultural é constituído exclusivamente por construções antigas e monumentos.
-
-        C) Somente os bens reconhecidos internacionalmente podem ser considerados patrimônio cultural.
-
-        D) As manifestações populares não integram o patrimônio cultural, pois não possuem existência física permanente.
-
-        E) O patrimônio cultural está relacionado apenas à história política e administrativa dos países.`,
+`,
         options: {
             A: 'Compreende bens materiais e imateriais relacionados à identidade, à memória e à história.',
             B: 'É constituído exclusivamente por construções antigas.',
@@ -39,15 +30,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A partir dessa situação, é correto afirmar que:
 
-        A) apenas as igrejas e os casarões podem ser reconhecidos como patrimônio.
-
-        B) somente documentos escritos possuem valor para a memória coletiva.
-
-        C) o patrimônio cultural está limitado aos bens que podem ser comercializados.
-
-        D) diferentes elementos materiais e imateriais podem constituir referências importantes para a memória de uma sociedade.
-
-        E) as manifestações transmitidas oralmente não possuem importância histórica.`,
+`,
         options: {
             A: 'Apenas igrejas e casarões podem ser patrimônio.',
             B: 'Somente documentos escritos possuem valor histórico.',
@@ -65,15 +48,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essa proteção está especialmente relacionada aos artigos:
 
-        A) 1º e 2º.
-
-        B) 215 e 216.
-
-        C) 37 e 38.
-
-        D) 145 e 150.
-
-        E) 170 e 173.`,
+`,
         options: {
             A: 'Artigos 1º e 2º.',
             B: 'Artigos 215 e 216.',
@@ -91,15 +66,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Nesse caso, os elementos observados são classificados como:
 
-        A) patrimônio imaterial.
-
-        B) patrimônio exclusivamente natural.
-
-        C) patrimônio exclusivamente religioso.
-
-        D) patrimônio oral.
-
-        E) patrimônio material.`,
+`,
         options: {
             A: 'Patrimônio imaterial.',
             B: 'Patrimônio exclusivamente natural.',
@@ -117,15 +84,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A situação descrita representa:
 
-        A) patrimônio industrial.
-
-        B) patrimônio exclusivamente arquitetônico.
-
-        C) patrimônio imaterial.
-
-        D) patrimônio natural.
-
-        E) patrimônio exclusivamente documental.`,
+`,
         options: {
             A: 'Patrimônio industrial.',
             B: 'Patrimônio exclusivamente arquitetônico.',
@@ -143,15 +102,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Em relação à classificação do patrimônio material, esses elementos são exemplos de bens:
 
-        A) móveis.
-
-        B) imóveis.
-
-        C) exclusivamente naturais.
-
-        D) imateriais.
-
-        E) exclusivamente arquitetônicos.`,
+`,
         options: {
             A: 'Móveis.',
             B: 'Imóveis.',
@@ -169,15 +120,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A edificação descrita corresponde a um bem:
 
-        A) imaterial.
-
-        B) móvel.
-
-        C) oral.
-
-        D) imóvel.
-
-        E) exclusivamente documental.`,
+`,
         options: {
             A: 'Imaterial.',
             B: 'Móvel.',
@@ -195,15 +138,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esse processo demonstra que o patrimônio imaterial:
 
-        A) depende exclusivamente de registros escritos para continuar existindo.
-
-        B) é transmitido por práticas e conhecimentos compartilhados entre gerações.
-
-        C) não pode sofrer nenhuma transformação ao longo do tempo.
-
-        D) existe somente quando recebe reconhecimento internacional.
-
-        E) deve ser realizado exclusivamente por instituições governamentais.`,
+`,
         options: {
             A: 'Depende exclusivamente de registros escritos.',
             B: 'É transmitido por práticas e conhecimentos entre gerações.',
@@ -221,15 +156,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Portanto, a valorização do patrimônio cultural contribui para:
 
-        A) eliminar as diferenças culturais existentes na sociedade.
-
-        B) restringir a memória coletiva aos acontecimentos políticos.
-
-        C) reconhecer apenas as contribuições dos grupos economicamente dominantes.
-
-        D) substituir as tradições locais por referências culturais externas.
-
-        E) fortalecer a memória, a identidade e o reconhecimento da diversidade cultural.`,
+`,
         options: {
             A: 'Eliminar as diferenças culturais.',
             B: 'Restringir a memória aos acontecimentos políticos.',
@@ -247,15 +174,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Considerando a classificação do patrimônio cultural, assinale a alternativa correta.
 
-        A) Todos os exemplos são bens imóveis.
-
-        B) A celebração popular e a técnica artesanal são necessariamente bens móveis.
-
-        C) O casarão é bem imóvel, a fotografia é bem móvel, e a celebração e a técnica artesanal são exemplos de patrimônio imaterial.
-
-        D) Apenas o casarão pode ser considerado patrimônio cultural.
-
-        E) A fotografia e a celebração são exemplos exclusivos de patrimônio natural.`,
+`,
         options: {
             A: 'Todos são bens imóveis.',
             B: 'A celebração e a técnica artesanal são bens móveis.',
@@ -277,15 +196,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A fundação de São Luís pelos franceses ocorreu em:
 
-        A) 1500.
-
-        B) 1530.
-
-        C) 1580.
-
-        D) 1600.
-
-        E) 1612.`,
+`,
         options: {
             A: '1500.',
             B: '1530.',
@@ -303,15 +214,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A conquista de São Luís pelos portugueses ocorreu em:
 
-        A) 1615.
-
-        B) 1612.
-
-        C) 1641.
-
-        D) 1644.
-
-        E) 1750.`,
+`,
         options: {
             A: '1615.',
             B: '1612.',
@@ -329,15 +232,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         O período de ocupação holandesa de São Luís ocorreu entre:
 
-        A) 1612 e 1615.
-
-        B) 1620 e 1625.
-
-        C) 1641 e 1644.
-
-        D) 1750 e 1755.
-
-        E) 1822 e 1825.`,
+`,
         options: {
             A: '1612 e 1615.',
             B: '1620 e 1625.',
@@ -349,21 +244,13 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
         explanation: 'São Luís esteve sob ocupação holandesa entre 1641 e 1644, período relacionado às disputas coloniais no Nordeste brasileiro.'
     },
 
-    {
+        {
         block: 2,
         question: `O Centro Histórico de São Luís apresenta edificações que ajudam a compreender a organização econômica e social da cidade em diferentes períodos. Entre elas estão construções de mais de um pavimento, muitas vezes utilizadas para atividades comerciais nos andares inferiores e residenciais nos superiores.
 
         Essas construções são conhecidas como:
 
-        A) palafitas.
-
-        B) sobrados.
-
-        C) fortalezas naturais.
-
-        D) engenhos.
-
-        E) quilombos.`,
+`,
         options: {
             A: 'Palafitas.',
             B: 'Sobrados.',
@@ -381,15 +268,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         O elemento arquitetônico descrito é:
 
-        A) taipa.
-
-        B) concreto armado.
-
-        C) palafita.
-
-        D) azulejaria.
-
-        E) vitral.`,
+`,
         options: {
             A: 'Taipa.',
             B: 'Concreto armado.',
@@ -407,15 +286,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essas características demonstram:
 
-        A) a ausência de adaptação da arquitetura ao ambiente.
-
-        B) a utilização exclusiva de modelos arquitetônicos industriais.
-
-        C) a eliminação das influências portuguesas na cidade.
-
-        D) a construção de edificações sem preocupação com a ventilação.
-
-        E) a adaptação de características arquitetônicas às condições climáticas locais.`,
+`,
         options: {
             A: 'A ausência de adaptação da arquitetura ao ambiente.',
             B: 'A utilização exclusiva de modelos industriais.',
@@ -433,15 +304,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esses elementos são importantes porque:
 
-        A) representam referências arquitetônicas, históricas e culturais da cidade.
-
-        B) constituem edificações exclusivamente contemporâneas, sem relação com a história local.
-
-        C) foram construídos todos no mesmo período e com a mesma finalidade.
-
-        D) não possuem relação com a organização urbana de São Luís.
-
-        E) representam apenas espaços destinados às atividades industriais.`,
+`,
         options: {
             A: 'Representam referências arquitetônicas, históricas e culturais da cidade.',
             B: 'São edificações contemporâneas sem relação histórica.',
@@ -459,15 +322,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Em relação ao tombamento federal desse conjunto arquitetônico e paisagístico, assinale a alternativa correta.
 
-        A) Ocorreu em 1612, durante a fundação francesa.
-
-        B) Foi realizado pela UNESCO em 1986.
-
-        C) Foi realizado pelo IPHAN em 1974.
-
-        D) Ocorreu somente após o reconhecimento internacional de 1997.
-
-        E) Foi estabelecido exclusivamente por iniciativa municipal em 2010.`,
+`,
         options: {
             A: 'Ocorreu em 1612.',
             B: 'Foi realizado pela UNESCO em 1986.',
@@ -485,15 +340,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esse reconhecimento foi concedido pela UNESCO em:
 
-        A) 1974.
-
-        B) 1986.
-
-        C) 1988.
-
-        D) 1997.
-
-        E) 2011.`,
+`,
         options: {
             A: '1974.',
             B: '1986.',
@@ -511,15 +358,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Considerando essa situação, é correto afirmar que:
 
-        A) o reconhecimento da UNESCO substitui automaticamente todos os instrumentos nacionais de proteção.
-
-        B) o reconhecimento internacional é complementar aos instrumentos de proteção existentes em outras esferas.
-
-        C) a inclusão na Lista do Patrimônio Mundial impede qualquer ação de conservação realizada pelo município.
-
-        D) o reconhecimento internacional transforma todos os imóveis da cidade em propriedade da UNESCO.
-
-        E) a UNESCO passa a administrar diretamente todas as edificações históricas.`,
+`,
         options: {
             A: 'O reconhecimento da UNESCO substitui os instrumentos nacionais.',
             B: 'O reconhecimento internacional é complementar às demais formas de proteção.',
@@ -541,15 +380,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Entre os municípios que possuem importante conjunto histórico e arquitetônico, destaca-se:
 
-        A) Imperatriz.
-
-        B) Balsas.
-
-        C) Açailândia.
-
-        D) Estreito.
-
-        E) Alcântara.`,
+`,
         options: {
             A: 'Imperatriz.',
             B: 'Balsas.',
@@ -567,15 +398,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A importância histórica desse patrimônio está relacionada:
 
-        A) à preservação de referências que ajudam a compreender a ocupação e a organização social da região.
-
-        B) exclusivamente ao desenvolvimento industrial do século XXI.
-
-        C) à ausência de relações com o período colonial.
-
-        D) à formação de uma arquitetura sem influências históricas.
-
-        E) à substituição completa das construções antigas por edificações modernas.`,
+`,
         options: {
             A: 'À preservação de referências sobre a ocupação e a organização social da região.',
             B: 'Exclusivamente ao desenvolvimento industrial recente.',
@@ -593,15 +416,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Ao estudar esse patrimônio, é importante considerar:
 
-        A) somente a história das famílias economicamente dominantes.
-
-        B) apenas os aspectos arquitetônicos, sem relação com a sociedade.
-
-        C) as relações econômicas, sociais e históricas que contribuíram para a formação do município.
-
-        D) exclusivamente as atividades turísticas contemporâneas.
-
-        E) a ausência de conflitos e desigualdades na sociedade colonial.`,
+`,
         options: {
             A: 'Somente a história das famílias dominantes.',
             B: 'Apenas os aspectos arquitetônicos.',
@@ -619,15 +434,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esses elementos são classificados predominantemente como:
 
-        A) patrimônio imaterial.
-
-        B) patrimônio material.
-
-        C) patrimônio exclusivamente oral.
-
-        D) patrimônio exclusivamente musical.
-
-        E) patrimônio natural intangível.`,
+`,
         options: {
             A: 'Patrimônio imaterial.',
             B: 'Patrimônio material.',
@@ -645,15 +452,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A preservação desses acervos é importante porque:
 
-        A) substitui a necessidade de conservar construções históricas.
-
-        B) elimina a importância das tradições orais.
-
-        C) impede novas pesquisas sobre a história do estado.
-
-        D) contribui para a documentação, a pesquisa e a preservação da memória histórica.
-
-        E) restringe o conhecimento histórico aos responsáveis pelos arquivos.`,
+`,
         options: {
             A: 'Substitui a conservação das construções.',
             B: 'Elimina a importância das tradições orais.',
@@ -671,15 +470,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essa compreensão permite afirmar que:
 
-        A) somente os bens arquitetônicos possuem valor cultural.
-
-        B) as tradições comunitárias não podem ser consideradas patrimônio.
-
-        C) apenas os bens protegidos por tombamento possuem importância histórica.
-
-        D) o patrimônio deve ser limitado aos espaços urbanos.
-
-        E) a preservação cultural deve reconhecer tanto os bens físicos quanto as práticas e os conhecimentos das comunidades.`,
+`,
         options: {
             A: 'Somente os bens arquitetônicos possuem valor.',
             B: 'As tradições comunitárias não são patrimônio.',
@@ -697,15 +488,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A relação entre esses municípios demonstra:
 
-        A) que o patrimônio histórico maranhense está distribuído por diferentes localidades.
-
-        B) que apenas a capital possui referências culturais relevantes.
-
-        C) que os conjuntos históricos são sempre idênticos em sua formação.
-
-        D) que o patrimônio de Alcântara não possui relação com a história estadual.
-
-        E) que a preservação deve ocorrer exclusivamente em municípios turísticos.`,
+`,
         options: {
             A: 'Que o patrimônio histórico está distribuído por diferentes localidades.',
             B: 'Que apenas a capital possui referências culturais.',
@@ -723,15 +506,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essa situação caracteriza um problema conhecido como:
 
-        A) inventário cultural.
-
-        B) educação patrimonial.
-
-        C) descaracterização do patrimônio.
-
-        D) transmissão intergeracional.
-
-        E) reconhecimento internacional.`,
+`,
         options: {
             A: 'Inventário cultural.',
             B: 'Educação patrimonial.',
@@ -749,15 +524,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A ação descrita está relacionada à:
 
-        A) exploração imobiliária.
-
-        B) educação patrimonial.
-
-        C) descaracterização arquitetônica.
-
-        D) substituição de tradições.
-
-        E) privatização dos bens culturais.`,
+`,
         options: {
             A: 'Exploração imobiliária.',
             B: 'Descaracterização arquitetônica.',
@@ -775,15 +542,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A partir dessa perspectiva, é correto afirmar que:
 
-        A) a memória coletiva deve considerar somente os acontecimentos políticos.
-
-        B) as experiências das comunidades tradicionais não fazem parte da história.
-
-        C) a preservação cultural deve priorizar exclusivamente os bens de maior valor comercial.
-
-        D) a memória histórica também é construída pelas experiências de diferentes grupos sociais.
-
-        E) os bens culturais perdem sua importância quando deixam de ser utilizados.`,
+`,
         options: {
             A: 'A memória deve considerar apenas acontecimentos políticos.',
             B: 'Comunidades tradicionais não fazem parte da história.',
@@ -794,8 +553,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
         answer: 'D',
         explanation: 'A memória coletiva é formada pelas experiências de diferentes grupos sociais, incluindo trabalhadores, populações negras, povos indígenas e comunidades tradicionais.'
     },
-
-    // =====================================================
+        // =====================================================
     // BLOCO 4 — IPHAN E INSTRUMENTOS DE PROTEÇÃO
     // =====================================================
 
@@ -805,15 +563,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A sigla IPHAN corresponde a:
 
-        A) Instituto Público de Habitação e Arquitetura Nacional.
-
-        B) Instituto de Pesquisa Histórica e Ambiental Nacional.
-
-        C) Instituto de Proteção Habitacional e Artística Nacional.
-
-        D) Instituto do Patrimônio Histórico e Artístico Nacional.
-
-        E) Instituto de Preservação Habitacional e Ambiental Nacional.`,
+`,
         options: {
             A: 'Instituto Público de Habitação e Arquitetura Nacional.',
             B: 'Instituto de Pesquisa Histórica e Ambiental Nacional.',
@@ -831,15 +581,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esse instrumento é conhecido como:
 
-        A) tombamento.
-
-        B) concessão comercial.
-
-        C) desapropriação tributária.
-
-        D) inventário financeiro.
-
-        E) licenciamento turístico.`,
+`,
         options: {
             A: 'Tombamento.',
             B: 'Concessão comercial.',
@@ -857,15 +599,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         O instrumento legal que instituiu o tombamento federal foi:
 
-        A) Constituição Federal de 1824.
-
-        B) Lei nº 8.069/1990.
-
-        C) Decreto-Lei nº 25, de 30 de novembro de 1937.
-
-        D) Código Civil de 2002.
-
-        E) Constituição Federal de 1988, exclusivamente.`,
+`,
         options: {
             A: 'Constituição Federal de 1824.',
             B: 'Lei nº 8.069/1990.',
@@ -883,15 +617,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         O instrumento de reconhecimento correspondente é:
 
-        A) desapropriação.
-
-        B) tombamento imobiliário.
-
-        C) licenciamento ambiental.
-
-        D) concessão de uso.
-
-        E) registro.`,
+`,
         options: {
             A: 'Desapropriação.',
             B: 'Tombamento imobiliário.',
@@ -909,15 +635,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Esse procedimento corresponde ao:
 
-        A) tombamento automático.
-
-        B) inventário cultural.
-
-        C) reconhecimento turístico.
-
-        D) registro comercial.
-
-        E) licenciamento urbano.`,
+`,
         options: {
             A: 'Tombamento automático.',
             B: 'Inventário cultural.',
@@ -935,15 +653,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Nesse caso, o tombamento:
 
-        A) impede qualquer tipo de manutenção ou conservação.
-
-        B) transforma automaticamente a igreja em propriedade do IPHAN.
-
-        C) permite alterações sem controle, desde que sejam financiadas pelo proprietário.
-
-        D) estabelece restrições e regras para intervenções que possam comprometer as características protegidas.
-
-        E) determina a demolição das partes que apresentem desgaste.`,
+`,
         options: {
             A: 'Impede qualquer manutenção.',
             B: 'Transforma a igreja em propriedade do IPHAN.',
@@ -961,15 +671,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A proteção estadual do conjunto histórico, arquitetônico e paisagístico do centro urbano de São Luís foi estabelecida pelo:
 
-        A) Decreto Estadual nº 10.089, de 6 de março de 1986.
-
-        B) Decreto-Lei nº 25, de 1937.
-
-        C) Tratado de Tordesilhas, de 1494.
-
-        D) Decreto Federal nº 1.000, de 1990.
-
-        E) Ato de fundação da cidade, em 1612.`,
+`,
         options: {
             A: 'Decreto Estadual nº 10.089, de 6 de março de 1986.',
             B: 'Decreto-Lei nº 25, de 1937.',
@@ -987,15 +689,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A instituição responsável pela inclusão do Centro Histórico de São Luís na Lista do Patrimônio Mundial foi:
 
-        A) IBGE.
-
-        B) IPEA.
-
-        C) UNESCO.
-
-        D) Banco Mundial.
-
-        E) Organização Mundial do Comércio.`,
+`,
         options: {
             A: 'IBGE.',
             B: 'IPEA.',
@@ -1013,15 +707,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A ação descrita está relacionada principalmente:
 
-        A) à comercialização do patrimônio.
-
-        B) à substituição dos bens culturais.
-
-        C) à privatização das manifestações populares.
-
-        D) à descaracterização dos conjuntos históricos.
-
-        E) à identificação e documentação das referências culturais.`,
+`,
         options: {
             A: 'À comercialização do patrimônio.',
             B: 'À substituição dos bens culturais.',
@@ -1039,15 +725,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         A política de preservação deve, portanto:
 
-        A) impedir a participação das novas gerações.
-
-        B) garantir condições para a continuidade da manifestação, respeitando sua dinâmica cultural.
-
-        C) proibir qualquer transformação realizada pela comunidade.
-
-        D) substituir os conhecimentos tradicionais por modelos padronizados.
-
-        E) limitar a manifestação aos espaços oficiais do governo.`,
+`,
         options: {
             A: 'Impedir a participação das novas gerações.',
             B: 'Garantir a continuidade respeitando a dinâmica cultural.',
@@ -1059,7 +737,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
         explanation: 'O patrimônio imaterial é vivo e dinâmico. Sua salvaguarda deve garantir condições para a continuidade das práticas culturais, respeitando as transformações e a participação das comunidades.'
     },
 
-    // =====================================================
+        // =====================================================
     // BLOCO 5 — PRESERVAÇÃO, MEMÓRIA E REVISÃO GERAL
     // =====================================================
 
@@ -1069,15 +747,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Entre os desafios da preservação do patrimônio material, destaca-se:
 
-        A) a transmissão oral de conhecimentos.
-
-        B) a realização de celebrações tradicionais.
-
-        C) a manutenção de práticas religiosas.
-
-        D) a degradação física e a falta de conservação das edificações.
-
-        E) a transmissão intergeracional de manifestações culturais.`,
+`,
         options: {
             A: 'A transmissão oral de conhecimentos.',
             B: 'A realização de celebrações tradicionais.',
@@ -1095,15 +765,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         O principal desafio apresentado está relacionado:
 
-        A) à interrupção da transmissão de conhecimentos entre gerações.
-
-        B) ao excesso de conservação arquitetônica.
-
-        C) ao tombamento de edificações históricas.
-
-        D) ao reconhecimento internacional de monumentos.
-
-        E) à preservação de documentos em arquivos públicos.`,
+`,
         options: {
             A: 'À interrupção da transmissão de conhecimentos entre gerações.',
             B: 'Ao excesso de conservação arquitetônica.',
@@ -1121,15 +783,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Considerando essa necessidade, é correto afirmar que:
 
-        A) a preservação é responsabilidade exclusiva das instituições federais.
-
-        B) somente os proprietários dos imóveis devem participar da proteção cultural.
-
-        C) a preservação depende da atuação conjunta do poder público e da sociedade.
-
-        D) as comunidades tradicionais não devem participar das decisões sobre seu patrimônio.
-
-        E) a conservação cultural deve ser realizada exclusivamente por empresas privadas.`,
+`,
         options: {
             A: 'A preservação é responsabilidade exclusiva das instituições federais.',
             B: 'Somente proprietários devem participar.',
@@ -1147,15 +801,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Uma política adequada de preservação deve:
 
-        A) impedir qualquer transformação urbana, independentemente de sua finalidade.
-
-        B) permitir a demolição de todos os imóveis antigos.
-
-        C) priorizar exclusivamente o valor comercial dos terrenos.
-
-        D) substituir as construções históricas por modelos arquitetônicos padronizados.
-
-        E) conciliar as necessidades urbanas com a proteção das características históricas e culturais.`,
+`,
         options: {
             A: 'Impedir qualquer transformação urbana.',
             B: 'Permitir a demolição de todos os imóveis antigos.',
@@ -1173,15 +819,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Para evitar esse problema, é importante:
 
-        A) retirar das comunidades o controle sobre suas manifestações.
-
-        B) valorizar a participação comunitária e respeitar os significados culturais das tradições.
-
-        C) substituir as manifestações locais por atrações externas.
-
-        D) impedir que os grupos tradicionais participem das atividades turísticas.
-
-        E) transformar todas as celebrações em eventos exclusivamente comerciais.`,
+`,
         options: {
             A: 'Retirar das comunidades o controle das manifestações.',
             B: 'Valorizar a participação comunitária e respeitar os significados culturais.',
@@ -1199,15 +837,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Assinale a alternativa que apresenta a associação correta.
 
-        A) Tombamento — reconhecimento exclusivo de celebrações e conhecimentos tradicionais.
-
-        B) Registro — instrumento utilizado exclusivamente para proteger igrejas e casarões.
-
-        C) Inventário — instrumento que determina automaticamente a propriedade dos bens culturais.
-
-        D) Tombamento — proteção de bens materiais; registro — reconhecimento de bens culturais imateriais.
-
-        E) Registro — instrumento que substitui todos os demais mecanismos de preservação.`,
+`,
         options: {
             A: 'Tombamento — reconhecimento exclusivo de celebrações.',
             B: 'Registro — proteção exclusiva de igrejas e casarões.',
@@ -1225,15 +855,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Assinale a alternativa que apresenta corretamente os principais marcos de reconhecimento abordados neste tópico.
 
-        A) Tombamento federal pelo IPHAN em 1974 e reconhecimento como Patrimônio Mundial pela UNESCO em 1997.
-
-        B) Tombamento federal pela UNESCO em 1974 e reconhecimento pelo IPHAN em 1997.
-
-        C) Reconhecimento pelo IPHAN em 1612 e pela UNESCO em 1615.
-
-        D) Tombamento estadual em 1937 e reconhecimento internacional em 1986.
-
-        E) Reconhecimento exclusivo pela UNESCO em 1988, sem proteção nacional.`,
+`,
         options: {
             A: 'Tombamento federal pelo IPHAN em 1974 e reconhecimento pela UNESCO em 1997.',
             B: 'Tombamento pela UNESCO em 1974 e reconhecimento pelo IPHAN em 1997.',
@@ -1251,15 +873,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essa perspectiva permite compreender que:
 
-        A) somente os grupos dominantes participam da construção da história.
-
-        B) a memória coletiva deve excluir manifestações populares.
-
-        C) diferentes grupos sociais participam da construção da memória e do patrimônio cultural.
-
-        D) a história deve considerar apenas acontecimentos registrados pelo governo.
-
-        E) as tradições comunitárias não possuem relação com a identidade coletiva.`,
+`,
         options: {
             A: 'Somente os grupos dominantes constroem a história.',
             B: 'A memória deve excluir manifestações populares.',
@@ -1277,15 +891,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Essa política demonstra uma compreensão ampla de patrimônio porque:
 
-        A) considera somente as edificações antigas.
-
-        B) substitui a preservação cultural por ações comerciais.
-
-        C) restringe o patrimônio às construções reconhecidas internacionalmente.
-
-        D) considera apenas os documentos e arquivos públicos.
-
-        E) articula diferentes formas de proteção, conhecimento e valorização do patrimônio cultural.`,
+`,
         options: {
             A: 'Considera somente as edificações antigas.',
             B: 'Substitui a preservação por ações comerciais.',
@@ -1303,15 +909,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Assinale a alternativa correta.
 
-        A) O inventário é utilizado exclusivamente para reconhecer manifestações religiosas.
-
-        B) O inventário identifica e documenta referências culturais, contribuindo para o conhecimento e o planejamento de ações de preservação.
-
-        C) O tombamento é utilizado exclusivamente para registrar danças e celebrações.
-
-        D) O registro determina a propriedade privada dos bens culturais.
-
-        E) O patrimônio imaterial corresponde apenas a objetos antigos que podem ser deslocados.`,
+`,
         options: {
             A: 'O inventário reconhece exclusivamente manifestações religiosas.',
             B: 'O inventário identifica e documenta referências culturais.',
@@ -1329,15 +927,7 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
         Considerando o conjunto do conteúdo estudado, assinale a alternativa correta.
 
-        A) O patrimônio cultural deve ser limitado aos bens materiais reconhecidos pela UNESCO.
-
-        B) A preservação cultural é responsabilidade exclusiva do IPHAN.
-
-        C) O Centro Histórico de São Luís é o único patrimônio relevante do Maranhão.
-
-        D) A valorização do patrimônio envolve proteção dos bens, reconhecimento da diversidade cultural e participação da sociedade.
-
-        E) As manifestações imateriais não precisam de ações de preservação.`,
+`,
         options: {
             A: 'O patrimônio deve ser limitado aos bens materiais reconhecidos pela UNESCO.',
             B: 'A preservação é responsabilidade exclusiva do IPHAN.',
