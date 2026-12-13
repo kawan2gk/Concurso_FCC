@@ -205,8 +205,8 @@ window.STUDY_CATALOG = [
       },
       {
         "id": "formacao-historica-maranhao",
-"module": 2,
-"moduleTitle": "História do Maranhão"
+        "module": 2,
+        "moduleTitle": "História do Maranhão",
         "name": "19. Formação histórica do Maranhão",
         "description": "Processos históricos que contribuíram para a formação da sociedade maranhense.",
         "readingFile": "leituras/geografia-historia-maranhao/formacao-historica-maranhao.js",
@@ -216,8 +216,8 @@ window.STUDY_CATALOG = [
       },
       {
         "id": "povos-originarios-colonizacao",
-  "module": 2,
-"moduleTitle": "História do Maranhão"
+        "module": 2,
+        "moduleTitle": "História do Maranhão",
         "name": "20. Povos originários e colonização",
         "description": "Povos indígenas, ocupação europeia e transformações do território.",
         "readingFile": "leituras/geografia-historia-maranhao/povos-originarios-colonizacao.js",
