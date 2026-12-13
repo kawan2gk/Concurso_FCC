@@ -222,8 +222,7 @@ window.QUESTION_SETS['industria-mineracao-comercio-servicos'] = [
     "answer": "B",
     "explanation": "O ferro-gusa é obtido a partir do processamento do minério de ferro em altos-fornos e pode ser utilizado como matéria-prima na produção de aço.",
     "block": 2
-  }
-
+  },
   {
     "question": "8. A indústria de celulose está relacionada principalmente:",
     "options": {
@@ -444,8 +443,7 @@ window.QUESTION_SETS['industria-mineracao-comercio-servicos'] = [
     "answer": "B",
     "explanation": "São Luís concentra atividades comerciais, administrativas, industriais, financeiras, educacionais e de saúde, exercendo influência sobre outras áreas do estado.",
     "block": 4
-  }
-
+  },
   {
     "question": "5. Imperatriz possui importância comercial no Maranhão porque:",
     "options": {
@@ -655,3 +653,4 @@ window.QUESTION_SETS['industria-mineracao-comercio-servicos'] = [
     "block": 5
   }
 ];
+
