@@ -439,7 +439,6 @@ window.STUDY_CATALOG = [
   }
 ];
 
-  },
   {
     "id":"lingua-portuguesa",
     "name":"Língua Portuguesa",
