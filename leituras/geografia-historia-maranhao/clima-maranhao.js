@@ -315,9 +315,9 @@ window.STUDY_READINGS['clima-maranhao'] = {
         A classificação climática é utilizada para identificar
         e organizar os diferentes tipos de clima de uma região.
 
-        Existem diversos métodos de classificação, entre eles
-        os sistemas de Köppen e Thornthwaite, além das tipologias
-        climáticas apresentadas pelo IBGE.
+
+        Existem diversos métodos de classificação, 'Estudos com a classificação de Köppen identificam os 
+        tipos Aw, Aw\' e Am no Maranhão, enquanto Thornthwaite e IBGE utilizam critérios próprios.'
 
         **Classificação de Köppen:**
 
@@ -326,7 +326,7 @@ window.STUDY_READINGS['clima-maranhao'] = {
 
         - Aw: clima tropical de savana, com estação seca
           no período de menor precipitação.
-        - Aw': clima tropical de savana com características
+        - Aw\': clima tropical de savana com características
           sazonais específicas de distribuição das chuvas.
         - Am: clima tropical de monção, caracterizado por
           elevada precipitação e uma estação menos chuvosa.
