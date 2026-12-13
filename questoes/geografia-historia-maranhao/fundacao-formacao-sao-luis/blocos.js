@@ -1,7 +1,7 @@
 
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
-window.QUESTION_SETS['fundacao-formacao-sao-luis'] = [
+window.QUESTION_SETS['franca-equinocial-sao-luis'] = [
 
   // ==========================================
   // BLOCO 1 — A ILHA DE UPAON-AÇU E A FUNDAÇÃO
