@@ -1,7 +1,7 @@
 
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
-window.QUESTION_SETS['ocupacao-colonizacao-capitania-maranhao'] = [
+window.QUESTION_SETS['ocupacao-capitania-maranhao'] = [
 
   // ==========================================
   // BLOCO 1 — PRIMEIRAS TENTATIVAS DE OCUPAÇÃO
