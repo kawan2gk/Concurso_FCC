@@ -511,8 +511,19 @@ window.STUDY_CATALOG = [
   "readingSet": "maranhao-atualidade",
   "file": "questoes/geografia-historia-maranhao/maranhao-atualidade/blocos.js",
   "questionSet": "maranhao-atualidade"
+},
+      
+{
+  "id": "escravizacao-indigena-maranhao-colonial",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "47. Escravização indígena e formas de trabalho compulsório no Maranhão colonial",
+  "description": "Exploração da mão de obra indígena, guerra justa, resgates, descimentos, aldeamentos, legislação colonial, missões religiosas e resistência indígena.",
+  "readingFile": "leituras/geografia-historia-maranhao/escravizacao-indigena-maranhao-colonial.js",
+  "readingSet": "escravizacao-indigena-maranhao-colonial",
+  "file": "questoes/geografia-historia-maranhao/escravizacao-indigena-maranhao-colonial/blocos.js",
+  "questionSet": "escravizacao-indigena-maranhao-colonial"
 }
-
     ]
   },
   {
