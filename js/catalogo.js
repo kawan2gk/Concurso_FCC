@@ -254,9 +254,9 @@ window.STUDY_CATALOG = [
         "name": "23. Presença e invasão holandesa no Maranhão",
         "description": "Ocupação holandesa, conflitos e consequências para a região.",
         "readingFile": "leituras/geografia-historia-maranhao/presenca-invasao-holandesa-maranhao.js",
-        "readingSet": "invasao-holandesa-maranhao",
+        "readingSet": "presenca-invasao-holandesa-maranhao",
         "file": "questoes/geografia-historia-maranhao/presenca-invasao-holandesa-maranhao/blocos.js",
-        "questionSet": "invasao-holandesa-maranhao"
+        "questionSet": "presenca-invasao-holandesa-maranhao"
       },
       {
         "id": "estado-maranhao-grao-para",
