@@ -248,14 +248,14 @@ window.STUDY_CATALOG = [
         "questionSet": "franca-equinocial-sao-luis"
       },
       {
-        "id": "invasao-holandesa-maranhao",
+        "id": "presenca-invasao-holandesa-maranhao",
         "module": 2,
         "moduleTitle": "História do Maranhão",
         "name": "23. Presença e invasão holandesa no Maranhão",
         "description": "Ocupação holandesa, conflitos e consequências para a região.",
-        "readingFile": "leituras/geografia-historia-maranhao/invasao-holandesa-maranhao.js",
+        "readingFile": "leituras/geografia-historia-maranhao/presenca-invasao-holandesa-maranhao.js",
         "readingSet": "invasao-holandesa-maranhao",
-        "file": "questoes/geografia-historia-maranhao/invasao-holandesa-maranhao/blocos.js",
+        "file": "questoes/geografia-historia-maranhao/presenca-invasao-holandesa-maranhao/blocos.js",
         "questionSet": "invasao-holandesa-maranhao"
       },
       {
