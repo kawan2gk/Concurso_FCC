@@ -1,4 +1,3 @@
-
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 window.QUESTION_SETS['periodo-regencial-maranhao'] = [
@@ -142,6 +141,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'] = [
     answer: "C",
     explanation: "A Setembrada ocorreu no contexto da crise política aberta pela abdicação de D. Pedro I. Suas reivindicações envolveram a influência portuguesa, a reorganização das autoridades e as disputas pelo poder na província."
   }
+];
 
 window.QUESTION_SETS['periodo-regencial-maranhao'].push(
 
@@ -277,7 +277,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
       D: "Concedeu independência às províncias e encerrou a monarquia.",
       E: "Extinguiu a administração provincial e instituiu governos militares independentes."
     },
-    answer: "C",
+        answer: "C",
     explanation: "O Ato Adicional ampliou a autonomia das províncias em determinadas áreas, mas não rompeu a unidade política do Império. As mudanças fizeram parte das disputas entre tendências centralizadoras e descentralizadoras."
   },
 
@@ -314,7 +314,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
     answer: "A",
     explanation: "As três medidas integraram o processo de reorganização institucional do Império durante a Regência. Elas envolveram mudanças na Justiça, na segurança e na autonomia provincial, em um contexto de disputas políticas e instabilidade."
   }
-
+);
 
 window.QUESTION_SETS['periodo-regencial-maranhao'].push(
 
@@ -487,6 +487,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
     answer: "C",
     explanation: "A Balaiada resultou de um conjunto de fatores, incluindo disputas entre grupos políticos, pobreza, desigualdades sociais e conflitos envolvendo a população livre pobre. Seu início ocorreu em dezembro de 1838, no contexto do Período Regencial."
   }
+);
 
 window.QUESTION_SETS['periodo-regencial-maranhao'].push(
 
@@ -557,8 +558,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
     answer: "A",
     explanation: "Manuel Francisco dos Anjos Ferreira, o Balaio, era fabricante de balaios e tornou-se uma das lideranças populares da revolta. Seu apelido está relacionado à denominação Balaiada."
   },
-
-  // QUESTÃO 35
+    // QUESTÃO 35
   {
     block: 4,
     question: `A Balaiada não foi um movimento formado por um único grupo social. Ao longo de seu desenvolvimento, reuniu diferentes participantes, com motivações e interesses que nem sempre eram iguais.
@@ -659,7 +659,7 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
     answer: "A",
     explanation: "A Balaiada expressou conflitos políticos e sociais do Maranhão regencial. Sua composição heterogênea e a participação de setores populares tornam o movimento importante para compreender as desigualdades e disputas da sociedade maranhense."
   }
-
+);
 
 window.QUESTION_SETS['periodo-regencial-maranhao'].push(
 
@@ -833,6 +833,4 @@ window.QUESTION_SETS['periodo-regencial-maranhao'].push(
     explanation: "O Maranhão regencial foi marcado por disputas políticas, desigualdades sociais, escravidão e tensões populares. Esse conjunto de fatores ajuda a compreender a instabilidade provincial e a eclosão da Balaiada."
   }
 
-];
-
-
+);
