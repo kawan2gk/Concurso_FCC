@@ -1,7 +1,6 @@
-
 window.STUDY_READINGS = window.STUDY_READINGS || {};
 
-window.STUDY_READINGS['ocupacao-colonizacao-capitania-maranhao'] = {
+window.STUDY_READINGS['ocupacao-capitania-maranhao'] = {
   title: "Tópico 21 — Ocupação e Colonização da Capitania do Maranhão",
 
   intro: `
