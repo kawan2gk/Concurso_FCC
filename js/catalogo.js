@@ -1,5 +1,4 @@
 
-window.STUDY_CATALOG = 
 window.STUDY_CATALOG = [
   {
     "id": "geografia-historia-maranhao",
@@ -435,9 +434,7 @@ window.STUDY_CATALOG = [
         "file": "questoes/geografia-historia-maranhao/oligarquias-politica-maranhao/blocos.js",
         "questionSet": "oligarquias-politica-maranhao"
       }
-    ]
-  }
-];
+  }];
 
   {
     "id":"lingua-portuguesa",
