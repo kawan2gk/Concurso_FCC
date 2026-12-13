@@ -423,17 +423,96 @@ window.STUDY_CATALOG = [
         "file": "questoes/geografia-historia-maranhao/proclamacao-republica-maranhao/blocos.js",
         "questionSet": "proclamacao-republica-maranhao"
       },
-      {
-        "id": "oligarquias-politica-maranhao",
-        "module": 2,
-        "moduleTitle": "História do Maranhão",
-        "name": "39. Oligarquias e organização política no Maranhão",
-        "description": "Grupos políticos, oligarquias e disputas pelo poder estadual.",
-        "readingFile": "leituras/geografia-historia-maranhao/oligarquias-politica-maranhao.js",
-        "readingSet": "oligarquias-politica-maranhao",
-        "file": "questoes/geografia-historia-maranhao/oligarquias-politica-maranhao/blocos.js",
-        "questionSet": "oligarquias-politica-maranhao"
-      }
+
+{
+  "id": "oligarquias-politica-maranhao",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "39. Oligarquias e organização política no Maranhão",
+  "description": "Grupos políticos, oligarquias e disputas pelo poder estadual.",
+  "readingFile": "leituras/geografia-historia-maranhao/oligarquias-politica-maranhao.js",
+  "readingSet": "oligarquias-politica-maranhao",
+  "file": "questoes/geografia-historia-maranhao/oligarquias-politica-maranhao/blocos.js",
+  "questionSet": "oligarquias-politica-maranhao"
+},
+{
+  "id": "maranhao-seculo-xx",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "40. Maranhão no século XX: transformações econômicas, políticas e sociais",
+  "description": "Mudanças econômicas, políticas, sociais e administrativas do Maranhão ao longo do século XX.",
+  "readingFile": "leituras/geografia-historia-maranhao/maranhao-seculo-xx.js",
+  "readingSet": "maranhao-seculo-xx",
+  "file": "questoes/geografia-historia-maranhao/maranhao-seculo-xx/blocos.js",
+  "questionSet": "maranhao-seculo-xx"
+},
+{
+  "id": "grandes-projetos-maranhao",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "41. Grandes projetos de desenvolvimento, mineração e infraestrutura no Maranhão",
+  "description": "Projeto Grande Carajás, Projeto Ferro Carajás, Estrada de Ferro Carajás, complexo portuário, industrialização e impactos socioambientais.",
+  "readingFile": "leituras/geografia-historia-maranhao/grandes-projetos-maranhao.js",
+  "readingSet": "grandes-projetos-maranhao",
+  "file": "questoes/geografia-historia-maranhao/grandes-projetos-maranhao/blocos.js",
+  "questionSet": "grandes-projetos-maranhao"
+},
+{
+  "id": "redemocratizacao-maranhao",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "42. Maranhão contemporâneo e processo de redemocratização",
+  "description": "Transição democrática, Constituição de 1988, reorganização política e transformações institucionais no Maranhão.",
+  "readingFile": "leituras/geografia-historia-maranhao/redemocratizacao-maranhao.js",
+  "readingSet": "redemocratizacao-maranhao",
+  "file": "questoes/geografia-historia-maranhao/redemocratizacao-maranhao/blocos.js",
+  "questionSet": "redemocratizacao-maranhao"
+},
+{
+  "id": "cultura-popular-maranhense",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "43. Cultura popular e manifestações culturais maranhenses",
+  "description": "Bumba meu boi, Tambor de Crioula, Tambor de Mina, reggae, festas populares e tradições culturais.",
+  "readingFile": "leituras/geografia-historia-maranhao/cultura-popular-maranhense.js",
+  "readingSet": "cultura-popular-maranhense",
+  "file": "questoes/geografia-historia-maranhao/cultura-popular-maranhense/blocos.js",
+  "questionSet": "cultura-popular-maranhense"
+},
+{
+  "id": "patrimonio-historico-cultural-maranhao",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "44. Patrimônio histórico e cultural: bens materiais e imateriais",
+  "description": "Patrimônio arquitetônico, histórico e cultural, Centro Histórico de São Luís, bens materiais, imateriais e preservação.",
+  "readingFile": "leituras/geografia-historia-maranhao/patrimonio-historico-cultural-maranhao.js",
+  "readingSet": "patrimonio-historico-cultural-maranhao",
+  "file": "questoes/geografia-historia-maranhao/patrimonio-historico-cultural-maranhao/blocos.js",
+  "questionSet": "patrimonio-historico-cultural-maranhao"
+},
+{
+  "id": "literatura-personalidades-maranhenses",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "45. Literatura e personalidades maranhenses",
+  "description": "Escritores, obras literárias, movimentos culturais e personalidades importantes da história maranhense.",
+  "readingFile": "leituras/geografia-historia-maranhao/literatura-personalidades-maranhenses.js",
+  "readingSet": "literatura-personalidades-maranhenses",
+  "file": "questoes/geografia-historia-maranhao/literatura-personalidades-maranhenses/blocos.js",
+  "questionSet": "literatura-personalidades-maranhenses"
+},
+{
+  "id": "maranhao-atualidade",
+  "module": 2,
+  "moduleTitle": "História do Maranhão",
+  "name": "46. Maranhão na atualidade: aspectos políticos, sociais, econômicos, ambientais e culturais",
+  "description": "Organização política, indicadores sociais e econômicos, desigualdades regionais, questões ambientais, diversidade cultural e desafios contemporâneos.",
+  "readingFile": "leituras/geografia-historia-maranhao/maranhao-atualidade.js",
+  "readingSet": "maranhao-atualidade",
+  "file": "questoes/geografia-historia-maranhao/maranhao-atualidade/blocos.js",
+  "questionSet": "maranhao-atualidade"
+}
+
     ]
   },
   {
