@@ -83,7 +83,11 @@ function allTopics() {
 function showOnly(id) {
     ['homeSection', 'readingSection', 'quizSection', 'resultSection']
         .forEach(x => {
-            $('#' + x).classList.toggle('hidden', x !== id);
+            const element = $('#' + x);
+
+            if (element) {
+                element.classList.toggle('hidden', x !== id);
+            }
         });
 }
 
@@ -241,15 +245,14 @@ function renderTopics(id) {
             $('#catalog').append(moduleHeading);
         }
 
-        $('#catalog').append(
-            card(
-                t.name,
-                t.description,
-                t.blocks ? `${t.blocks} blocos` : 'Conteúdo em preparação',
-                () => renderBlocks(t)
-            )
+        const topicCard = card(
+            t.name,
+            t.description,
+            `${t.blocks || 5} blocos`,
+            () => renderBlocks(t)
         );
 
+        $('#catalog').append(topicCard);
     });
 }
 
@@ -257,14 +260,14 @@ function renderReadingContent(reading) {
     $('#readingContent').innerHTML = `
         <div class="reading-heading">
             <span class="eyebrow">MATERIAL DE ESTUDO</span>
-            <h2>${reading.title}</h2>
+            <h2>${reading.title || state.topic?.name || 'Material de estudo'}</h2>
             <p>${reading.intro || ''}</p>
         </div>
 
-        ${(reading.sections || []).map(section => `
+        ${(reading.sections || []).map((section, index) => `
             <section class="reading-section">
-                <h3>${section.heading}</h3>
-                <div>${section.content}</div>
+                <h3>${section.heading || section.title || section.name || `Seção ${index + 1}`}</h3>
+                <div>${section.content || section.text || ''}</div>
 
                 ${section.example ? `
                     <div class="reading-example">
@@ -278,9 +281,11 @@ function renderReadingContent(reading) {
         <div class="reading-summary">
             <h3>Resumo para revisão</h3>
             <ul>
-                ${(reading.summary || []).map(item => `
-                    <li>${item}</li>
-                `).join('')}
+                ${Array.isArray(reading.summary)
+                    ? reading.summary.map(item => `<li>${item}</li>`).join('')
+                    : reading.summary
+                        ? `<li>${reading.summary}</li>`
+                        : '<li>Revise os conceitos apresentados nas seções anteriores.</li>'}
             </ul>
         </div>
 
@@ -302,14 +307,24 @@ function renderReadingContent(reading) {
 
 async function openReading() {
     try {
+        if (state.topic.readingAvailable === false) {
+            throw new Error(
+                'A leitura deste tema ainda será cadastrada.'
+            );
+        }
+
         await loadReading(state.topic);
 
+        const readingKey =
+            state.topic.readingSet || state.topic.id;
+
         const reading =
-            window.STUDY_READINGS?.[state.topic.readingSet];
+            window.STUDY_READINGS?.[readingKey] ||
+            window.READING_SETS?.[readingKey];
 
         if (!reading) {
             throw new Error(
-                'O conteúdo de leitura não foi encontrado.'
+                'O conteúdo de leitura não foi encontrado. Verifique a chave de registro no arquivo.'
             );
         }
 
@@ -359,22 +374,36 @@ function renderBlocks(topic) {
     showOnly('homeSection');
 
     // CARTÃO DE LEITURA
+
     if (topic.readingFile) {
+        const readingReady =
+            topic.readingAvailable !== false;
+
         const readingCard = card(
             'Leitura do tema',
-            'Acesse o material teórico e as orientações de estudo.',
+            readingReady
+                ? 'Acesse o material teórico e as orientações de estudo.'
+                : 'Material de leitura em preparação.',
             '',
-            openReading,
+            () => readingReady
+                ? openReading()
+                : alert('A leitura deste tema ainda será cadastrada.'),
             'reading-card'
         );
 
         readingCard.querySelector('.status').textContent =
-            'Ler conteúdo';
+            readingReady ? 'Ler conteúdo' : 'Em breve';
+
+        if (!readingReady) {
+            readingCard.disabled = true;
+            readingCard.classList.add('card-disabled');
+        }
 
         $('#catalog').append(readingCard);
     }
 
     // TRATAMENTO ESPECIAL PARA PRÁTICA DE REDAÇÃO
+
     if (topic.practiceFile) {
         const heading = document.createElement('div');
 
@@ -401,6 +430,7 @@ function renderBlocks(topic) {
     }
 
     // FUNCIONAMENTO NORMAL DOS BLOCOS DE QUESTÕES
+
     const heading = document.createElement('div');
 
     heading.className =
@@ -419,17 +449,21 @@ function renderBlocks(topic) {
 
     grid.className = 'block-grid full-row';
 
-    for (let n = 1; n <= topic.blocks; n++) {
+    const totalBlocks = Number(topic.blocks || 5);
+    const questionsPerBlock = Number(topic.questionsPerBlock || 10);
+
+    for (let n = 1; n <= totalBlocks; n++) {
         const r = state.completed[
             `${topic.id}-bloco-${n}`
         ];
 
-        const ready = !!topic.file;
+        const ready =
+            !!topic.file && topic.questionsAvailable !== false;
 
         const item = card(
             `Bloco ${n}`,
             ready
-                ? `${topic.questionsPerBlock} questões · ${
+                ? `${questionsPerBlock} questões · ${
                     r
                         ? `${r.score}/${r.total} acertos`
                         : 'Prática e revisão'
@@ -552,8 +586,107 @@ function openPracticeTopic(theme) {
 }
 
 
+// ======================================================
+// NORMALIZAÇÃO DOS FORMATOS DE QUESTÕES
+// ======================================================
+
+function getQuestionOptions(options, answer) {
+    let entries = [];
+
+    if (Array.isArray(options)) {
+        entries = options.map((value, index) => [
+            letters[index],
+            value
+        ]);
+    } else if (options && typeof options === 'object') {
+        entries = Object.entries(options);
+    }
+
+    return entries.map(([letter, value]) => ({
+        letter,
+        text: typeof value === 'string'
+            ? value
+            : value?.text || '',
+        correct: letter === answer
+    }));
+}
+
+function getModernQuestions(topic, blockNumber) {
+    const questionKey =
+        topic.questionSet || topic.id;
+
+    const source =
+        window.QUESTION_SETS?.[questionKey];
+
+    if (!Array.isArray(source)) {
+        return null;
+    }
+
+    return source
+        .filter(q => Number(q.block) === Number(blockNumber))
+        .map(q => {
+            const answer =
+                q.answer || q.correctAnswer || q.correct;
+
+            return {
+                ...q,
+                question:
+                    q.question || q.statement || q.enunciado || '',
+                explanation:
+                    q.explanation || q.comment || '',
+                options: getQuestionOptions(q.options, answer)
+            };
+        });
+}
+
+function getLegacyQuestions(topic, blockNumber) {
+    const questionKey =
+        topic.questionSet || topic.id;
+
+    const source =
+        window.STUDY_QUESTIONS?.[questionKey];
+
+    if (!source || !Array.isArray(source.blocks)) {
+        return null;
+    }
+
+    const selectedBlock = source.blocks.find((block, index) =>
+        Number(block.block || block.number || index + 1) ===
+        Number(blockNumber)
+    );
+
+    if (!selectedBlock) {
+        return [];
+    }
+
+    return (selectedBlock.questions || []).map(q => {
+        const answer =
+            q.answer || q.correctAnswer || q.correct;
+
+        return {
+            ...q,
+            question:
+                q.question || q.statement || q.enunciado || '',
+            explanation:
+                q.explanation || q.comment || '',
+            options: getQuestionOptions(q.options, answer)
+        };
+    });
+}
+
+
+// ======================================================
+// INÍCIO DO BLOCO
+// ======================================================
+
 async function startBlock(n) {
     try {
+        if (state.topic.questionsAvailable === false) {
+            throw new Error(
+                'As questões deste tema ainda serão cadastradas.'
+            );
+        }
+
         await loadTopicFile(state.topic);
 
     } catch (err) {
@@ -568,20 +701,25 @@ async function startBlock(n) {
     state.results = [];
     state.answers = {};
 
-    const source =
-        window.QUESTION_SETS[state.topic.questionSet] || [];
+    let source =
+        getModernQuestions(state.topic, n);
 
-    state.questions = shuffle(
-        source.filter(q => q.block === n)
-    )
+    if (source === null) {
+        source =
+            getLegacyQuestions(state.topic, n);
+    }
+
+    if (source === null) {
+        alert(
+            'O banco de questões não foi encontrado. Verifique o registro QUESTION_SETS ou STUDY_QUESTIONS no arquivo.'
+        );
+        return;
+    }
+
+    state.questions = shuffle(source)
         .map(q => ({
             ...q,
-            options: shuffle(
-                q.options.map((text, i) => ({
-                    text,
-                    correct: letters[i] === q.answer
-                }))
-            )
+            options: shuffle(q.options || [])
         }))
         .map(q => ({
             ...q,
@@ -594,6 +732,18 @@ async function startBlock(n) {
         return;
     }
 
+    const invalidQuestion = state.questions.find(q =>
+        !q.correctOption ||
+        q.options.length === 0
+    );
+
+    if (invalidQuestion) {
+        alert(
+            'Foi encontrada uma questão sem alternativa correta identificada. Verifique o gabarito no arquivo de questões.'
+        );
+        return;
+    }
+
     $('#blockLabel').textContent = 'Bloco ' + n;
     $('#quizTitle').textContent = state.topic.name;
 
@@ -601,6 +751,11 @@ async function startBlock(n) {
 
     renderQuestion();
 }
+
+
+// ======================================================
+// EXIBIÇÃO DAS QUESTÕES
+// ======================================================
 
 function renderQuestion() {
     const qs = state.questions;
@@ -734,6 +889,11 @@ function renderQuestion() {
         'Concluir bloco e ver resultado';
 }
 
+
+// ======================================================
+// VALIDAÇÃO E AVANÇO
+// ======================================================
+
 function validateAnswer() {
     if (!state.selected || state.validated) return;
 
@@ -783,6 +943,11 @@ function advanceQuestion() {
         showResult();
     }
 }
+
+
+// ======================================================
+// RESULTADO DO BLOCO
+// ======================================================
 
 function showResult() {
     while (state.results.length < state.questions.length) {
@@ -856,6 +1021,11 @@ function showResult() {
     showOnly('resultSection');
 }
 
+
+// ======================================================
+// RETORNAR AOS BLOCOS
+// ======================================================
+
 function backToBlocks() {
     if (!state.topic) {
         renderDisciplines();
@@ -865,7 +1035,10 @@ function backToBlocks() {
     renderBlocks(state.topic);
 }
 
+
+// ======================================================
 // NAVEGAÇÃO
+// ======================================================
 
 $('#backHome').onclick = backToBlocks;
 
@@ -882,7 +1055,10 @@ $('#nextQuestion').onclick = advanceQuestion;
 
 $('#finishBlock').onclick = advanceQuestion;
 
+
+// ======================================================
 // APAGAR PROGRESSO
+// ======================================================
 
 $('#resetProgress').onclick = () => {
     if (
@@ -901,7 +1077,10 @@ $('#resetProgress').onclick = () => {
     }
 };
 
+
+// ======================================================
 // ATUALIZAR MATERIAL
+// ======================================================
 
 const refreshButton = $('#refreshMaterial');
 
@@ -921,6 +1100,14 @@ if (refreshButton) {
     });
 }
 
+
+// ======================================================
 // INICIALIZAÇÃO
+// ======================================================
+
+window.STUDY_READINGS = window.STUDY_READINGS || {};
+window.READING_SETS = window.READING_SETS || {};
+window.STUDY_QUESTIONS = window.STUDY_QUESTIONS || {};
+window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 renderDisciplines();
