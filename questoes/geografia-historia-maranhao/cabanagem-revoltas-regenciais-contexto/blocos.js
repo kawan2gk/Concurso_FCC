@@ -225,7 +225,7 @@ window.QUESTION_SETS['cabanagem-revoltas-regenciais-contexto'] = [
 
   {
     block: 2,
-    question: "A retomada da capital provincial pelas forças imperiais representou uma importante derrota para os cabanos. Entretanto, os combates continuaram em diferentes localidades do interior.\n\nA retomada de Belém pelas forças imperiais ocorreu em:",
+    question: "A retomada da capital provincial pelas forças governistas representou uma importante derrota para os cabanos. Entretanto, os combates continuaram em diferentes localidades do interior.\n\nA retomada de Belém pelas forças governistas enviadas pelo governo regencial ocorreu em:",
     options: {
       A: "1831.",
       B: "1836.",
@@ -234,7 +234,7 @@ window.QUESTION_SETS['cabanagem-revoltas-regenciais-contexto'] = [
       E: "1845."
     },
     answer: "B",
-    explanation: "As forças imperiais retomaram Belém em 13 de maio de 1836. A resistência cabana continuou no interior até 1840."
+    explanation: "As forças governistas retomaram Belém em 13 de maio de 1836. A resistência cabana continuou no interior até 1840."
   },
 
   {
@@ -285,12 +285,12 @@ window.QUESTION_SETS['cabanagem-revoltas-regenciais-contexto'] = [
     options: {
       A: "Aos grandes proprietários rurais do Sul.",
       B: "Aos militares portugueses que governavam a Bahia.",
-      C: "Aos africanos muçulmanos.",
+      C: "Aos africanos muçulmanos, com destaque para grupos nagôs na Bahia.",
       D: "Aos trabalhadores livres de origem europeia.",
       E: "Aos integrantes da Guarda Nacional."
     },
     answer: "C",
-    explanation: "O termo malê designava africanos muçulmanos, especialmente grupos de origem africana ocidental. A identidade religiosa foi importante na organização do movimento."
+    explanation: "O termo malê era utilizado para designar africanos muçulmanos. Na Bahia, destacavam-se entre eles africanos de origem nagô (iorubá). A identidade religiosa foi importante na organização do movimento, embora não se deva presumir que todos os participantes tivessem exatamente a mesma trajetória ou condição."
   },
 
   // =====================================================
@@ -365,7 +365,7 @@ window.QUESTION_SETS['cabanagem-revoltas-regenciais-contexto'] = [
       E: "A insatisfação com a tributação e a concorrência do charque estrangeiro."
     },
     answer: "E",
-    explanation: "Os produtores sulinos estavam insatisfeitos com a política tributária imperial e com a concorrência do charque proveniente da região do Prata."
+    explanation: "Os produtores sulinos estavam insatisfeitos com a política tributária imperial e com a concorrência do charque proveniente da região do Prata, cuja entrada era considerada favorecida por condições tributárias mais vantajosas em comparação com a produção local."
   },
 
   {
@@ -459,7 +459,7 @@ window.QUESTION_SETS['cabanagem-revoltas-regenciais-contexto'] = [
 
   {
     block: 4,
-    question: "Na Cabanagem, a retomada de Belém pelas forças imperiais ocorreu em maio de 1836. Apesar disso, grupos rebeldes continuaram resistindo em localidades do interior do Grão-Pará.\n\nEsse acontecimento demonstra que:",
+    question: "Na Cabanagem, a retomada de Belém pelas forças governistas ocorreu em maio de 1836. Apesar disso, grupos rebeldes continuaram resistindo em localidades do interior do Grão-Pará.\n\nEsse acontecimento demonstra que:",
     options: {
       A: "A tomada da capital não representou o encerramento imediato da revolta.",
       B: "A Cabanagem terminou definitivamente em janeiro de 1835.",
