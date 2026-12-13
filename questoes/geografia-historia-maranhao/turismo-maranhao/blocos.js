@@ -133,6 +133,7 @@ window.QUESTION_SETS['turismo-maranhao'] = [
     "explanation": "Os Lençóis Maranhenses apresentam uma paisagem costeira singular, marcada por dunas e lagoas. Não são um deserto convencional.",
     "block": 1
   },
+
   // BLOCO 2 — Chapada das Mesas e Delta do Parnaíba
   {
     "question": "1. O Parque Nacional da Chapada das Mesas foi criado em:",
@@ -265,7 +266,6 @@ window.QUESTION_SETS['turismo-maranhao'] = [
     "block": 2
   },
 
-  },
   // BLOCO 3 — Litoral, São Luís e Alcântara
   {
     "question": "1. O litoral maranhense apresenta grande diversidade ambiental, incluindo:",
@@ -397,6 +397,7 @@ window.QUESTION_SETS['turismo-maranhao'] = [
     "explanation": "O turismo cultural pode valorizar a memória, a identidade, a arquitetura, as festas populares e as tradições de uma sociedade.",
     "block": 3
   },
+
   // BLOCO 4 — Polos Turísticos e Unidades de Conservação
   {
     "question": "1. A organização do Maranhão em polos turísticos tem como finalidade:",
@@ -529,7 +530,6 @@ window.QUESTION_SETS['turismo-maranhao'] = [
     "block": 4
   },
 
-  },
   // BLOCO 5 — Turismo Sustentável e Revisão Geral
   {
     "question": "1. O turismo sustentável busca:",
@@ -662,3 +662,4 @@ window.QUESTION_SETS['turismo-maranhao'] = [
     "block": 5
   }
 ];
+
