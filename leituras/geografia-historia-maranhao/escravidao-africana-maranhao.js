@@ -1,7 +1,7 @@
 
 window.STUDY_READINGS = window.STUDY_READINGS || {};
 
-window.STUDY_READINGS['escravidao-africana-sociedade-maranhense'] = {
+window.STUDY_READINGS['escravidao-africana-maranhao'] = {
   title: "Escravidão Africana e Sociedade Maranhense",
 
   intro: `
