@@ -444,11 +444,6 @@ window.QUESTION_SETS['agricultura-pecuaria-extrativismo'] = [
     "explanation": "A agricultura familiar contribui para o abastecimento alimentar, a geração de renda, a ocupação do território e a manutenção de modos de vida rurais.",
     "block": 4
   },
-
-    "answer": "A",
-    "explanation": "A agricultura familiar contribui para o abastecimento alimentar, a geração de renda, a ocupação do território e a manutenção de modos de vida rurais.",
-    "block": 4
-  },
   {
     "question": "5. A cadeia produtiva do babaçu envolve:",
     "options": {
