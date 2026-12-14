@@ -13,7 +13,6 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
 
         Considerando esse processo de formação cultural, é correto afirmar que:,
 
-        E) a cultura popular maranhense é constituída apenas por manifestações religiosas, não abrangendo música, dança, artesanato e outras expressões.`,
         options: {
             A: 'A cultura maranhense resultou exclusivamente da influência portuguesa.',
             B: 'As manifestações populares não possuem relação com a formação histórica da sociedade.',
@@ -393,7 +392,6 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
 
         A Casa de Nagô está historicamente associada:,
 
-        E) à origem do reggae na Jamaica.`,
         options: {
             A: 'Ao sotaque de Matraca.',
             B: 'À formação das quadrilhas juninas.',
