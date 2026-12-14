@@ -418,7 +418,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
     block: 3,
     question: `No Maranhão, diferentes tradições religiosas afro-brasileiras estão presentes em municípios e regiões específicas. Entre elas, temos o Terecô que possui uma trajetória histórica importante no estado.
 
-    Essa tradição está historicamente associado:`,
+    Essa tradição está historicamente associada:`,
     options: {
         A: 'Ao município de Codó, no interior do Maranhão.',
         B: 'Exclusivamente à Ilha de São Luís.',
