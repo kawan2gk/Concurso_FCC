@@ -479,21 +479,6 @@ A principal função desse terminal está relacionada`,
         explanation: 'Ponta da Madeira é um terminal privado de grande importância para o embarque de minério de ferro transportado pela Estrada de Ferro Carajás.'
     },
 
-    {
-        block: 3,
-        question: `A infraestrutura portuária de São Luís não atende somente à economia local. Ela também participa do escoamento de produtos provenientes de outras regiões brasileiras.
-
-Essa característica demonstra que o complexo portuário maranhense`,
-        options: {
-            A: 'possui importância restrita aos municípios da ilha de São Luís.',
-            B: 'não participa das atividades de exportação.',
-            C: 'funciona exclusivamente para atender ao transporte de passageiros.',
-            D: 'não possui integração com ferrovias e rodovias.',
-            E: 'exerce função estratégica na integração logística e no comércio exterior.'
-        },
-        answer: 'E',
-        explanation: 'O complexo portuário de São Luís integra diferentes estruturas de transporte e participa do escoamento de mercadorias de várias regiões brasileiras.'
-    },
 
     // =====================================================
     // BLOCO 4 — INDUSTRIALIZAÇÃO, ALUMAR E INFRAESTRUTURA
