@@ -610,19 +610,6 @@ window.QUESTION_SETS['povos-originarios-colonizacao'] = [
     block: 5
   },
 
-  {
-    question: "No Maranhão contemporâneo, a presença de povos indígenas demonstra que:",
-    options: {
-      A: "As populações originárias continuam sendo sujeitos históricos e mantêm suas identidades, culturas e reivindicações territoriais.",
-      B: "As sociedades indígenas desapareceram completamente após o período colonial.",
-      C: "A identidade indígena está restrita às comunidades que vivem em áreas urbanas.",
-      D: "As tradições indígenas deixaram de existir com a modernização econômica.",
-      E: "Os povos indígenas não participam dos debates sobre políticas públicas."
-    },
-    answer: "A",
-    explanation: "Os povos indígenas permanecem presentes no Maranhão e no Brasil. Suas comunidades mantêm identidades, práticas culturais e formas próprias de organização, além de participar de debates e mobilizações em defesa de seus direitos.",
-    block: 5
-  },
 
   {
     question: "Entre os povos indígenas presentes no Maranhão contemporâneo, encontram-se:",
