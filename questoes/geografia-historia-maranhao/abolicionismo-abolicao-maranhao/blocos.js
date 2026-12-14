@@ -695,19 +695,6 @@ window.QUESTION_SETS['abolicionismo-abolicao-maranhao'] = [
     explanation: "A Lei Áurea encerrou juridicamente a escravidão, mas não garantiu condições materiais de igualdade à população negra."
   },
 
-  {
-    block: 5,
-    question: "Considere as afirmações sobre o abolicionismo maranhense:\n\nI. A imprensa contribuiu para divulgar ideias emancipacionistas.\nII. Associações locais participaram da mobilização contra a escravidão.\nIII. A resistência da população negra foi irrelevante para o processo abolicionista.\n\nEstá correto o que se afirma em",
-    options: {
-      A: "II e III, apenas.",
-      B: "I e II, apenas.",
-      C: "I, apenas.",
-      D: "III, apenas.",
-      E: "I, II e III."
-    },
-    answer: "B",
-    explanation: "As afirmações I e II estão corretas. A III está incorreta porque a resistência negra foi fundamental para o processo abolicionista."
-  },
 
   {
     block: 5,
