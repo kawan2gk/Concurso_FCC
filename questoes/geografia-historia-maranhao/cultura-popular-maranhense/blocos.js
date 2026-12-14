@@ -1,4 +1,3 @@
-
 window.QUESTION_SETS = window.QUESTION_SETS || {};
 
 window.QUESTION_SETS['cultura-popular-maranhense'] = [
@@ -11,8 +10,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A cultura popular maranhense foi construída ao longo de um processo histórico marcado pelo encontro de diferentes povos e tradições. As contribuições indígenas, africanas e europeias participaram da formação de costumes, celebrações, expressões religiosas, manifestações musicais e práticas comunitárias que permanecem presentes na sociedade.
 
-        Considerando esse processo de formação cultural, é correto afirmar que:,
-
+        Considerando esse processo de formação cultural, é correto afirmar que:`,
         options: {
             A: 'A cultura maranhense resultou exclusivamente da influência portuguesa.',
             B: 'As manifestações populares não possuem relação com a formação histórica da sociedade.',
@@ -28,8 +26,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Entre as manifestações culturais do Maranhão, o Bumba meu boi ocupa posição de destaque. Sua realização envolve música, dança, personagens, indumentárias, instrumentos e participação coletiva. Além do aspecto artístico, a manifestação está relacionada à memória, à religiosidade e ao sentimento de pertencimento das comunidades.
 
-        Nesse contexto, o Bumba meu boi deve ser compreendido como:,
-
+        Nesse contexto, o Bumba meu boi deve ser compreendido como:`,
         options: {
             A: 'Uma manifestação que reúne diferentes linguagens artísticas e expressa a identidade maranhense.',
             B: 'Uma apresentação exclusivamente teatral.',
@@ -45,7 +42,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A organização do Bumba meu boi envolve um ciclo festivo que não se limita às apresentações públicas. Os grupos passam por momentos de preparação, celebração religiosa, brincadas e encerramento. Essas etapas demonstram que a manifestação exige organização coletiva e continuidade dos conhecimentos tradicionais.
 
-        As quatro etapas tradicionalmente identificadas como:,
+        As quatro etapas tradicionalmente identificadas como:`,
         options: {
             A: 'Preparação, carnaval, apresentação e premiação.',
             B: 'Ensaio, procissão, competição e encerramento.',
@@ -61,7 +58,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Durante os festejos juninos maranhenses, o Bumba meu boi participa de apresentações em arraiais, praças e comunidades. Entretanto, a preparação dos grupos ocorre durante todo o ano, envolvendo ensaios, confecção de indumentárias, organização de instrumentos e transmissão de conhecimentos entre os participantes.
 
-        A partir dessas características, pode-se concluir que:,
+        A partir dessas características, pode-se concluir que:`,
         options: {
             A: 'A manifestação existe apenas durante o mês de junho.',
             B: 'A continuidade depende da participação comunitária e da transmissão de conhecimentos.',
@@ -77,7 +74,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `O reconhecimento de manifestações culturais por instituições nacionais e internacionais representa uma forma de valorização do patrimônio. No caso do Bumba meu boi, sua importância ultrapassou o reconhecimento regional, alcançando também o âmbito internacional.
 
-        Sobre esse reconhecimento, assinale a alternativa correta.,
+        Sobre esse reconhecimento, assinale a alternativa correta.`,
         options: {
             A: 'Reconhecimento pela UNESCO em 2007 e pelo IPHAN em 2019.',
             B: 'Reconhecimento exclusivamente municipal.',
@@ -93,7 +90,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A presença de diferentes personagens e participantes é uma das características do Bumba meu boi. Conforme o grupo e a tradição, podem aparecer figuras como o amo do boi, vaqueiros, índias, cazumbás e cantadores. Essa diversidade contribui para a construção da narrativa e para a identidade de cada grupo.
 
-        Considerando essa organização, é correto afirmar que:,
+        Considerando essa organização, é correto afirmar que:`,
         options: {
             A: 'Todos os grupos utilizam obrigatoriamente os mesmos personagens.',
             B: 'Os personagens possuem apenas funções administrativas.',
@@ -109,7 +106,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `As festas juninas representam um dos períodos de maior visibilidade das manifestações culturais maranhenses. Nesse calendário, o Bumba meu boi aparece associado a celebrações religiosas e populares, com destaque para os festejos dedicados a santos católicos.
 
-        Entre as referências religiosas tradicionalmente associadas ao calendário junino estão:,
+        Entre as referências religiosas tradicionalmente associadas ao calendário junino estão:`,
         options: {
             A: 'Santo Antônio, São João, São Pedro e São Marçal.',
             B: 'São Francisco, Santa Luzia, São José e Nossa Senhora Aparecida.',
@@ -125,7 +122,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Uma comunidade organiza anualmente seu grupo de Bumba meu boi. Os integrantes preparam os instrumentos, confeccionam as roupas, ensaiam as músicas e transmitem aos participantes mais jovens os conhecimentos necessários para a realização das apresentações.
 
-        Essa situação demonstra principalmente:,
+        Essa situação demonstra principalmente:`,
         options: {
             A: 'A substituição das tradições por atividades comerciais.',
             B: 'A perda de identidade cultural pela participação dos jovens.',
@@ -141,7 +138,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A cultura popular não permanece necessariamente idêntica ao longo do tempo. As manifestações podem incorporar novos elementos, adaptar formas de apresentação e dialogar com mudanças sociais, sem perder sua relação com as comunidades responsáveis por sua continuidade.
 
-        Essa característica permite compreender a cultura popular como:,
+        Essa característica permite compreender a cultura popular como:`,
         options: {
             A: 'Um conjunto de práticas absolutamente imutáveis.',
             B: 'Um patrimônio vivo, transmitido e transformado pelas comunidades.',
@@ -157,7 +154,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `O Bumba meu boi envolve diferentes atividades que vão além da apresentação artística. A confecção de bordados, a produção de instrumentos, a organização dos grupos e a preparação das indumentárias mobilizam conhecimentos e habilidades de diferentes integrantes da comunidade.
 
-        Nesse sentido, a manifestação também se destaca por:,
+        Nesse sentido, a manifestação também se destaca por:`,
         options: {
             A: 'Eliminar a participação de artesãos locais.',
             B: 'Depender exclusivamente de artistas de outras regiões.',
@@ -177,7 +174,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Bumba meu boi do Maranhão apresenta diferentes formas de organização musical e coreográfica. Essas diferenças são conhecidas como sotaques e refletem características regionais, instrumentos utilizados, ritmos, personagens e formas de apresentação.
 
-        A existência dos sotaques demonstra que:,
+        A existência dos sotaques demonstra que:`,
         options: {
             A: 'O Bumba meu boi possui uma única forma de apresentação.',
             B: 'Os sotaques são competições entre grupos.',
@@ -193,7 +190,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Em determinados grupos de Bumba meu boi, a musicalidade é marcada pela presença de matracas e pandeirões. Esses instrumentos produzem uma sonoridade característica e possuem grande participação nas apresentações realizadas principalmente na região da Ilha de São Luís.
 
-        O estilo descrito corresponde ao sotaque:,
+        O estilo descrito corresponde ao sotaque:`,
         options: {
             A: 'De Orquestra.',
             B: 'Da Ilha ou de Matraca.',
@@ -209,7 +206,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Alguns grupos de Bumba meu boi apresentam uma organização musical na qual os instrumentos de sopro e cordas possuem destaque. Essa formação proporciona uma sonoridade característica, diferente daquela encontrada em grupos cuja base musical é predominantemente percussiva.
 
-        O sotaque relacionado a essa descrição é o:,
+        O sotaque relacionado a essa descrição é o:`,
         options: {
             A: 'De Matraca.',
             B: 'De Zabumba.',
@@ -225,7 +222,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Em uma apresentação de Bumba meu boi, observam-se figuras que utilizam máscaras e vestimentas particulares, contribuindo para a identidade visual e coreográfica do grupo. Esses personagens são especialmente associados a determinadas tradições do Bumba meu boi.
 
-        O personagem descrito é conhecido como:,
+        O personagem descrito é conhecido como:`,
         options: {
             A: 'Amo do boi.',
             B: 'Vaqueiro.',
@@ -241,7 +238,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O sotaque Costa-de-mão possui uma característica particular na execução dos instrumentos de percussão. Essa especificidade demonstra como diferentes grupos desenvolveram técnicas próprias de produção sonora, contribuindo para a diversidade musical do Bumba meu boi.
 
-        A principal característica associada a esse sotaque é a:,
+        A principal característica associada a esse sotaque é a:`,
         options: {
             A: 'Utilização exclusiva de instrumentos de sopro.',
             B: 'Ausência de instrumentos de percussão.',
@@ -257,7 +254,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Tambor de Crioula é uma manifestação cultural afro-brasileira tradicional do Maranhão. Sua realização reúne música, dança e percussão, sendo praticada em diferentes comunidades e espaços coletivos. A manifestação possui também relações com a religiosidade e com a memória da população negra maranhense.
 
-        Uma característica que identifica essa manifestação é:,
+        Uma característica que identifica essa manifestação é:`,
         options: {
             A: 'Combinação de dança circular, canto e percussão de tambores.',
             B: 'Utilização obrigatória de instrumentos de sopro e cordas.',
@@ -273,7 +270,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Durante uma apresentação de Tambor de Crioula, as dançantes realizam movimentos no interior de uma roda formada pelos participantes. Em determinado momento, ocorre um movimento tradicional de aproximação corporal, conhecido como punga ou umbigada.
 
-        Esse elemento está relacionado:,
+        Esse elemento está relacionado:`,
         options: {
             A: 'À escolha dos dirigentes da manifestação.',
             B: 'Ao encerramento obrigatório das celebrações religiosas.',
@@ -289,7 +286,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Tambor de Crioula possui uma dimensão religiosa importante para seus praticantes. Entre as referências de devoção associadas à manifestação, destaca-se um santo católico que ocupa lugar especial nas celebrações e na tradição dos grupos.
 
-        Esse santo é:,
+        Esse santo é:`,
         options: {
             A: 'São Sebastião.',
             B: 'São Benedito.',
@@ -305,8 +302,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O reconhecimento do Tambor de Crioula como patrimônio cultural representa uma iniciativa de valorização das tradições afro-brasileiras e dos conhecimentos transmitidos pelas comunidades maranhenses. O registro também contribui para ampliar a visibilidade da manifestação.
 
-        Sobre esse reconhecimento, assinale a alternativa correta.,
-
+        Sobre esse reconhecimento, assinale a alternativa correta.`,
         options: {
             A: 'Reconhecimento pela UNESCO em 2019 como patrimônio natural.',
             B: 'Registro pelo IPHAN em 2011.',
@@ -322,7 +318,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `A preservação do Tambor de Crioula depende da continuidade das práticas culturais realizadas pelas comunidades. Os conhecimentos sobre os instrumentos, os cantos, os movimentos e a organização das apresentações são transmitidos entre os participantes.
 
-        Essa característica evidencia que:,
+        Essa característica evidencia que:`,
         options: {
             A: 'A preservação depende apenas de documentos escritos.',
             B: 'A manifestação deve ser realizada exclusivamente por profissionais contratados.',
@@ -342,7 +338,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `O Tambor de Mina constitui uma importante tradição religiosa afro-brasileira do Maranhão, especialmente presente em São Luís. Sua formação está relacionada à presença africana no estado e à preservação de práticas religiosas transmitidas entre gerações.
 
-        Sobre essa manifestação, é correto afirmar que:,
+        Sobre essa manifestação, é correto afirmar que:`,
         options: {
             A: 'Tradição religiosa afro-brasileira com rituais e espaços sagrados.',
             B: 'Dança popular exclusiva das festas juninas.',
@@ -358,7 +354,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A história do Tambor de Mina está relacionada à presença de diferentes tradições africanas no Maranhão. Em São Luís, dois terreiros tradicionais possuem importância histórica na preservação e transmissão de conhecimentos religiosos associados a essa manifestação.
 
-        São eles:,
+        São eles:`,
         options: {
             A: 'Casa de Cultura e Casa do Maranhão.',
             B: 'Casa das Minas e Casa de Nagô.',
@@ -374,7 +370,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A Casa das Minas é uma referência histórica da religiosidade afro-maranhense. Sua tradição está relacionada à matriz jeje, que preserva elementos religiosos de origem africana e possui referências próprias de organização ritual.
 
-        Considerando essa característica, a Casa das Minas está especialmente relacionada:,
+        Considerando essa característica, a Casa das Minas está especialmente relacionada:`,
         options: {
             A: 'Ao culto exclusivamente católico dos santos juninos.',
             B: 'Às apresentações do sotaque de Orquestra.',
@@ -390,8 +386,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A Casa de Nagô também integra a história das tradições religiosas afro-brasileiras de São Luís. Sua trajetória está relacionada à preservação de práticas religiosas e conhecimentos transmitidos entre gerações.
 
-        A Casa de Nagô está historicamente associada:,
-
+        A Casa de Nagô está historicamente associada:`,
         options: {
             A: 'Ao sotaque de Matraca.',
             B: 'À formação das quadrilhas juninas.',
@@ -407,7 +402,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `As tradições religiosas afro-maranhenses apresentam diferentes referências espirituais e formas de organização. No Tambor de Mina, encontram-se elementos relacionados a tradições africanas, incluindo referências a voduns e orixás, além de outras entidades presentes em diferentes comunidades.
 
-        A interpretação adequada dessa diversidade é:,
+        A interpretação adequada dessa diversidade é:`,
         options: {
             A: 'Todas as tradições possuem exatamente os mesmos fundamentos.',
             B: 'A presença de entidades elimina as características de cada terreiro.',
@@ -419,27 +414,27 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         explanation: 'As tradições religiosas afro-brasileiras apresentam diversidade de fundamentos, entidades, rituais e formas de organização. É necessário respeitar as particularidades de cada comunidade.'
     },
 
-    {
-        block: 3,
-        question: `No Maranhão, diferentes tradições religiosas afro-brasileiras estão presentes em municípios e regiões específicas. Entre elas, o Terecô possui uma trajetória histórica importante no interior do estado, especialmente em uma região conhecida por sua relação com essa tradição.
+{
+    block: 3,
+    question: `No Maranhão, diferentes tradições religiosas afro-brasileiras estão presentes em municípios e regiões específicas. Entre elas, temos o Terecô que possui uma trajetória histórica importante no estado.
 
-        O Terecô está historicamente associado:,
-        options: {
-            A: 'A Codó e à região do Mearim.',
-            B: 'Exclusivamente à Ilha de São Luís.',
-            C: 'Ao litoral ocidental, sem presença no interior.',
-            D: 'Aos Lençóis Maranhenses, como manifestação turística.',
-            E: 'Apenas às comunidades de pescadores da Baixada.'
-        },
-        answer: 'A',
-        explanation: 'O Terecô é uma tradição religiosa afro-brasileira historicamente associada a Codó e à região do Mearim, possuindo características próprias.'
+    Essa tradição está historicamente associado:`,
+    options: {
+        A: 'Ao município de Codó, no interior do Maranhão.',
+        B: 'Exclusivamente à Ilha de São Luís.',
+        C: 'Ao litoral ocidental, sem presença no interior.',
+        D: 'Aos Lençóis Maranhenses, como manifestação turística.',
+        E: 'Apenas às comunidades de pescadores da Baixada.'
     },
+    answer: 'A',
+    explanation: 'O Terecô é uma tradição religiosa afro-brasileira historicamente associada ao município de Codó, no interior do Maranhão, possuindo características próprias.'
+},
 
     {
         block: 3,
         question: `Ao estudar as manifestações culturais maranhenses, é importante diferenciar práticas religiosas de apresentações artísticas e folclóricas. O Tambor de Mina, por exemplo, possui espaços sagrados, fundamentos, rituais e comunidades responsáveis pela transmissão de seus conhecimentos.
 
-        A partir dessa informação, é correto afirmar que:,
+        A partir dessa informação, é correto afirmar que:`,
         options: {
             A: 'O Tambor de Mina deve ser tratado apenas como apresentação turística.',
             B: 'As práticas religiosas afro-brasileiras não possuem importância histórica.',
@@ -455,7 +450,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A formação das tradições religiosas afro-brasileiras no Maranhão está relacionada à história da população negra e à preservação de conhecimentos que atravessaram diferentes gerações. Apesar de processos históricos de discriminação, essas tradições permaneceram presentes na sociedade.
 
-        Esse processo evidencia:,
+        Esse processo evidencia:`,
         options: {
             A: 'A ausência de resistência cultural.',
             B: 'A preservação de memórias e práticas diante de processos de exclusão.',
@@ -471,7 +466,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `Em determinadas localidades maranhenses, as tradições religiosas afro-brasileiras convivem com outras expressões religiosas e culturais. Essa convivência evidencia a diversidade presente na sociedade, mas também revela a necessidade de combater práticas discriminatórias.
 
-        Uma postura adequada diante dessa realidade consiste em:,
+        Uma postura adequada diante dessa realidade consiste em:`,
         options: {
             A: 'Considerar legítimas apenas as religiões majoritárias.',
             B: 'Impedir celebrações tradicionais em espaços comunitários.',
@@ -487,7 +482,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `O estudo das tradições afro-maranhenses permite compreender que a cultura de um estado não é formada apenas por construções materiais ou manifestações de grande visibilidade turística. Ela também envolve conhecimentos religiosos, práticas comunitárias, memórias e formas de organização social.
 
-        Nesse sentido, o Tambor de Mina e o Terecô são importantes porque:,
+        Nesse sentido, o Tambor de Mina e o Terecô são importantes porque:`,
         options: {
             A: 'Representam tradições religiosas afro-brasileiras que integram a diversidade cultural maranhense.',
             B: 'Constituem modalidades musicais do Bumba meu boi.',
@@ -507,7 +502,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `O reggae é um gênero musical originário da Jamaica que conquistou grande popularidade em São Luís a partir da década de 1970. Com o passar do tempo, o ritmo foi incorporado à vida cultural da capital maranhense e passou a apresentar características próprias.
 
-        A popularização do reggae em São Luís demonstra:,
+        A popularização do reggae em São Luís demonstra:`,
         options: {
             A: 'A substituição completa das manifestações locais.',
             B: 'A ausência de influência musical internacional.',
@@ -523,7 +518,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `A força do reggae na cultura de São Luís contribuiu para que a capital maranhense recebesse uma denominação popular relacionada ao país de origem desse gênero musical. Essa expressão tornou-se conhecida nacionalmente e está associada à identidade cultural da cidade.
 
-        A denominação popular é:,
+        A denominação popular é:`,
         options: {
             A: 'Capital do Samba.',
             B: 'Cidade do Tambor.',
@@ -539,7 +534,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `Nas festas de reggae de São Luís, as radiolas desempenham papel importante na organização dos eventos e na difusão das músicas. Essas estruturas de som possuem forte presença na cultura regueira maranhense e contribuem para a experiência coletiva dos frequentadores.
 
-        As radiolas são:,
+        As radiolas são:`,
         options: {
             A: 'Grupos produtores de instrumentos do Bumba meu boi.',
             B: 'Estruturas de som utilizadas nas festas de reggae.',
@@ -555,7 +550,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `A cultura regueira de São Luís envolve diferentes participantes, entre eles os DJs, que possuem papel importante na seleção e reprodução das músicas. Sua atuação contribui para a organização das festas e para a construção da experiência musical dos frequentadores.
 
-        Nesse contexto, os DJs:,
+        Nesse contexto, os DJs:`,
         options: {
             A: 'Produzem exclusivamente tambores artesanais.',
             B: 'Realizam os rituais do Tambor de Mina.',
@@ -571,7 +566,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `O Cacuriá é uma manifestação cultural maranhense que reúne música, dança e versos cantados. Sua realização está associada às festas populares e apresenta movimentos e ritmos próprios, com participação coletiva dos dançantes.
 
-        Considerando essas características, o Cacuriá pode ser identificado como:,
+        Considerando essas características, o Cacuriá pode ser identificado como:`,
         options: {
             A: 'Manifestação que combina música, dança e expressão popular.',
             B: 'Religião afro-brasileira realizada exclusivamente em terreiros.',
@@ -587,7 +582,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `A Festa do Divino Espírito Santo é uma celebração religiosa presente em diferentes comunidades maranhenses. Sua realização envolve práticas tradicionais, atividades coletivas e elementos simbólicos que variam conforme a localidade.
 
-        Entre as atividades que podem integrar essa celebração estão:,
+        Entre as atividades que podem integrar essa celebração estão:`,
         options: {
             A: 'Apresentações de reggae e competições musicais.',
             B: 'Apresentações teatrais sobre o Bumba meu boi.',
@@ -603,7 +598,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `As festas juninas maranhenses são conhecidas pela diversidade de manifestações culturais. Além das apresentações de Bumba meu boi, o calendário pode reunir quadrilhas, comidas típicas, músicas, danças e celebrações religiosas.
 
-        Essa diversidade demonstra que as festas juninas:,
+        Essa diversidade demonstra que as festas juninas:`,
         options: {
             A: 'São constituídas exclusivamente por Bumba meu boi.',
             B: 'Possuem caráter exclusivamente comercial.',
@@ -619,7 +614,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `Durante o carnaval de São Luís, diferentes grupos organizados realizam apresentações com músicas, instrumentos, indumentárias e coreografias próprias. Essas manifestações integram a diversidade cultural da capital e possuem características tradicionais.
 
-        A expressão cultural descrita corresponde aos:,
+        A expressão cultural descrita corresponde aos:`,
         options: {
             A: 'Grupos de Tambor de Mina.',
             B: 'Blocos tradicionais.',
@@ -635,7 +630,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `O artesanato popular também integra o patrimônio cultural maranhense. A confecção de bordados, roupas, instrumentos e objetos utilizados nas manifestações populares exige conhecimentos e habilidades que são transmitidos entre os participantes.
 
-        A importância dessas atividades está relacionada:,
+        A importância dessas atividades está relacionada:`,
         options: {
             A: 'À substituição das manifestações por produtos industrializados.',
             B: 'À eliminação dos conhecimentos tradicionais.',
@@ -651,7 +646,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 4,
         question: `As manifestações populares podem contribuir para a economia local por meio de atividades relacionadas às apresentações, ao artesanato, ao turismo cultural e à produção de bens e serviços. Essa dimensão econômica está presente em diferentes festas e tradições maranhenses.
 
-        Entretanto, para que essa valorização ocorra de maneira adequada, é importante:,
+        Entretanto, para que essa valorização ocorra de maneira adequada, é importante:`,
         options: {
             A: 'Garantir respeito às comunidades e valorizar sua participação.',
             B: 'Retirar das comunidades o direito de decisão.',
@@ -671,7 +666,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `O patrimônio cultural compreende bens e manifestações que possuem importância histórica, social, artística e simbólica para uma comunidade. Entre esses bens estão construções, monumentos, documentos, celebrações, conhecimentos tradicionais e formas de expressão.
 
-        Considerando essa definição, o patrimônio cultural pode ser classificado em:,
+        Considerando essa definição, o patrimônio cultural pode ser classificado em:`,
         options: {
             A: 'Patrimônio público e privado.',
             B: 'Patrimônio natural e comercial.',
@@ -687,7 +682,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `Uma igreja histórica, um conjunto arquitetônico e um monumento podem ser reconhecidos como bens culturais por sua importância para a memória e a história de uma sociedade. Esses exemplos possuem existência física e podem ser identificados por suas características materiais.
 
-        Portanto, são exemplos de:,
+        Portanto, são exemplos de:`,
         options: {
             A: 'Patrimônio imaterial.',
             B: 'Patrimônio exclusivamente religioso.',
@@ -703,7 +698,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `Uma manifestação cultural pode envolver conhecimentos, celebrações, músicas, danças e práticas comunitárias transmitidas entre gerações. Mesmo sem corresponder a um objeto físico específico, ela possui grande importância para a identidade de uma comunidade.
 
-        Essa descrição corresponde ao conceito de:,
+        Essa descrição corresponde ao conceito de:`,
         options: {
             A: 'Patrimônio imaterial.',
             B: 'Patrimônio exclusivamente arquitetônico.',
@@ -719,7 +714,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `O IPHAN desenvolve ações de identificação, registro e salvaguarda de bens culturais brasileiros. No Maranhão, esse trabalho contribuiu para o reconhecimento de manifestações como o Tambor de Crioula e o Complexo Cultural do Bumba meu boi.
 
-        A atuação do IPHAN está relacionada principalmente:,
+        A atuação do IPHAN está relacionada principalmente:`,
         options: {
             A: 'À organização exclusiva das festas juninas.',
             B: 'À substituição das comunidades tradicionais.',
@@ -735,7 +730,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `O reconhecimento de uma manifestação cultural como patrimônio não significa que ela deva permanecer exatamente igual ao longo do tempo. As comunidades podem adaptar práticas, incorporar novos elementos e transformar formas de apresentação, mantendo vínculos com suas tradições.
 
-        A partir dessa compreensão, a preservação cultural deve:,
+        A partir dessa compreensão, a preservação cultural deve:`,
         options: {
             A: 'Impedir qualquer mudança nas manifestações.',
             B: 'Garantir continuidade, respeitando a dinâmica cultural e as comunidades.',
@@ -751,7 +746,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `O Bumba meu boi e o Tambor de Crioula possuem reconhecimentos importantes no âmbito do patrimônio cultural brasileiro. Embora sejam manifestações diferentes, ambas representam expressões significativas da cultura maranhense e envolvem conhecimentos transmitidos entre gerações.
 
-        Sobre os registros dessas manifestações, assinale a alternativa correta.,
+        Sobre os registros dessas manifestações, assinale a alternativa correta.`,
         options: {
             A: 'Ambas foram registradas pelo IPHAN em 2019.',
             B: 'Tambor de Crioula em 2011 e Bumba meu boi em 2007.',
@@ -767,7 +762,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `As manifestações culturais maranhenses também podem contribuir para a geração de renda e para o fortalecimento de atividades econômicas locais. Festas populares, apresentações, artesanato e turismo cultural mobilizam trabalhadores e diferentes setores da sociedade.
 
-        Para que esse processo seja sustentável culturalmente, é necessário:,
+        Para que esse processo seja sustentável culturalmente, é necessário:`,
         options: {
             A: 'Transformar as manifestações em produtos sem participação comunitária.',
             B: 'Eliminar conhecimentos tradicionais.',
@@ -783,7 +778,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `As manifestações culturais de origem africana e indígena enfrentaram, em diferentes momentos da história brasileira, processos de preconceito, discriminação e desvalorização. No Maranhão, a valorização dessas tradições também representa o reconhecimento da contribuição desses povos para a formação da sociedade.
 
-        Nesse contexto, combater o preconceito cultural significa:,
+        Nesse contexto, combater o preconceito cultural significa:`,
         options: {
             A: 'Reconhecer a importância histórica das tradições e respeitar suas expressões.',
             B: 'Considerar legítimas apenas as tradições europeias.',
@@ -799,7 +794,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `Uma política de salvaguarda cultural pode envolver documentação, formação, apoio aos grupos tradicionais, transmissão de conhecimentos e valorização dos mestres responsáveis pela continuidade das manifestações. Essas ações buscam criar condições para que as práticas permaneçam vivas.
 
-        A finalidade principal da salvaguarda é:,
+        A finalidade principal da salvaguarda é:`,
         options: {
             A: 'Transformar manifestações em eventos comerciais.',
             B: 'Garantir a continuidade do patrimônio imaterial com participação comunitária.',
@@ -815,7 +810,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `Ao analisar a cultura popular maranhense, observa-se que diferentes manifestações apresentam características próprias, mas compartilham a importância da participação comunitária e da preservação da memória coletiva. O Bumba meu boi, o Tambor de Crioula, o Tambor de Mina e o reggae são exemplos dessa diversidade.
 
-        A interpretação mais adequada é:,
+        A interpretação mais adequada é:`,
         options: {
             A: 'Todas possuem a mesma origem e finalidade.',
             B: 'Somente manifestações religiosas são patrimônio cultural.',
@@ -831,7 +826,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 5,
         question: `Em uma atividade de estudo sobre o Maranhão, um candidato precisa relacionar corretamente cada manifestação cultural às suas principais características. O objetivo é identificar diferenças entre expressões musicais, religiosas, festivas e coreográficas.
 
-        Assinale a alternativa que apresenta uma associação correta.,
+        Assinale a alternativa que apresenta uma associação correta.`,
         options: {
             A: 'Reggae — tradição religiosa afro-brasileira.',
             B: 'Tambor de Mina — gênero musical jamaicano.',
