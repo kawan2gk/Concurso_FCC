@@ -126,17 +126,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `Uma comunidade organiza anualmente seu grupo de Bumba meu boi. Os integrantes preparam os instrumentos, confeccionam as roupas, ensaiam as músicas e transmitem aos participantes mais jovens os conhecimentos necessários para a realização das apresentações.
 
-        Essa situação demonstra principalmente:
-
-        A) a substituição das tradições por atividades exclusivamente comerciais.
-
-        B) a perda de identidade cultural provocada pela participação dos jovens.
-
-        C) a transformação da manifestação em uma atividade sem vínculo comunitário.
-
-        D) a transmissão intergeracional de conhecimentos e a continuidade de uma tradição cultural.
-
-        E) a impossibilidade de adaptação das manifestações populares ao longo do tempo.`,
+        Essa situação demonstra principalmente:,
         options: {
             A: 'A substituição das tradições por atividades comerciais.',
             B: 'A perda de identidade cultural pela participação dos jovens.',
@@ -152,17 +142,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `A cultura popular não permanece necessariamente idêntica ao longo do tempo. As manifestações podem incorporar novos elementos, adaptar formas de apresentação e dialogar com mudanças sociais, sem perder sua relação com as comunidades responsáveis por sua continuidade.
 
-        Essa característica permite compreender a cultura popular como:
-
-        A) um conjunto de práticas que deve permanecer absolutamente imutável.
-
-        B) um patrimônio vivo, transmitido e transformado pelas comunidades ao longo das gerações.
-
-        C) uma atividade que perde seu valor sempre que incorpora novas características.
-
-        D) uma expressão que depende exclusivamente de reconhecimento internacional.
-
-        E) uma tradição que deixa de existir quando passa a ser apresentada em espaços públicos.`,
+        Essa característica permite compreender a cultura popular como:,
         options: {
             A: 'Um conjunto de práticas absolutamente imutáveis.',
             B: 'Um patrimônio vivo, transmitido e transformado pelas comunidades.',
@@ -178,17 +158,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 1,
         question: `O Bumba meu boi envolve diferentes atividades que vão além da apresentação artística. A confecção de bordados, a produção de instrumentos, a organização dos grupos e a preparação das indumentárias mobilizam conhecimentos e habilidades de diferentes integrantes da comunidade.
 
-        Nesse sentido, a manifestação também se destaca por:
-
-        A) eliminar a necessidade de participação de artesãos e trabalhadores locais.
-
-        B) depender exclusivamente da contratação de artistas de outras regiões.
-
-        C) limitar a produção cultural às apresentações realizadas em grandes eventos.
-
-        D) impedir que os conhecimentos tradicionais sejam transmitidos fora dos grupos familiares.
-
-        E) valorizar saberes tradicionais, atividades artesanais e formas de organização comunitária.`,
+        Nesse sentido, a manifestação também se destaca por:,
         options: {
             A: 'Eliminar a participação de artesãos locais.',
             B: 'Depender exclusivamente de artistas de outras regiões.',
@@ -208,17 +178,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Bumba meu boi do Maranhão apresenta diferentes formas de organização musical e coreográfica. Essas diferenças são conhecidas como sotaques e refletem características regionais, instrumentos utilizados, ritmos, personagens e formas de apresentação.
 
-        A existência dos sotaques demonstra que:
-
-        A) o Bumba meu boi possui uma única forma de apresentação, sem diferenças regionais.
-
-        B) os sotaques são competições entre grupos que determinam qual manifestação possui maior valor cultural.
-
-        C) cada sotaque representa uma religião diferente, sem relação com a tradição do boi.
-
-        D) a manifestação apresenta diversidade interna, preservando características próprias em diferentes grupos.
-
-        E) os sotaques surgiram exclusivamente para atender às exigências de eventos turísticos.`,
+        A existência dos sotaques demonstra que:,
         options: {
             A: 'O Bumba meu boi possui uma única forma de apresentação.',
             B: 'Os sotaques são competições entre grupos.',
@@ -234,17 +194,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Em determinados grupos de Bumba meu boi, a musicalidade é marcada pela presença de matracas e pandeirões. Esses instrumentos produzem uma sonoridade característica e possuem grande participação nas apresentações realizadas principalmente na região da Ilha de São Luís.
 
-        O estilo descrito corresponde ao sotaque:
-
-        A) de Orquestra.
-
-        B) da Ilha ou de Matraca.
-
-        C) de Zabumba.
-
-        D) da Baixada.
-
-        E) Costa-de-mão.`,
+        O estilo descrito corresponde ao sotaque:,
         options: {
             A: 'De Orquestra.',
             B: 'Da Ilha ou de Matraca.',
@@ -260,17 +210,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Alguns grupos de Bumba meu boi apresentam uma organização musical na qual os instrumentos de sopro e cordas possuem destaque. Essa formação proporciona uma sonoridade característica, diferente daquela encontrada em grupos cuja base musical é predominantemente percussiva.
 
-        O sotaque relacionado a essa descrição é o:
-
-        A) de Orquestra.
-
-        B) de Matraca.
-
-        C) de Zabumba.
-
-        D) Costa-de-mão.
-
-        E) da Baixada.`,
+        O sotaque relacionado a essa descrição é o:,
         options: {
             A: 'De Matraca.',
             B: 'De Zabumba.',
@@ -286,17 +226,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Em uma apresentação de Bumba meu boi, observam-se figuras que utilizam máscaras e vestimentas particulares, contribuindo para a identidade visual e coreográfica do grupo. Esses personagens são especialmente associados a determinadas tradições do Bumba meu boi.
 
-        O personagem descrito é conhecido como:
-
-        A) Amo do boi.
-
-        B) Vaqueiro.
-
-        C) Cazumbá.
-
-        D) Cantador.
-
-        E) Índio.`,
+        O personagem descrito é conhecido como:,
         options: {
             A: 'Amo do boi.',
             B: 'Vaqueiro.',
@@ -312,17 +242,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O sotaque Costa-de-mão possui uma característica particular na execução dos instrumentos de percussão. Essa especificidade demonstra como diferentes grupos desenvolveram técnicas próprias de produção sonora, contribuindo para a diversidade musical do Bumba meu boi.
 
-        A principal característica associada a esse sotaque é:
-
-        A) a utilização exclusiva de instrumentos de sopro.
-
-        B) a ausência de instrumentos de percussão.
-
-        C) a substituição dos tambores por instrumentos eletrônicos.
-
-        D) a utilização de uma técnica específica de toque dos pandeiros, com a parte posterior da mão.
-
-        E) a presença obrigatória de instrumentos de cordas em todas as apresentações.`,
+        A principal característica associada a esse sotaque é a:,
         options: {
             A: 'Utilização exclusiva de instrumentos de sopro.',
             B: 'Ausência de instrumentos de percussão.',
@@ -338,17 +258,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Tambor de Crioula é uma manifestação cultural afro-brasileira tradicional do Maranhão. Sua realização reúne música, dança e percussão, sendo praticada em diferentes comunidades e espaços coletivos. A manifestação possui também relações com a religiosidade e com a memória da população negra maranhense.
 
-        Uma característica que identifica essa manifestação é:
-
-        A) a combinação de dança circular, canto e percussão de tambores.
-
-        B) a utilização obrigatória de instrumentos de sopro e cordas.
-
-        C) a realização exclusiva durante o carnaval.
-
-        D) a representação teatral de uma narrativa sobre a morte de um boi.
-
-        E) a ausência de participação coletiva durante as apresentações.`,
+        Uma característica que identifica essa manifestação é:,
         options: {
             A: 'Combinação de dança circular, canto e percussão de tambores.',
             B: 'Utilização obrigatória de instrumentos de sopro e cordas.',
@@ -364,17 +274,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `Durante uma apresentação de Tambor de Crioula, as dançantes realizam movimentos no interior de uma roda formada pelos participantes. Em determinado momento, ocorre um movimento tradicional de aproximação corporal, conhecido como punga ou umbigada.
 
-        Esse elemento está relacionado:
-
-        A) à escolha dos dirigentes responsáveis pela organização da manifestação.
-
-        B) ao encerramento obrigatório das celebrações religiosas.
-
-        C) à substituição dos instrumentos de percussão por instrumentos de sopro.
-
-        D) à formação de uma competição entre as dançantes.
-
-        E) à dinâmica corporal e coreográfica da dança tradicional.`,
+        Esse elemento está relacionado:,
         options: {
             A: 'À escolha dos dirigentes da manifestação.',
             B: 'Ao encerramento obrigatório das celebrações religiosas.',
@@ -390,17 +290,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O Tambor de Crioula possui uma dimensão religiosa importante para seus praticantes. Entre as referências de devoção associadas à manifestação, destaca-se um santo católico que ocupa lugar especial nas celebrações e na tradição dos grupos.
 
-        Esse santo é:
-
-        A) São Sebastião.
-
-        B) São Benedito.
-
-        C) Santo Antônio.
-
-        D) São Francisco.
-
-        E) São Pedro.`,
+        Esse santo é:,
         options: {
             A: 'São Sebastião.',
             B: 'São Benedito.',
@@ -416,17 +306,8 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `O reconhecimento do Tambor de Crioula como patrimônio cultural representa uma iniciativa de valorização das tradições afro-brasileiras e dos conhecimentos transmitidos pelas comunidades maranhenses. O registro também contribui para ampliar a visibilidade da manifestação.
 
-        Sobre esse reconhecimento, assinale a alternativa correta.
+        Sobre esse reconhecimento, assinale a alternativa correta.,
 
-        A) Foi reconhecido pela UNESCO em 2019, exclusivamente como patrimônio natural.
-
-        B) Foi registrado pelo IPHAN em 2011, juntamente com o Bumba meu boi.
-
-        C) Foi registrado pelo IPHAN em 2007 como Patrimônio Cultural do Brasil, com revalidação do título em 2021.
-
-        D) Foi reconhecido apenas por instituições municipais, sem registro nacional.
-
-        E) Foi registrado pelo IPHAN em 2021, sem reconhecimento anterior.`,
         options: {
             A: 'Reconhecimento pela UNESCO em 2019 como patrimônio natural.',
             B: 'Registro pelo IPHAN em 2011.',
@@ -442,17 +323,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 2,
         question: `A preservação do Tambor de Crioula depende da continuidade das práticas culturais realizadas pelas comunidades. Os conhecimentos sobre os instrumentos, os cantos, os movimentos e a organização das apresentações são transmitidos entre os participantes.
 
-        Essa característica evidencia que:
-
-        A) a preservação cultural depende apenas da existência de documentos escritos.
-
-        B) a manifestação deve ser realizada exclusivamente por profissionais contratados.
-
-        C) a continuidade das tradições exige a eliminação das práticas comunitárias.
-
-        D) a participação dos grupos e a transmissão de conhecimentos são fundamentais para a salvaguarda cultural.
-
-        E) o reconhecimento institucional substitui a necessidade de realização da manifestação.`,
+        Essa característica evidencia que:,
         options: {
             A: 'A preservação depende apenas de documentos escritos.',
             B: 'A manifestação deve ser realizada exclusivamente por profissionais contratados.',
@@ -472,17 +343,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `O Tambor de Mina constitui uma importante tradição religiosa afro-brasileira do Maranhão, especialmente presente em São Luís. Sua formação está relacionada à presença africana no estado e à preservação de práticas religiosas transmitidas entre gerações.
 
-        Sobre essa manifestação, é correto afirmar que:
-
-        A) representa uma tradição religiosa afro-brasileira, com rituais, cânticos, toques de tambores e espaços sagrados.
-
-        B) corresponde exclusivamente a uma dança popular realizada em festas juninas.
-
-        C) é uma manifestação de origem exclusivamente europeia, sem relação com tradições africanas.
-
-        D) constitui uma modalidade de Bumba meu boi praticada em terreiros.
-
-        E) representa uma atividade musical sem fundamentos religiosos.`,
+        Sobre essa manifestação, é correto afirmar que:,
         options: {
             A: 'Tradição religiosa afro-brasileira com rituais e espaços sagrados.',
             B: 'Dança popular exclusiva das festas juninas.',
@@ -498,17 +359,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A história do Tambor de Mina está relacionada à presença de diferentes tradições africanas no Maranhão. Em São Luís, dois terreiros tradicionais possuem importância histórica na preservação e transmissão de conhecimentos religiosos associados a essa manifestação.
 
-        São eles:
-
-        A) Casa de Cultura e Casa do Maranhão.
-
-        B) Casa das Minas e Casa de Nagô.
-
-        C) Casa do Divino e Casa de São João.
-
-        D) Casa de Matraca e Casa de Zabumba.
-
-        E) Casa do Reggae e Casa da Orquestra.`,
+        São eles:,
         options: {
             A: 'Casa de Cultura e Casa do Maranhão.',
             B: 'Casa das Minas e Casa de Nagô.',
@@ -524,17 +375,7 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         block: 3,
         question: `A Casa das Minas é uma referência histórica da religiosidade afro-maranhense. Sua tradição está relacionada à matriz jeje, que preserva elementos religiosos de origem africana e possui referências próprias de organização ritual.
 
-        Considerando essa característica, a Casa das Minas está especialmente relacionada:
-
-        A) ao culto exclusivamente católico dos santos juninos.
-
-        B) às apresentações musicais do sotaque de Orquestra.
-
-        C) à tradição religiosa jeje e às referências aos voduns.
-
-        D) à organização das radiolas de reggae.
-
-        E) à realização de competições de dança popular.`,
+        Considerando essa característica, a Casa das Minas está especialmente relacionada:,
         options: {
             A: 'Ao culto exclusivamente católico dos santos juninos.',
             B: 'Às apresentações do sotaque de Orquestra.',
