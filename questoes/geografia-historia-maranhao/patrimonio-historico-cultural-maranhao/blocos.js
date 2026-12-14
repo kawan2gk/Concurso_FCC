@@ -815,24 +815,6 @@ window.QUESTION_SETS['patrimonio-historico-cultural-maranhao'] = [
 
     {
         block: 5,
-        question: `O turismo cultural pode contribuir para a valorização de centros históricos e manifestações populares. Entretanto, quando a atividade turística não respeita as comunidades e transforma as tradições em produtos padronizados, pode comprometer os significados culturais das práticas.
-
-        Para evitar esse problema, é importante:
-
-`,
-        options: {
-            A: 'Retirar das comunidades o controle das manifestações.',
-            B: 'Valorizar a participação comunitária e respeitar os significados culturais.',
-            C: 'Substituir manifestações locais por atrações externas.',
-            D: 'Impedir a participação dos grupos tradicionais.',
-            E: 'Transformar todas as celebrações em eventos comerciais.'
-        },
-        answer: 'B',
-        explanation: 'O turismo cultural deve respeitar as comunidades responsáveis pelas manifestações, reconhecendo seus conhecimentos, sua participação e os significados atribuídos às tradições.'
-    },
-
-    {
-        block: 5,
         question: `Ao estudar o patrimônio histórico e cultural, um candidato precisa diferenciar os instrumentos utilizados para a proteção de construções antigas e o reconhecimento de manifestações tradicionais. Essa distinção é importante para compreender a atuação das instituições responsáveis pela preservação.
 
         Assinale a alternativa que apresenta a associação correta.
