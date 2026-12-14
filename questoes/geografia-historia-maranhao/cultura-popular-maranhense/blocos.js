@@ -822,20 +822,4 @@ window.QUESTION_SETS['cultura-popular-maranhense'] = [
         explanation: 'A cultura popular maranhense é formada por manifestações com diferentes origens, características e significados. Em conjunto, elas expressam a diversidade histórica e cultural do estado.'
     },
 
-    {
-        block: 5,
-        question: `Em uma atividade de estudo sobre o Maranhão, um candidato precisa relacionar corretamente cada manifestação cultural às suas principais características. O objetivo é identificar diferenças entre expressões musicais, religiosas, festivas e coreográficas.
-
-        Assinale a alternativa que apresenta uma associação correta.`,
-        options: {
-            A: 'Reggae — tradição religiosa afro-brasileira.',
-            B: 'Tambor de Mina — gênero musical jamaicano.',
-            C: 'Tambor de Crioula — estilo de Bumba meu boi.',
-            D: 'Bumba meu boi — manifestação com música, dança, personagens e religiosidade.',
-            E: 'Cacuriá — estrutura de som das festas de reggae.'
-        },
-        answer: 'D',
-        explanation: 'O Bumba meu boi reúne música, dança, personagens, religiosidade e participação comunitária. As demais associações confundem manifestações que possuem origens e características distintas.'
-    }
-
 ];
