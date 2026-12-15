@@ -1013,11 +1013,16 @@ function showResult() {
         `;
     }).join('');
 
-    const advanceButton = $('#advanceBlock');
-    const totalBlocks = Number(state.topic.blocks || 5);
-    advanceButton.classList.toggle('hidden', !(score > 7 && state.block < totalBlocks));
+ const advanceButton = $('#advanceBlock');
+const totalBlocks = Number(state.topic.blocks || 5);
 
-    showOnly('resultSection');
+const canAdvance = score >= 8 && state.block < totalBlocks;
+
+advanceButton.classList.toggle('hidden', !canAdvance);
+
+if (canAdvance) {
+    advanceButton.textContent =
+        `Avançar para o Bloco ${state.block + 1} →`;
 }
 
 
