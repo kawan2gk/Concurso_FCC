@@ -418,6 +418,21 @@ window.QUESTION_SETS['povos-indigenas-quilombolas-tradicionais'] = [
     explanation: "A implantação do Centro de Lançamento de Alcântara envolveu questões territoriais e sociais, incluindo deslocamentos de comunidades e restrições ao uso de áreas tradicionalmente ocupadas.",
     block: 4
 },
+    
+{
+    question: "A atividade das quebradeiras de coco babaçu está relacionada à organização comunitária e à valorização dos recursos naturais. Uma característica dessa atividade é:",
+    options: {
+        A: "A exploração exclusiva das palmeiras por grandes empresas.",
+        B: "O aproveitamento de diferentes partes do babaçu para a produção de alimentos, óleos e outros produtos.",
+        C: "A substituição dos conhecimentos tradicionais por atividades exclusivamente industriais.",
+        D: "A proibição da participação das mulheres nas atividades extrativistas.",
+        E: "A utilização do babaçu exclusivamente para a produção de combustíveis minerais."
+    },
+    answer: "B",
+    explanation: "O babaçu possui diferentes possibilidades de aproveitamento, como a produção de óleo, farinha, carvão e outros produtos. Essa atividade contribui para a renda, a organização comunitária e a valorização dos conhecimentos tradicionais.",
+    block: 4
+},
+
 {
     question: "Os conflitos territoriais em Alcântara evidenciam a necessidade de:",
     options: {
@@ -625,5 +640,20 @@ window.QUESTION_SETS['povos-indigenas-quilombolas-tradicionais'] = [
     answer: "E",
     explanation: "Todas as afirmativas estão corretas. As quebradeiras de coco babaçu, as comunidades quilombolas e os povos indígenas representam grupos com histórias, conhecimentos, identidades e formas próprias de organização no Maranhão.",
     block: 5
-}
+},
+    
+{
+    question: "A participação das comunidades indígenas e tradicionais na elaboração de políticas públicas é importante porque:",
+    options: {
+        A: "Permite que decisões sobre seus territórios sejam tomadas sem diálogo.",
+        B: "Substitui a necessidade de reconhecimento dos direitos constitucionais.",
+        C: "Contribui para que suas necessidades, conhecimentos e direitos sejam considerados nas decisões que as afetam.",
+        D: "Impede a preservação das manifestações culturais.",
+        E: "Transfere exclusivamente às empresas a responsabilidade pela proteção territorial."
+    },
+    answer: "C",
+    explanation: "A participação social permite que povos indígenas e comunidades tradicionais apresentem suas demandas e contribuam para decisões relacionadas aos seus territórios, direitos, cultura e modos de vida.",
+    block: 5
+},
+
 ];
