@@ -472,6 +472,61 @@ window.QUESTION_SETS['portos-ferrovias-transportes'] = [
     "explanation": "O transporte hidroviário pode movimentar grandes volumes de carga com eficiência, embora dependa de condições adequadas de navegabilidade e infraestrutura.",
     "block": 4
   },
+
+  
+  {
+    "question": "A travessia por ferry-boat entre São Luís e o terminal do Cujupe é importante para a população maranhense porque:",
+    "options": {
+      "A": "Substitui integralmente o transporte rodoviário no estado.",
+      "B": "Permite o deslocamento de passageiros e veículos entre a Ilha de São Luís e o continente.",
+      "C": "Realiza exclusivamente o transporte de minério de ferro.",
+      "D": "Conecta diretamente São Luís ao município de Imperatriz.",
+      "E": "É utilizada apenas para atividades turísticas."
+    },
+    "answer": "B",
+    "explanation": "A travessia por ferry-boat conecta a Ilha de São Luís ao continente, permitindo o transporte de passageiros e veículos entre os terminais da Ponta da Espera e do Cujupe.",
+    "block": 4
+  },
+  {
+    "question": "Uma característica que diferencia o transporte hidroviário do transporte rodoviário é:",
+    "options": {
+      "A": "A utilização de embarcações em vias navegáveis.",
+      "B": "A circulação exclusiva em áreas urbanas.",
+      "C": "A necessidade de trilhos para o deslocamento.",
+      "D": "A utilização de aeronaves para transportar mercadorias.",
+      "E": "A impossibilidade de transportar grandes volumes de carga."
+    },
+    "answer": "A",
+    "explanation": "O transporte hidroviário utiliza embarcações que circulam em rios, lagos, baías e outras vias navegáveis, enquanto o rodoviário utiliza veículos em estradas e rodovias.",
+    "block": 4
+  },
+  {
+    "question": "A eficiência do transporte hidroviário depende de fatores como:",
+    "options": {
+      "A": "Apenas da quantidade de rodovias existentes no município.",
+      "B": "Exclusivamente da velocidade das embarcações.",
+      "C": "Condições de navegabilidade, infraestrutura dos terminais e manutenção das vias navegáveis.",
+      "D": "Somente da existência de aeroportos próximos.",
+      "E": "Ausência de qualquer planejamento logístico."
+    },
+    "answer": "C",
+    "explanation": "A operação hidroviária depende de condições adequadas de navegabilidade, profundidade, sinalização, terminais e infraestrutura para embarque e desembarque.",
+    "block": 4
+  },
+  {
+    "question": "No sistema de transporte do Maranhão, a Baía de São Marcos possui relevância estratégica por:",
+    "options": {
+      "A": "Ser utilizada exclusivamente para o transporte ferroviário.",
+      "B": "Impedir a instalação de estruturas portuárias.",
+      "C": "Concentrar todas as rodovias federais do estado.",
+      "D": "Favorecer a navegação, as operações portuárias e a travessia entre a ilha e o continente.",
+      "E": "Constituir a principal ligação aérea entre São Luís e Imperatriz."
+    },
+    "answer": "D",
+    "explanation": "A Baía de São Marcos é importante para a navegação e para a atividade portuária, além de abrigar a travessia por ferry-boat entre São Luís e o continente.",
+    "block": 4
+  },
+
   {
     "question": "O transporte aéreo apresenta como uma de suas principais características:",
     "options": {
@@ -562,5 +617,47 @@ window.QUESTION_SETS['portos-ferrovias-transportes'] = [
     "answer": "D",
     "explanation": "O Maranhão possui diferentes estruturas de transporte, incluindo rodovias, ferrovias, portos, travessias hidroviárias e aeroportos, que desempenham funções complementares na integração territorial e econômica.",
     "block": 5
-  }
+  },
+
+  {
+    "question": "O transporte aéreo de cargas é especialmente adequado para situações em que:",
+    "options": {
+      "A": "O produto precisa ser transportado exclusivamente por trilhos.",
+      "B": "A rapidez da entrega é um fator importante para a operação logística.",
+      "C": "O transporte exige necessariamente grandes volumes de minério.",
+      "D": "Não existe necessidade de infraestrutura aeroportuária.",
+      "E": "O deslocamento deve ocorrer apenas entre municípios vizinhos."
+    },
+    "answer": "B",
+    "explanation": "O transporte aéreo pode ser utilizado para cargas que exigem rapidez na entrega, embora geralmente apresente custos mais elevados em comparação com outros modais.",
+    "block": 5
+  },
+  {
+    "question": "A existência de aeroportos regionais, como o de Imperatriz, contribui para o Maranhão ao:",
+    "options": {
+      "A": "Eliminar a necessidade de transporte rodoviário.",
+      "B": "Substituir as atividades portuárias de São Luís.",
+      "C": "Ampliar as possibilidades de deslocamento de passageiros e de conexão com outros centros.",
+      "D": "Realizar exclusivamente o transporte de cargas minerais.",
+      "E": "Impedir a integração econômica entre municípios."
+    },
+    "answer": "C",
+    "explanation": "Os aeroportos regionais ampliam a conectividade, facilitam deslocamentos e contribuem para a integração de diferentes áreas do território maranhense com outros centros urbanos.",
+    "block": 5
+  },
+  {
+    "question": "Uma operação logística utiliza caminhões para levar grãos até um terminal ferroviário, de onde seguem por trem até um porto para exportação. Essa operação exemplifica:",
+    "options": {
+      "A": "A utilização exclusiva do transporte rodoviário.",
+      "B": "A substituição do transporte ferroviário pelo aéreo.",
+      "C": "A ausência de integração entre os modais.",
+      "D": "A integração intermodal no transporte de mercadorias.",
+      "E": "A utilização exclusiva do transporte hidroviário."
+    },
+    "answer": "D",
+    "explanation": "A operação combina rodovias, ferrovias e estrutura portuária, demonstrando a integração entre diferentes modais para tornar o transporte de mercadorias mais eficiente.",
+    "block": 5
+  },
+
+  
 ];
