@@ -1024,7 +1024,7 @@ if (canAdvance) {
     advanceButton.textContent =
         `Avançar para o Bloco ${state.block + 1} →`;
 }
-
+}
 
 // ======================================================
 // RETORNAR AOS BLOCOS
