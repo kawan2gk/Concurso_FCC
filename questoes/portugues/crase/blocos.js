@@ -146,7 +146,7 @@ window.QUESTION_SETS['crase'] = [
         answer: 'A',
         explanation: 'O adjetivo "favorável" rege a preposição "a"; o substantivo "proposta" admite o artigo feminino "a".'
     },
-    
+
     // ==========================================
     // BLOCO 2 — CASOS OBRIGATÓRIOS E FACULTATIVOS
     // ==========================================
@@ -248,6 +248,7 @@ window.QUESTION_SETS['crase'] = [
         ],
         answer: 'C',
         explanation: 'A indicação de horas determinadas exige crase: às 10 horas.'
+
     },
     {
         id: 'pt09-b2-q8',
@@ -291,7 +292,6 @@ window.QUESTION_SETS['crase'] = [
         answer: 'A',
         explanation: '"À noite" e "às vezes" recebem crase; "a pé" não recebe, pois antecede palavra masculina.'
     },
-
 
     // ==========================================
     // BLOCO 3 — CASOS PROIBIDOS E LOCUÇÕES
@@ -498,6 +498,12 @@ window.QUESTION_SETS['crase'] = [
         answer: 'B',
         explanation: 'O teste tradicional é: se volto da, vou à; se volto de, vou a. O teste auxilia na identificação da presença do artigo feminino.'
     },
+
+    // ==========================================
+    // BLOCO 4 — PRONOMES, LUGARES E HORAS
+    // CONTINUAÇÃO
+    // ==========================================
+
     {
         id: 'pt09-b4-q5',
         block: 4,
@@ -584,12 +590,12 @@ window.QUESTION_SETS['crase'] = [
     },
 
     // ==========================================
-    // BLOCO 4 — CASOS ESPECIAIS DE CRASE
+    // BLOCO 5 — CASOS ESPECIAIS DE CRASE
     // ==========================================
 
     {
-        id: 'pt09-b4-q1',
-        block: 4,
+        id: 'pt09-b5-q1',
+        block: 5,
         question: `Assinale a alternativa em que o emprego do sinal indicativo de crase está correto.`,
         options: [
             'O servidor começou à trabalhar mais cedo.',
@@ -602,8 +608,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'A expressão “encaminhar a” exige a preposição a, e “diretoria” admite o artigo feminino a. Ocorre, portanto, a fusão dos dois elementos: à.'
     },
     {
-        id: 'pt09-b4-q2',
-        block: 4,
+        id: 'pt09-b5-q2',
+        block: 5,
         question: `Assinale a alternativa em que a crase foi empregada INCORRETAMENTE.`,
         options: [
             'O atendimento será realizado das 8h às 17h.',
@@ -616,8 +622,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'Não se emprega crase antes de artigo indefinido “uma”. A forma adequada é “dirigiu-se a uma sala reservada”.'
     },
     {
-        id: 'pt09-b4-q3',
-        block: 4,
+        id: 'pt09-b5-q3',
+        block: 5,
         question: `Assinale a alternativa em que o uso do acento indicativo de crase está correto.`,
         options: [
             'A equipe retornou à Bahia após a reunião.',
@@ -630,8 +636,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'O nome Bahia admite artigo feminino: “a Bahia”. Com a preposição exigida pelo verbo retornar, ocorre a crase: “retornou à Bahia”. Em geral, não se usa artigo antes de Brasília, Portugal e Curitiba; além disso, “a pé” não recebe crase.'
     },
     {
-        id: 'pt09-b4-q4',
-        block: 4,
+        id: 'pt09-b5-q4',
+        block: 5,
         question: `Em qual alternativa o emprego da crase está de acordo com a norma-padrão?`,
         options: [
             'O funcionário ficou disposto à colaborar.',
@@ -644,8 +650,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'A expressão “à revelia” é uma locução adverbial feminina e recebe acento indicativo de crase. Nas demais alternativas, a crase aparece antes de verbo, artigo indefinido ou em construção inadequada.'
     },
     {
-        id: 'pt09-b4-q5',
-        block: 4,
+        id: 'pt09-b5-q5',
+        block: 5,
         question: `Assinale a alternativa em que a crase foi corretamente empregada diante de pronome demonstrativo.`,
         options: [
             'O servidor referiu-se à este documento.',
@@ -658,8 +664,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'Ocorre crase antes dos pronomes demonstrativos “aquele”, “aquela” e “aquilo” quando há preposição a exigida pelo termo anterior. Em “semelhante àquela”, temos a preposição a e o pronome aquela.'
     },
     {
-        id: 'pt09-b4-q6',
-        block: 4,
+        id: 'pt09-b5-q6',
+        block: 5,
         question: `Assinale a alternativa em que o uso da crase é facultativo.`,
         options: [
             'O documento foi entregue à diretora.',
@@ -672,22 +678,22 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'Antes de pronome possessivo feminino singular, o uso do artigo pode ser facultativo. Por isso, em “à sua experiência”, a crase também é facultativa, desde que a construção mantenha a preposição exigida.'
     },
     {
-        id: 'pt09-b4-q7',
-        block: 4,
+        id: 'pt09-b5-q7',
+        block: 5,
         question: `Assinale a alternativa em que a expressão destacada exige o emprego do acento indicativo de crase.`,
         options: [
             'O servidor começou a preencher o formulário.',
             'A equipe ficou frente a frente.',
             'O atendimento será feito a partir de amanhã.',
-            'O funcionário dirigiu-se à procura de informações.',
+            'O funcionário saiu à procura de informações.',
             'O candidato permaneceu a distância.'
         ],
         answer: 'D',
         explanation: 'Na expressão “à procura de”, ocorre crase por se tratar de uma locução prepositiva feminina. As demais construções não exigem o acento indicativo de crase.'
     },
     {
-        id: 'pt09-b4-q8',
-        block: 4,
+        id: 'pt09-b5-q8',
+        block: 5,
         question: `Considerando a norma-padrão, assinale a alternativa correta quanto ao emprego da crase.`,
         options: [
             'O expediente vai de segunda à sexta-feira.',
@@ -700,8 +706,8 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'A expressão “à disposição” é uma locução feminina que exige crase. A construção “de segunda a sexta-feira” não recebe crase, pois há paralelismo entre as preposições; não se usa crase antes de artigo indefinido ou verbo.'
     },
     {
-        id: 'pt09-b4-q9',
-        block: 4,
+        id: 'pt09-b5-q9',
+        block: 5,
         question: `Assinale a alternativa em que o emprego da crase está correto em todas as ocorrências.`,
         options: [
             'O servidor chegou à repartição e começou à trabalhar.',
@@ -714,162 +720,18 @@ window.QUESTION_SETS['crase'] = [
         explanation: 'Em “às 10 horas”, ocorre crase na indicação de horário determinado. Em “à diretoria”, há preposição exigida pelo verbo enviar e artigo feminino. Nas demais alternativas, há crase indevida antes de verbo, artigo indefinido ou em expressões que não admitem o acento.'
     },
     {
-        id: 'pt09-b4-q10',
-        block: 4,
-        question: `Assinale a alternativa em que a substituição do termo destacado pela expressão entre parênteses exige o uso da crase.`,
-        options: [
-            'O servidor chegou ao setor. (à repartição)',
-            'O funcionário começou o trabalho. (à atividade)',
-            'O candidato respondeu ao examinador. (à pergunta)',
-            'O documento foi entregue ao diretor. (à diretora)',
-            'O servidor foi ao encontro do chefe. (à reunião)'
-        ],
-        answer: 'A',
-        explanation: 'Na substituição por “à repartição”, o verbo chegar exige a preposição a, e o substantivo repartição admite o artigo feminino a. A fusão resulta em “à repartição”.'
-    },
-    
-    // ==========================================
-    // BLOCO 5 — APLICAÇÃO E INTERPRETAÇÃO
-    // ==========================================
-
-    {
-        id: 'pt09-b5-q1',
-        block: 5,
-        question: `A frase que atende às regras de emprego do sinal indicativo de crase é:`,
-        options: [
-            'A comissão encaminhou o documento à todos os participantes.',
-            'O servidor fez referência à decisão publicada no edital.',
-            'O candidato começou à responder as questões.',
-            'A equipe permaneceu à disposição à partir das oito.',
-            'O funcionário entregou o relatório à ele.'
-        ],
-        answer: 'B',
-        explanation: '"Fazer referência a" exige preposição, e "decisão" admite artigo feminino. As demais alternativas apresentam emprego inadequado da crase.'
-    },
-    {
-        id: 'pt09-b5-q2',
-        block: 5,
-        question: `Considere o período: "A servidora dirigiu-se ___ diretoria e entregou o documento ___ responsável pelo setor." As lacunas devem ser preenchidas, respectivamente, por:`,
-        options: [
-            'a – a',
-            'à – a',
-            'a – à',
-            'à – à',
-            'há – à'
-        ],
-        answer: 'D',
-        explanation: '"Dirigir-se" exige preposição e "diretoria" admite artigo; "entregar algo a alguém" exige preposição e "responsável" está determinado pelo artigo feminino.'
-    },
-    {
-        id: 'pt09-b5-q3',
-        block: 5,
-        question: `Assinale a alternativa em que o emprego da crase está correto em todas as ocorrências.`,
-        options: [
-            'A equipe chegou à noite e dirigiu-se à sala de reunião.',
-            'A equipe chegou à noite e começou à organizar os documentos.',
-            'O servidor foi à pé e chegou à uma conclusão.',
-            'A comissão entregou o relatório à ela e saiu à cavalo.',
-            'O candidato começou à estudar e chegou à escola.'
-        ],
-        answer: 'A',
-        explanation: '"À noite" é locução adverbial feminina, e "dirigir-se à sala" apresenta preposição e artigo. Nas demais opções, há crase indevida antes de verbo, pronome, palavra masculina ou artigo indefinido.'
-    },
-    {
-        id: 'pt09-b5-q4',
-        block: 5,
-        question: `A alternativa em que a substituição do termo feminino por um masculino confirma o emprego da crase é:`,
-        options: [
-            'O servidor dirigiu-se à escola / dirigiu-se ao colégio.',
-            'O servidor começou à estudar / começou ao estudar.',
-            'O servidor entregou o documento à ela / entregou o documento ao ele.',
-            'O servidor saiu à pé / saiu ao pé.',
-            'O servidor ficou frente à frente / frente ao frente.'
-        ],
-        answer: 'A',
-        explanation: 'A substituição de "escola" por "colégio" transforma "à escola" em "ao colégio", confirmando a presença da preposição e do artigo.'
-    },
-    {
-        id: 'pt09-b5-q5',
-        block: 5,
-        question: `Assinale a alternativa em que a crase está corretamente empregada em todas as expressões.`,
-        options: [
-            'À medida que avançava, a equipe ficava à disposição da chefia.',
-            'A medida que avançava, a equipe ficava a disposição da chefia.',
-            'À partir do relatório, a equipe ficou à disposição.',
-            'A equipe começou à trabalhar à medida que recebia os dados.',
-            'O servidor ficou à espera e começou à preencher o formulário.'
-        ],
-        answer: 'A',
-        explanation: '"À medida que" e "à disposição" são expressões femininas que recebem crase. Nas demais alternativas, há crase indevida antes de verbo ou em "a partir".'
-    },
-    {
-        id: 'pt09-b5-q6',
-        block: 5,
-        question: `Assinale a alternativa em que a crase decorre da regência nominal.`,
-        options: [
-            'A reunião começará às nove horas.',
-            'O servidor ficou à noite no local.',
-            'A comissão foi favorável à alteração proposta.',
-            'O funcionário saiu a pé.',
-            'A equipe ficou frente a frente.'
-        ],
-        answer: 'C',
-        explanation: 'O adjetivo "favorável" exige a preposição "a"; como "alteração" admite artigo feminino, ocorre crase.'
-    },
-    {
-        id: 'pt09-b5-q7',
-        block: 5,
-        question: `A frase em que a crase está corretamente empregada, considerando a regência verbal, é:`,
-        options: [
-            'Os candidatos assistiram à palestra.',
-            'Os candidatos assistiram à estudar.',
-            'Os candidatos obedeceram à ele.',
-            'Os candidatos começaram à responder.',
-            'Os candidatos foram à pé.'
-        ],
-        answer: 'A',
-        explanation: 'No sentido de ver ou presenciar, o verbo "assistir" rege a preposição "a". "Palestra" admite artigo feminino, justificando a crase.'
-    },
-    {
-        id: 'pt09-b5-q8',
-        block: 5,
-        question: `Assinale a alternativa em que o acento indicativo de crase foi empregado de forma INCORRETA.`,
-        options: [
-            'A comissão fez referência à legislação vigente.',
-            'O atendimento ocorrerá às 16 horas.',
-            'O servidor dirigiu-se àquela unidade.',
-            'O candidato começou à preencher o formulário.',
-            'A equipe ficou à espera do resultado.'
-        ],
-        answer: 'D',
-        explanation: 'Não se usa crase antes de verbo. O correto é "começou a preencher".'
-    },
-    {
-        id: 'pt09-b5-q9',
-        block: 5,
-        question: `Considere: "O relatório foi encaminhado ___ autoridade competente, que se mostrou favorável ___ proposta apresentada." As lacunas devem ser preenchidas por:`,
-        options: [
-            'a – a',
-            'à – à',
-            'à – a',
-            'a – à',
-            'há – à'
-        ],
-        answer: 'B',
-        explanation: '"Encaminhar a alguém" exige preposição, e "autoridade" admite artigo feminino. "Favorável a" também exige preposição, que se une ao artigo de "proposta".'
-    },
-    {
         id: 'pt09-b5-q10',
         block: 5,
-        question: `Assinale a alternativa em que todas as ocorrências do sinal indicativo de crase estão corretas.`,
+        question: `Assinale a alternativa em que a substituição do termo masculino pela expressão feminina entre parênteses exige o uso da crase.`,
         options: [
-            'O servidor dirigiu-se à secretaria, à tarde, para entregar o documento.',
-            'O servidor começou à trabalhar à tarde, à partir das duas.',
-            'O candidato entregou o documento à ela e retornou à pé.',
-            'A equipe ficou à espera e começou à analisar o relatório.',
-            'A comissão fez referência à uma norma e à todos os candidatos.'
+            'O servidor chegou ao setor. (à repartição)',
+            'O servidor visitou o setor. (a repartição)',
+            'O servidor encontrou o diretor. (a diretora)',
+            'O documento foi assinado pelo diretor. (pela diretora)',
+            'O servidor saiu do setor. (da repartição)'
         ],
         answer: 'A',
-        explanation: '"Dirigir-se à secretaria" apresenta preposição e artigo; "à tarde" é locução adverbial feminina. As demais alternativas apresentam crase indevida.'
-    }
+        explanation: 'O verbo “chegar” exige a preposição “a”, e “repartição” admite o artigo feminino “a”. A fusão dos dois elementos resulta em “à repartição”. Nas demais alternativas, as substituições não produzem a combinação de preposição “a” com artigo feminino.'
+    },
+
 ];
