@@ -243,8 +243,8 @@ window.QUESTION_SETS['ortografia-oficial'] = [
         options: [
             'Tráfico.',
             'Tráfego.',
-            'Tráfego.',
-            'Tráfeco.',
+            'Trafego.',
+            'Trafeco.',
             'Tráfique.'
         ],
         answer: 'B',
