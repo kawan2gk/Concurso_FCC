@@ -1,4 +1,3 @@
-
 const $ = s => document.querySelector(s);
 const letters = ['A', 'B', 'C', 'D', 'E'];
 const loadedFiles = new Set();
@@ -95,7 +94,7 @@ function renderProgress() {
     const rows = Object.values(state.completed);
 
     const done = rows.reduce(
-        (n, r) => n + (r.total || 0),
+        (n, r) => n + (Number.isFinite(r.answered) ? r.answered : (r.total || 0)),
         0
     );
 
@@ -104,10 +103,14 @@ function renderProgress() {
         0
     );
 
-    const total = allTopics().reduce(
-        (n, t) => n + (t.blocks || 5) * (t.questionsPerBlock || 10),
-        0
-    );
+    // O progresso considera somente temas com banco de questões.
+    // Leituras e propostas de redação não entram no denominador.
+    const total = allTopics()
+        .filter(t => t.file && t.questionsAvailable !== false && !t.practiceFile)
+        .reduce(
+            (n, t) => n + Number(t.blocks || 5) * Number(t.questionsPerBlock || 10),
+            0
+        );
 
     $('#overallPercent').textContent =
         (total ? Math.round(correct / total * 100) : 0) + '%';
@@ -921,8 +924,8 @@ function recordCurrent() {
         id: q.id,
         questionIndex: state.index,
         selected,
-        correct:
-            selected !== null && selected === q.correctOption
+        unanswered: selected === null,
+        correct: selected !== null && selected === q.correctOption
     });
 }
 
@@ -953,70 +956,66 @@ function showResult() {
     while (state.results.length < state.questions.length) {
         const i = state.results.length;
         const q = state.questions[i];
-
         const selected = state.answers[i] ?? null;
 
         state.results.push({
             id: q.id,
             questionIndex: i,
             selected,
-            correct:
-                selected !== null && selected === q.correctOption
+            unanswered: selected === null,
+            correct: selected !== null && selected === q.correctOption
         });
     }
 
-    const score =
-        state.results.filter(r => r.correct).length;
+    const score = state.results.filter(r => r.correct).length;
+    const unanswered = state.results.filter(r => r.unanswered || r.selected === null).length;
+    const answered = state.questions.length - unanswered;
+    const wrong = answered - score;
 
     const previousResult = state.completed[key()];
-
-    const bestScore = Math.max(
-        previousResult?.score || 0,
-        score
-    );
+    const bestScore = Math.max(previousResult?.score || 0, score);
+    const keepCurrentAttempt = score >= (previousResult?.score || 0);
 
     state.completed[key()] = {
         score: bestScore,
-        total: state.questions.length
+        total: state.questions.length,
+        answered: keepCurrentAttempt ? answered : (previousResult?.answered ?? answered),
+        unanswered: keepCurrentAttempt ? unanswered : (previousResult?.unanswered ?? unanswered)
     };
 
     save();
     renderProgress();
 
-    $('#resultTitle').textContent =
-        'Bloco ' + state.block + ' concluído';
-
-    $('#resultPercent').textContent =
-        Math.round(score / state.questions.length * 100) + '%';
-
+    $('#resultTitle').textContent = 'Bloco ' + state.block + ' concluído';
+    $('#resultPercent').textContent = Math.round(score / state.questions.length * 100) + '%';
     $('#resultSummary').textContent =
-        `Você acertou ${score} de ${state.questions.length} questões e errou ${state.questions.length - score}.`;
+        `Acertos: ${score} · Erros: ${wrong} · Não respondidas: ${unanswered}.`;
 
-    $('#answerReview').innerHTML =
-        state.questions.map((q, i) => {
-            const r = state.results[i];
-            const ok = r.correct;
+    $('#answerReview').innerHTML = state.questions.map((q, i) => {
+        const r = state.results[i];
+        const ok = r.correct;
+        const notAnswered = r.unanswered || r.selected === null;
+        const letter = letters[q.options.findIndex(o => o.correct)];
+        const status = notAnswered ? 'Não respondida' : (ok ? 'Correta' : 'Incorreta');
+        const tagClass = notAnswered ? 'unanswered' : (ok ? 'good' : 'bad');
 
-            const letter =
-                letters[q.options.findIndex(o => o.correct)];
+        return `
+            <div class="review-item">
+                <strong>
+                    Questão ${i + 1} ·
+                    <span class="review-tag ${tagClass}">${status}</span>
+                </strong>
+                <p>
+                    Sua resposta: ${notAnswered ? 'Não respondida' : r.selected} ·
+                    Gabarito: ${letter}. ${q.explanation || ''}
+                </p>
+            </div>
+        `;
+    }).join('');
 
-            return `
-                <div class="review-item">
-                    <strong>
-                        Questão ${i + 1} ·
-
-                        <span class="review-tag ${ok ? 'good' : 'bad'}">
-                            ${ok ? 'Correta' : 'Incorreta'}
-                        </span>
-                    </strong>
-
-                    <p>
-                        Sua resposta: ${r.selected ?? 'Não respondida'} ·
-                        Gabarito: ${letter}. ${q.explanation || ''}
-                    </p>
-                </div>
-            `;
-        }).join('');
+    const advanceButton = $('#advanceBlock');
+    const totalBlocks = Number(state.topic.blocks || 5);
+    advanceButton.classList.toggle('hidden', !(score > 7 && state.block < totalBlocks));
 
     showOnly('resultSection');
 }
@@ -1044,10 +1043,16 @@ $('#backHome').onclick = backToBlocks;
 
 $('#backFromReading').onclick = backToBlocks;
 
-$('#backBlocks').onclick = backToBlocks;
+$('#backBlocks').onclick = () => {
+    if (state.discipline) renderTopics(state.discipline.id);
+    else renderDisciplines();
+};
 
 $('#retryBlock').onclick = () =>
     startBlock(state.block);
+
+$('#advanceBlock').onclick = () =>
+    startBlock(state.block + 1);
 
 $('#validateAnswer').onclick = validateAnswer;
 
