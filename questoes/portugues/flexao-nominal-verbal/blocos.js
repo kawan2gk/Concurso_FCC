@@ -347,7 +347,7 @@ window.QUESTION_SETS['flexao-nominal-verbal'] = [
         options: [
             'Indicativo e subjuntivo.',
             'Subjuntivo e indicativo.',
-            'Subjuntivo e indicativo.',
+            'indicativo e imperativo.',
             'Subjuntivo e subjuntivo.',
             'Imperativo e indicativo.'
         ],
