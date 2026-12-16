@@ -1013,18 +1013,26 @@ function showResult() {
         `;
     }).join('');
 
- const advanceButton = $('#advanceBlock');
-const totalBlocks = Number(state.topic.blocks || 5);
+    // Exibe a tela de resultado depois da última questão.
+    showOnly('resultSection');
 
-const canAdvance = score >= 1 && state.block < totalBlocks;
+    const advanceButton = $('#advanceBlock');
+    const totalBlocks = Number(state.topic.blocks || 5);
+    const minimumScore = Math.ceil(state.questions.length * 0.8);
 
-advanceButton.classList.toggle('hidden', !canAdvance);
+    // Só libera o próximo bloco com pelo menos 80% de aproveitamento.
+    const canAdvance =
+        score >= minimumScore &&
+        state.block < totalBlocks;
 
-if (canAdvance) {
-    advanceButton.textContent =
-        `Avançar para o Bloco ${state.block + 1} →`;
+    advanceButton.classList.toggle('hidden', !canAdvance);
+
+    if (canAdvance) {
+        advanceButton.textContent =
+            `Avançar para o Bloco ${state.block + 1} →`;
+    }
 }
-}
+
 
 // ======================================================
 // RETORNAR AOS BLOCOS
