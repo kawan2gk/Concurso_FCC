@@ -1016,7 +1016,7 @@ function showResult() {
  const advanceButton = $('#advanceBlock');
 const totalBlocks = Number(state.topic.blocks || 5);
 
-const canAdvance = score >= 8 && state.block < totalBlocks;
+const canAdvance = score >= 1 && state.block < totalBlocks;
 
 advanceButton.classList.toggle('hidden', !canAdvance);
 
