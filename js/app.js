@@ -1018,7 +1018,7 @@ function showResult() {
 
     const advanceButton = $('#advanceBlock');
     const totalBlocks = Number(state.topic.blocks || 5);
-    const minimumScore = Math.ceil(state.questions.length * 0.1);
+    const minimumScore = Math.ceil(state.questions.length * 0.8);
 
     // Só libera o próximo bloco com pelo menos 80% de aproveitamento.
     const canAdvance =
